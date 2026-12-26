@@ -1,0 +1,480 @@
+<!DOCTYPE html>
+<html lang="th"><head><meta charset="utf-8">
+<title>พายเรือหาเงินออนไลน์</title>
+<meta name="claude:search" content="หนังสือดิจิทัลภาษาไทย 12 บท สอนวิธีหาเงินออนไลน์ 14 วิธีที่ทำได้จริง จัดหมวดและไล่ระดับความยากเป็นระดับความลึกของน้ำ มีภาพประกอบธีมตลาดน้ำ เครื่องคำนวณค่าคอม แบบเลือกวิธีที่เหมาะ แผน 30 วัน และแหล่งอ้างอิงทุกบท. Illustrated Thai ebook on affiliate, freelancing, AI, creators, selling online, scams and tax.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chonburi&family=IBM+Plex+Sans+Thai+Looped:wght@400;600;700&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#06262b);--ink:light-dark(#0c2b30,#e9f6f3);--mut:light-dark(#45656a,#a3c4c4);--soft:light-dark(#dcf3ee,#0d3a40);--line:light-dark(#b5d9d4,#24565b);--link:light-dark(#08666d,#7fdcd3);--river:#0a747b;--deep:#054a52;--mango:#ffc43a;--pink:#e02f4a;--hot:light-dark(#c71f3a,#ff8d9b);--fs:17px}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 var(--fs)/1.8 "IBM Plex Sans Thai Looped","Noto Sans Thai Looped",Thonburi,Tahoma,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Chonburi,"IBM Plex Sans Thai Looped",Thonburi,sans-serif;font-weight:400;line-height:1.35;margin:0;text-wrap:balance}
+h1{font-size:clamp(32px,5.4vw,50px)}h2{font-size:clamp(23px,3vw,30px);margin:1.35em 0 .3em}h1 span{display:inline-block}h3{font-size:1.18em;margin:1.5em 0 .3em}
+p{margin:.7em 0}a{color:var(--link)}b{font-weight:700}
+button,select,input{font:inherit;font-size:max(16px,1em)}
+:focus-visible{outline:3px solid var(--pink);outline-offset:2px}
+svg{display:block}
+/* bar */
+#bar{position:sticky;top:0;z-index:5;background:var(--deep);color:#fff;display:flex;align-items:center;gap:4px;padding:4px max(12px,calc(50vw - 600px))}
+#bar button{background:none;border:0;color:#fff;min-height:44px;min-width:44px;padding:0 10px;border-radius:8px;cursor:pointer}
+#bar button:hover{background:#ffffff22}
+#bar #now{flex:1;text-align:start;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#prog{position:absolute;left:0;bottom:0;height:3px;background:var(--mango);width:0}
+dialog{border:0;border-radius:16px;padding:20px;width:min(560px,calc(100vw - 24px));max-height:86vh;background:var(--bg);color:var(--ink)}
+dialog::backdrop{background:#02181ccc}
+.toc{list-style:none;margin:0;padding:0}
+.toc a{display:flex;gap:12px;padding:10px 4px;min-height:48px;text-decoration:none;color:var(--ink);border-bottom:1px solid var(--line);line-height:1.5}
+.toc a:hover{color:var(--link)}.toc i{font-style:normal;font-family:Chonburi;color:var(--hot);width:1.6em;flex:none}
+.toc small{display:block;color:var(--mut);font-size:14px}
+/* pages */
+.pg[hidden]{display:none}
+.art svg{width:100%;height:clamp(230px,40vw,460px)}
+#home .art{position:relative;background:#0a747b}
+#home .art svg{height:clamp(330px,52vw,600px)}
+.head{background:var(--river);color:#fff;padding:clamp(22px,3.5vw,44px) 16px}
+.head>*{max-width:760px;margin-inline:auto}
+.head p{font-size:1.1em;margin-bottom:0}
+.txt{padding:12px 16px 40px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,760px) minmax(0,1fr)}
+.txt>*{grid-column:2}.txt>.wide{grid-column:1/-1;width:100%;max-width:1120px;margin-inline:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:8px 22px;border-radius:10px;border:0;background:var(--mango);color:#2b1c00;font-weight:700;text-decoration:none;cursor:pointer}
+.btn.alt{background:var(--deep);color:#fff}
+.nav{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:36px 0 0}.nav .btn:only-child{grid-column:2}
+sup{line-height:0;font-size:.72em}sup a{text-decoration:none;font-weight:700;padding:6px 2px}
+ul,ol{padding-inline-start:1.4em;margin:.6em 0}li{margin:.35em 0}
+/* method cards */
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:14px;margin:18px 0}
+.card{display:grid;grid-template-columns:92px minmax(0,1fr);gap:14px;background:var(--soft);border-radius:14px;overflow:hidden}
+.cards .card:only-child{width:100%;max-width:760px;margin-inline:auto}.card svg{width:92px;height:100%;min-height:176px}
+.card div{padding:12px 14px 14px 0}.card h3{margin:0 0 4px}.card dl{margin:0;display:grid;grid-template-columns:auto minmax(0,1fr);gap:0 10px;font-size:15px;line-height:1.65}
+.card dt{color:var(--mut)}.card dd{margin:0;font-weight:600}
+/* depth map */
+.lv{padding:16px max(16px,calc(50vw - 560px)) 26px;position:relative}
+.lv h3{margin:0}.lv>p{margin:0 0 10px;font-size:15px}
+.lv ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,230px),1fr));gap:10px}
+.lv li{margin:0}.lv a{display:grid;grid-template-columns:52px minmax(0,1fr);gap:10px;align-items:center;background:#fff;color:#0c2b30;border-radius:12px;padding:10px;text-decoration:none;line-height:1.45;height:100%}
+.lv a:hover{background:#fff3d1}.lv a small{display:block;font-size:14px;color:#45656a}.lv a svg{width:52px;height:44px}
+.L1{background:#c4eee6;color:#0c2b30}.L2{background:#86d6ce;color:#0c2b30}.L3{background:#45b3b0;color:#04252a}.L4{background:#0a747b;color:#fff}.L5{background:#043a41;color:#fff}
+.map{margin:20px calc(50% - 50vw)!important;width:100vw!important;max-width:none!important}
+.flt{display:flex;gap:8px;overflow-x:auto;padding:6px 0}.flt button{flex:none;min-height:44px;border-radius:22px;border:1.5px solid var(--line);background:none;color:var(--ink);padding:0 16px;cursor:pointer}.flt [aria-pressed=true]{background:var(--deep);color:#fff;border-color:var(--deep)}
+/* blocks */
+.big{background:var(--mango);color:#2b1c00;border-radius:14px;padding:18px 20px;margin:20px 0}.big strong{display:block;font:400 clamp(34px,6vw,54px)/1.3 Chonburi,sans-serif}.big a{color:#5a2b00}
+.warn{background:light-dark(#ffe3e6,#4a1520);border-radius:14px;padding:14px 20px;margin:20px 0}
+.ex{background:var(--soft);border-radius:14px;padding:14px 20px;margin:20px 0}.ex h3,.warn h3,.big h3{margin-top:0}
+.bars{margin:12px 0}.bars div{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:0 12px;margin:10px 0;line-height:1.5}
+.bars i{grid-column:1/-1;height:16px;border-radius:4px;background:var(--river);margin-top:3px}.bars .p{background:var(--pink)}.bars .m{background:var(--mango)}.bars b{white-space:nowrap}
+.steps{list-style:none;padding:0;counter-reset:s}.steps li{counter-increment:s;padding-inline-start:50px;position:relative;margin:14px 0}
+.steps li::before{content:counter(s);position:absolute;inset-inline-start:0;top:0;width:34px;height:34px;border-radius:50%;background:var(--river);color:#fff;font:400 17px/34px Chonburi;text-align:center}
+.pr{background:var(--deep);color:#eafaf6;border-radius:14px;padding:14px 18px;margin:20px 0}.pr p{white-space:pre-line}.pr button{background:#fff;color:var(--deep);border:0;border-radius:8px;min-height:44px;padding:0 16px;font-weight:700;cursor:pointer}
+.src{border-top:3px solid var(--river);margin-top:44px;padding-top:6px;font-size:15px}.src h2{font-size:22px;margin:.6em 0}.src ol{list-style:none;padding:0}.src li{padding-inline-start:42px;position:relative;line-height:1.6;scroll-margin-top:80px}.src li>b{position:absolute;inset-inline-start:0;color:var(--hot)}.src a{overflow-wrap:anywhere}.src small{color:var(--mut);font-size:14px;display:block}
+.src li:target,.src li.hit{background:var(--soft)}
+.form{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:14px}
+.form label{display:block;font-size:15px;line-height:1.5}
+.form input,.form select{width:100%;min-height:46px;border:1.5px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink);padding:0 12px;margin-top:4px}
+output{display:block;margin-top:14px}output strong{font:400 1.7em/1.4 Chonburi;color:var(--hot)}
+.chk{list-style:none;padding:0}.chk label{display:flex;gap:12px;padding:9px 0;cursor:pointer;line-height:1.6}.chk input{width:24px;height:24px;flex:none;accent-color:var(--river);margin:2px 0 0}.chk input:checked+span{color:var(--mut);text-decoration:line-through}
+.fleet{display:grid;grid-template-columns:repeat(20,minmax(0,1fr));gap:3px 4px;margin:14px 0}
+@media(max-width:600px){.fleet{grid-template-columns:repeat(10,minmax(0,1fr))}.fleet svg{height:22px;width:100%}}
+table{border-collapse:collapse;width:100%;font-size:.94em;margin:14px 0}th,td{text-align:start;vertical-align:top;padding:9px 10px 9px 0;border-bottom:1px solid var(--line);line-height:1.6}th{color:var(--mut);font-weight:600}
+@media(max-width:600px){.stack thead{display:none}.stack tr{display:block;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:block;border:0;padding:2px 0}.stack td:first-child{font-weight:700}.stack td+td::before{content:attr(data-l) " ";color:var(--mut)}}
+@media(prefers-reduced-motion:no-preference){.bob{animation:b 5s ease-in-out infinite alternate}@keyframes b{to{transform:translateY(7px)}}}
+</style></head><body>
+
+<div id="bar"><button id="menu" aria-haspopup="dialog">สารบัญ</button><button id="now">พายเรือหาเงินออนไลน์</button><button id="fm" aria-label="ลดขนาดตัวอักษร">ก−</button><button id="fp" aria-label="เพิ่มขนาดตัวอักษร">ก+</button><div id="prog"></div></div>
+<dialog id="dlg" aria-label="สารบัญ"><ol class="toc" data-toc></ol><p><button class="btn alt" id="x">ปิด</button></p></dialog>
+
+<main>
+<section class="pg" id="home">
+<div class="art" data-art="cover"></div>
+<div class="head"><h1>พายเรือหาเงินออนไลน์</h1><p>คู่มือ 14 วิธีหาเงินที่ทำได้จริง แยกประเภท ไล่ระดับจากน้ำตื้นไปน้ำลึก พร้อมที่มาของข้อมูลทุกบท</p><p><a class="btn" id="go" href="#ch-1">เริ่มอ่านบทแรก</a></p></div>
+<div class="txt"><p>ลองนึกว่าโลกออนไลน์คือตลาดน้ำ มีเรือหลายลำขายของคนละอย่าง บางลำลงง่ายแต่ขายยาก บางลำต้องฝึกพายก่อนแต่มีลูกค้าประจำ หนังสือเล่มนี้พาดูทีละลำ บอกตรง ๆ ว่าน้ำลึกแค่ไหน แล้วช่วยเลือกลำที่เหมาะกับคุณ</p>
+<h2>สารบัญ</h2><ol class="toc" data-toc></ol>
+<p style="color:var(--mut);font-size:15px">ข้อมูลตรวจเมื่อ 26 ธันวาคม 2569 ค่าธรรมเนียมและเงื่อนไขของแพลตฟอร์มเปลี่ยนบ่อย ควรกดเข้าแหล่งที่มาเพื่อเช็กซ้ำก่อนตัดสินใจ</p></div>
+</section>
+
+<section class="pg" id="ch-1" hidden><div class="art" data-art="start"></div>
+<div class="head"><h1>ก่อนลงเรือ รู้ความจริงก่อน</h1><p>คนที่หาเงินออนไลน์ได้มีจริง แต่คนที่ได้น้อยมีมากกว่า และแทบไม่มีใครเอามาโฆษณา</p></div>
+<div class="txt">
+<p>คำโฆษณามักเอาคนที่สำเร็จที่สุดมาเป็นตัวอย่าง เราจึงเห็นแต่เรือลำที่ขายดี ลองดูทั้งคลองกัน รายงานปี 2569 ถามครีเอเตอร์ 5,095 คนจาก 100 ภูมิภาคทั่วโลก<sup>1</sup></p>
+<h3>ถ้าครีเอเตอร์ 100 คนคือเรือ 100 ลำ</h3>
+<div class="fleet" id="fleet" role="img" aria-label="เรือ 67 จาก 100 ลำเป็นสีชมพู หมายถึงครีเอเตอร์ที่ได้ไม่ถึงหนึ่งหมื่นดอลลาร์ต่อปี"></div>
+<p><b style="color:var(--hot)">เรือสีชมพู 67 ลำ</b> มีรายได้จากคอนเทนต์ไม่ถึง 10,000 ดอลลาร์ต่อปี และ 62% บอกว่านี่ไม่ใช่รายได้หลักของตัวเอง<sup>1</sup></p>
+<p>ตัวเลขนี้ไม่ได้บอกว่าอย่าทำ แต่บอกว่า<b>ให้เริ่มแบบรายได้เสริม</b> อย่าเพิ่งลาออกจากงาน และอย่ากู้เงินมาเริ่ม</p>
+<h2>เงินออนไลน์มาจาก 4 ทางเท่านั้น</h2>
+<p>ไม่ว่าจะตั้งชื่อให้ล้ำแค่ไหน ถ้าถูกกฎหมาย เงินจะมาจากทางใดทางหนึ่งนี้</p>
+<ul><li><b>ขายแรงหรือฝีมือ</b> ลูกค้าจ่ายเพื่อให้เราทำงานให้ เช่น ฟรีแลนซ์ สอนพิเศษ</li><li><b>ขายของ</b> ทั้งของจับต้องได้และไฟล์ดิจิทัล</li><li><b>เป็นนายหน้า</b> แนะนำแล้วได้ส่วนแบ่งเมื่อเกิดการซื้อ</li><li><b>ขายความสนใจ</b> มีคนดู แล้วแบรนด์หรือแพลตฟอร์มจ่ายให้เรา</li></ul>
+<div class="ex"><h3>คำถามเดียวที่กรองเรื่องขายฝันได้เกือบหมด</h3><p>“ใครเป็นคนจ่ายเงิน และเขาได้อะไรกลับไป” ถ้าตอบไม่ได้ หรือคำตอบคือ “คนที่สมัครต่อจากเรา” ให้พายหนีทันที</p></div>
+<h2>AI ไม่ใช่เรืออีกลำ แต่เป็นเครื่องยนต์</h2>
+<p>AI ช่วยให้ทำงานเร็วขึ้น แต่ไม่ได้สร้างลูกค้าให้เอง งานวิจัยที่ติดตามพนักงานบริการลูกค้า 5,179 คนพบว่า เมื่อมีผู้ช่วย AI คนทำงานได้มากขึ้นเฉลี่ย 14% และมือใหม่ได้ประโยชน์มากที่สุดคือ 34%<sup>2</sup> นี่คือข่าวดีของคนเพิ่งเริ่ม บทที่สอนวิธีหาเงินจึงมีกล่องคำสั่งสำเร็จรูปที่คัดลอกไปใช้กับ AI ได้เลย</p>
+<h2>อ่านป้ายความลึกอย่างไร</h2>
+<p>แต่ละวิธีมีคะแนนสองตัว <b>เริ่มยากแค่ไหน</b> กับ <b>ทำให้ได้เงินจริงยากแค่ไหน</b> สองอย่างนี้ต่างกันมาก เปิดช่องวิดีโอใช้เวลาห้านาที แต่ทำให้มีรายได้อาจใช้เวลาเป็นปี</p>
+<p>คะแนน เงินลงทุน และเวลาถึงเงินก้อนแรก เป็น<b>การประเมินของหนังสือเล่มนี้</b> โดยดูจากเงื่อนไขแพลตฟอร์มและลักษณะงาน ไม่ใช่สถิติ ส่วนตัวเลขที่มีหมายเลขกำกับคือข้อมูลที่กดดูต้นทางได้</p>
+</div></section>
+
+<section class="pg" id="ch-2" hidden>
+<div class="head"><h1>แผนที่ความลึกของ 14 วิธี</h1><p>ยิ่งน้ำลึก ยิ่งใช้เวลาและความอดทนมากกว่าจะได้เงินจริง แตะที่เรือเพื่อไปอ่านบทของวิธีนั้น</p></div>
+<div class="txt"><div class="flt" id="flt" role="group" aria-label="เลือกประเภท"></div>
+<div class="wide map" id="map"></div>
+<h2>อ่านแผนที่นี้ให้ได้ประโยชน์</h2>
+<ul><li><b>อยากได้เงินเร็ว</b> ให้เริ่มที่น้ำตื้น คือขายของที่มีอยู่แล้ว รับจ้าง หรือสอน เพราะลูกค้าหนึ่งคนก็ทำให้มีรายได้แล้ว</li><li><b>อยากได้รายได้ที่ไม่ผูกกับเวลา</b> ต้องยอมลงน้ำลึก เช่น ไฟล์ดิจิทัลหรือช่องวิดีโอ ซึ่งช่วงแรกมักไม่ได้อะไรเลย</li><li><b>ทางที่ลงตัวสำหรับหลายคน</b> คือใช้เงินจากน้ำตื้นเลี้ยงงานน้ำลึก เช่น รับจ้างตัดต่อไปด้วย ทำช่องของตัวเองไปด้วย</li></ul>
+</div></section>
+
+<section class="pg" id="ch-3" hidden><div class="art" data-art="free"></div>
+<div class="head"><h1>ขายฝีมือ งานฟรีแลนซ์</h1><p>ทางที่สั้นที่สุดจากศูนย์ถึงเงินก้อนแรก เพราะต้องการลูกค้าแค่คนเดียว</p></div>
+<div class="txt"><div class="cards wide" data-m="free,aisv"></div>
+<h2>ขายอะไรได้บ้าง</h2>
+<p>งานที่คนจ้างออนไลน์มักเป็นงานที่เขา<b>ทำเองได้แต่ไม่มีเวลา</b> หรือ<b>ทำเองไม่เป็น</b> เช่น ออกแบบโพสต์ ตัดคลิปสั้น เขียนคำขาย แปลเอกสาร ทำสไลด์ คีย์ข้อมูล ดูแลเพจ ทำเว็บไซต์ หรือทำบัญชี</p>
+<h2>หางานที่ไหน และถูกหักเท่าไร</h2>
+<ul><li><b>คนรู้จักและกลุ่มเฟซบุ๊ก</b> ไม่ถูกหักค่าคอม แต่ต้องตกลงขอบเขตงานและเก็บมัดจำเอง</li>
+<li><b>Fastwork</b> กำลังย้ายจาก fastwork.co ไป fastwork.com เว็บเดิมประกาศใช้งานได้ถึง 31 ธันวาคม 2569<sup>3</sup> บริษัทยืนยันว่าเป็นการย้าย ไม่ได้เลิกกิจการ และงานเดิมไม่ได้รับผลกระทบ<sup>4</sup> ถ้าจะเริ่มตอนนี้ให้สมัครที่เว็บใหม่</li>
+<li><b>Upwork</b> ตลาดต่างประเทศ หักจากฟรีแลนซ์ 0–15% ต่อสัญญา<sup>5</sup> ใช้ภาษาอังกฤษและแข่งขันกับคนทั่วโลก</li></ul>
+<h2>เริ่มใน 5 ขั้น</h2>
+<ol class="steps"><li>เลือกงานเดียวและลูกค้ากลุ่มเดียว เช่น “ตัดคลิปสั้นให้ร้านอาหาร” ชัดกว่า “รับทำทุกอย่าง”</li><li>ทำตัวอย่าง 3 ชิ้นด้วยตัวเอง ไม่ต้องรอให้มีคนจ้าง และเขียนกำกับว่าเป็นงานตัวอย่าง</li><li>ตั้งแพ็กเกจราคาเดียว ระบุสิ่งที่ได้ จำนวนครั้งที่แก้ และวันส่ง</li><li>ทักลูกค้าที่น่าจะต้องการ 20 ราย โดยเสนอสิ่งที่ปรับปรุงได้หนึ่งข้อให้แต่ละราย</li><li>เก็บมัดจำก่อนเริ่ม ส่งงานตรงเวลา แล้วขอรีวิว</li></ol>
+<div class="ex"><h3>ลองคิดเลข ตั้งราคาอย่างไรไม่ให้ขาดทุน</h3><p>สมมติรับงาน 1,500 บาท ใช้เวลาทำจริง 5 ชั่วโมง คุยและแก้อีก 2 ชั่วโมง แพลตฟอร์มหัก 15%</p><p>เหลือ 1,275 บาท หารด้วย 7 ชั่วโมง = <b>ชั่วโมงละประมาณ 182 บาท</b> หลายคนลืมนับเวลาคุยงาน เลยคิดว่าได้ชั่วโมงละ 300</p></div>
+<h2>บริการที่ใช้ AI ช่วย น้ำลึกกว่าแต่กำลังโต</h2>
+<p>รายงานทักษะปี 2569 ของ Upwork ตามที่สื่อสรุปไว้ ระบุว่าความต้องการงานกลุ่ม AI โตขึ้นเร็วมากเมื่อเทียบกับปีก่อน<sup>6</sup></p>
+<div class="bars" data-bars='[["สร้างและตัดต่อวิดีโอด้วย AI","+329%",329],["เชื่อม AI เข้ากับระบบงาน","+178%",178],["ติดป้ายกำกับข้อมูลให้ AI","+154%",154],["ทำแชตบอต","+71%",71]]'></div>
+<p>นี่คืออัตราเติบโตของความต้องการ <b>ไม่ใช่รายได้</b> และงานที่เริ่มจากฐานเล็กจะดูโตเร็วเสมอ</p>
+<div class="warn"><h3>จุดที่มือใหม่พลาด</h3><p>ส่งงานที่ AI ทำมาโดยไม่ตรวจ ลูกค้าจ้างเพราะต้องการคนรับผิดชอบผลงาน ถ้าส่งของที่เขากดเองก็ได้ เขาจะไม่กลับมาอีก</p></div>
+<div class="pr">ช่วยเป็นที่ปรึกษาฟรีแลนซ์ให้ฉัน
+ทักษะที่ฉันมี: [ใส่ทักษะ]
+เวลาว่างต่อสัปดาห์: [ใส่ชั่วโมง]
+ช่วยเสนอ 5 บริการที่เจ้าของร้านเล็กในไทยน่าจะยอมจ่าย บอกว่าแก้ปัญหาอะไร ต้องส่งมอบอะไร และตัวอย่างงาน 3 ชิ้นที่ฉันควรทำก่อน แล้วบอกข้อเสียของแต่ละบริการแบบไม่เกรงใจ</div>
+</div></section>
+
+<section class="pg" id="ch-4" hidden><div class="art" data-art="teach"></div>
+<div class="head"><h1>ขายความรู้ สอนออนไลน์</h1><p>ไม่ต้องเก่งที่สุดในโลก แค่นำหน้าคนเรียนสองสามก้าวและอธิบายเป็น</p></div>
+<div class="txt"><div class="cards wide" data-m="teach,course"></div>
+<h2>สอนสดตัวต่อตัว เริ่มจากตรงนี้ก่อน</h2>
+<p>ภาษาไทยสำหรับชาวต่างชาติ การบ้านเด็กประถม ดนตรี โปรแกรมตารางคำนวณ หรือการใช้มือถือสำหรับผู้สูงอายุ ล้วนสอนผ่านวิดีโอคอลได้ ข้อดีคือได้เงินทันทีที่สอน และรู้เลยว่าคนเรียนงงตรงไหน</p>
+<p>ถ้าใช้แพลตฟอร์มอย่าง <b>Preply</b> ครูใหม่ถูกหัก 33% แล้วค่อย ๆ ลดลงจนเหลือ 18% ตามชั่วโมงสอนสะสม ส่วน<b>คาบทดลองกับนักเรียนใหม่ แพลตฟอร์มเก็บทั้งหมด</b><sup>7</sup></p>
+<div class="ex"><h3>ลองคิดเลข</h3><p>ตั้งราคาชั่วโมงละ 300 บาท ถูกหัก 33% เหลือ 201 บาท ถ้านักเรียนหนึ่งคนเรียน 8 คาบหลังคาบทดลอง คุณสอนจริง 9 ชั่วโมง ได้ 1,608 บาท หรือ <b>ชั่วโมงละประมาณ 179 บาท</b></p></div>
+<h2>คอร์สสำเร็จรูป ค่อยทำเมื่อสอนสดมาแล้ว</h2>
+<p>คอร์สอัดครั้งเดียวขายได้หลายครั้ง แต่ต้องมีคนตาม หรือพึ่งตลาดที่หักหนัก บน <b>Udemy</b> ส่วนแบ่งของผู้สอนขึ้นกับว่าใครพาคนเรียนมา</p>
+<div class="bars" data-bars='[["ขายผ่านลิงก์หรือคูปองของเราเอง","97%",97,"m"],["Udemy หาคนมาให้","37%",37],["ส่วนแบ่งกองกลางจากสมาชิกรายเดือน ปี 2569","15%",15,"p"]]'></div>
+<p>สองแท่งแรกมาจากหน้าส่วนแบ่งรายได้<sup>8</sup> แท่งสุดท้ายลดลงจาก 25% ก่อนปี 2567<sup>9</sup> บทเรียนคือ <b>คนที่มีผู้ติดตามของตัวเองได้มากกว่าหลายเท่า</b></p>
+<ol class="steps"><li>สอนสด 5 คน จดคำถามที่ถูกถามซ้ำ</li><li>เปลี่ยนคำถามเหล่านั้นเป็นหัวข้อบทเรียน</li><li>เปิดขายรอบแรกให้คนกลุ่มเล็กก่อนอัดจริง ถ้าไม่มีใครซื้อ คุณเพิ่งประหยัดเวลาไปหลายสัปดาห์</li><li>อัดเฉพาะเมื่อมีคนจ่ายแล้ว และบอกกำหนดส่งให้ชัด</li></ol>
+<div class="pr">ฉันอยากสอนเรื่อง [หัวข้อ] ให้ [กลุ่มคนเรียน]
+ช่วยออกแบบคาบเรียน 60 นาทีที่จบแล้วคนเรียนทำสิ่งหนึ่งได้จริง แบ่งเวลาเป็นช่วง มีแบบฝึกหัด 2 ข้อ และเขียนคำถาม 5 ข้อไว้เช็กว่าเขาเข้าใจหรือยัง</div>
+</div></section>
+
+<section class="pg" id="ch-5" hidden><div class="art" data-art="aff"></div>
+<div class="head"><h1>เป็นนายหน้า ทำ Affiliate</h1><p>แปะลิงก์ มีคนซื้อ ได้ค่าคอม ฟังดูง่าย ความยากซ่อนอยู่ในจำนวนออเดอร์</p></div>
+<div class="txt"><div class="cards wide" data-m="aff"></div>
+<h2>มันทำงานอย่างไร</h2>
+<p>ร้านค้าให้ลิงก์เฉพาะตัวเรา เราเอาไปวางในคลิป โพสต์ หรือบทความ เมื่อคนกดแล้วซื้อสำเร็จ เราได้ส่วนแบ่ง คนซื้อจ่ายราคาปกติ เราไม่ต้องสต็อกและไม่ต้องส่งของ</p>
+<h2>สามตลาดใหญ่ในไทย</h2>
+<table class="stack"><thead><tr><th>ที่ไหน<th>ค่าคอม<th>เงื่อนไขที่ควรรู้</tr></thead>
+<tr><td>Shopee<td data-l="ค่าคอม:">2% เมื่อซื้อสินค้าหรือร้านที่แนะนำ, 0.6% เมื่อไปซื้อร้านอื่น สูงสุด 225 บาทต่อออเดอร์ (ลูกค้าเดิม ช่องทางโซเชียล)<sup>10</sup> บางร้านเพิ่มค่าคอมพิเศษให้<td data-l="เงื่อนไข:">ยอดครบ 100 บาทจึงจ่าย ใช้เพจแทนโปรไฟล์ส่วนตัวบนเฟซบุ๊ก และห้ามซื้อผ่านลิงก์ตัวเอง<sup>11</sup></tr>
+<tr><td>TikTok Shop<td data-l="ค่าคอม:">ร้านเป็นคนตั้ง ต่างกันไปตามสินค้า<sup>12</sup><td data-l="เงื่อนไข:">ผู้ติดตามอย่างน้อย 1,000 คน อายุ 18 ปีขึ้นไป และยืนยันตัวตน<sup>13</sup></tr>
+<tr><td>Lazada<td data-l="ค่าคอม:">สูงสุด 12% ของออเดอร์ที่ส่งสำเร็จ<sup>14</sup><td data-l="เงื่อนไข:">นับลิงก์สุดท้ายที่กด ภายใน 30 วัน<sup>14</sup></tr></table>
+<p>คำว่า “สูงสุด” ในโฆษณาคือเพดาน ไม่ใช่ค่าเฉลี่ย ให้ดูอัตราของสินค้าชิ้นนั้นก่อนลงแรงทำคลิป</p>
+<div class="ex wide" id="calc"><h3>เครื่องคำนวณ ต้องขายกี่ชิ้นถึงจะได้ตามเป้า</h3>
+<div class="form"><label for="c-goal">อยากได้ต่อเดือน (บาท)<input id="c-goal" type="number" min="1" value="3000" inputmode="decimal"></label><label for="c-price">ราคาสินค้า (บาท)<input id="c-price" type="number" min="1" value="300" inputmode="decimal"></label><label for="c-rate">ค่าคอมพื้นฐาน (%)<input id="c-rate" type="number" min="0" step="0.1" value="2" inputmode="decimal"></label><label for="c-extra">ค่าคอมพิเศษจากร้าน (%)<input id="c-extra" type="number" min="0" step="0.1" value="0" inputmode="decimal"></label><label for="c-conv">กดลิงก์ 100 คน ซื้อกี่คน (สมมติ)<input id="c-conv" type="number" min="0.1" step="0.1" value="2" inputmode="decimal"></label></div>
+<output id="c-out" aria-live="polite"></output>
+<p style="font-size:15px;color:var(--mut)">คิดก่อนหักค่าบริการและภาษี ค่าคอมพื้นฐานจำกัดที่ 225 บาทต่อออเดอร์ตามเงื่อนไข Shopee ลองใส่ค่าคอมพิเศษ 8% แล้วดูว่าจำนวนที่ต้องขายลดลงแค่ไหน</p></div>
+<h2>ทำอย่างไรให้คนซื้อผ่านลิงก์เรา</h2>
+<ol class="steps"><li>เลือกหมวดเดียวที่คุณใช้จริง เช่น ของใช้ในครัวเล็ก</li><li>หาสินค้าที่มีค่าคอมพิเศษ รีวิวดี และราคาสูงพอให้คุ้มแรง</li><li>ตอบคำถามก่อนซื้อ เช่น “หม้อใบนี้พอสำหรับสองคนไหม” แทนการบอกว่า “ของมันต้องมี”</li><li>ถ่ายของจริง พูดข้อเสียอย่างน้อยหนึ่งข้อ ความเชื่อใจคือสินค้าที่แท้จริงของนายหน้า</li><li>ทำให้ครบ 30 ชิ้นก่อนตัดสิน แล้วทำซ้ำเฉพาะแบบที่มีคนกด</li></ol>
+<div class="warn"><h3>เส้นที่ห้ามข้าม</h3><p>รีวิวอาหารเสริมว่ารักษาโรคหรือลดน้ำหนักได้เกินจริง มีโทษจำคุกไม่เกิน 3 ปี ปรับไม่เกิน 30,000 บาท หรือทั้งจำทั้งปรับ และโฆษณาอาหารต้องได้รับอนุญาตก่อน<sup>15</sup> นอกจากนี้ควรบอกคนดูให้ชัดว่าเป็นลิงก์ที่คุณได้ค่าคอม</p></div>
+<div class="pr">ฉันทำ affiliate สินค้าหมวด [หมวด] สำหรับ [กลุ่มลูกค้า]
+ช่วยคิดคำถาม 20 ข้อที่คนกลุ่มนี้สงสัยก่อนตัดสินใจซื้อ แล้วเลือก 5 ข้อที่ทำเป็นคลิป 30 วินาทีได้ เขียนโครงคลิปให้ โดยเว้นช่องให้ฉันใส่ประสบการณ์จริง ห้ามแต่งสรรพคุณหรือรีวิวปลอม</div>
+</div></section>
+
+<section class="pg" id="ch-6" hidden><div class="art" data-art="shop"></div>
+<div class="head"><h1>เปิดร้านขายของบนมาร์เก็ตเพลส</h1><p>ตลาดใหญ่ คนเยอะ และค่าที่ก็ไม่ถูก ต้องคิดเลขก่อนตั้งราคา</p></div>
+<div class="txt"><div class="cards wide" data-m="used,shop"></div>
+<h2>เริ่มจากของที่มีอยู่ในบ้าน</h2>
+<p>ก่อนลงทุนซื้อสต็อก ลองขายเสื้อผ้า หนังสือ หรือของใช้ที่ไม่ได้ใช้สัก 10 ชิ้น คุณจะได้ฝึกถ่ายรูป เขียนรายละเอียด ตอบแชต และแพ็กของ โดยไม่เสี่ยงเงินเลย</p>
+<h2>ตลาดยังโต แต่ค่าธรรมเนียมก็โต</h2>
+<p>Priceza ประเมินว่าอีคอมเมิร์ซไทยปี 2569 มีมูลค่าราว 1.15 ล้านล้านบาท โตประมาณ 7%<sup>16</sup> แต่ลองดูว่าเสื้อราคา 500 บาทหนึ่งตัวเหลือถึงมือเราเท่าไร</p>
+<h3>เสื้อ 500 บาท ขายบน Shopee แบบเข้าร่วมโปรแกรมส่งฟรี</h3>
+<div class="bars" data-bars='[["ค่าธรรมเนียมแพลตฟอร์มรวม","146.74 บาท",146.74,"p"],["ต้นทุนเสื้อ (สมมติ)","200.00 บาท",200],["กล่องและค่าแพ็ก (สมมติ)","15.00 บาท",15],["เหลือก่อนค่าโฆษณาและภาษี","138.26 บาท",138.26,"m"]]'></div>
+<p>ค่าธรรมเนียมมาจากตัวอย่างของ FlowAccount ซึ่งคิดเป็น 29.3% ถ้าไม่เข้าร่วมโปรแกรมจะเหลือราว 20.8%<sup>17</sup> ถ้ายิงโฆษณาเฉลี่ยออเดอร์ละ 100 บาท กำไรจะเหลือไม่ถึง 40 บาท</p>
+<div class="big"><h3>ช่วงนี้มีส่วนลดค่าธรรมเนียมสำหรับร้านเล็ก</h3><strong style="font-size:clamp(25px,6vw,54px)">1 ธ.ค. 69 – 31 พ.ค. 70</strong><p>Shopee, Lazada และ TikTok Shop ลดค่าธรรมเนียมให้ผู้ขายรายย่อย บุคคลธรรมดาต้องมียอดขายไม่เกิน 1.8 ล้านบาทต่อปี และจดทะเบียนก่อน<sup>18</sup> หมวดอิเล็กทรอนิกส์ไม่รวม การตรวจสิทธิ์ใช้เวลาราว 10 วันทำการ<sup>19</sup></p></div>
+<ol class="steps"><li>ทดลองขายของในบ้าน 10 ชิ้น</li><li>เลือกสินค้าที่ส่งง่าย ไม่แตก ไม่มีหลายไซซ์ และคุณตอบคำถามได้</li><li>คำนวณกำไรต่อชิ้นหลังหักทุกอย่าง ถ้าเหลือไม่ถึง 20% ของราคาขาย ให้เปลี่ยนสินค้าหรือเปลี่ยนราคา</li><li>สั่งล็อตเล็ก 10–20 ชิ้น อย่าเชื่อคำว่า “สั่งเยอะถูกกว่า” จนกว่าจะขายหมดหนึ่งรอบ</li><li>ชวนลูกค้าเดิมกลับมาซื้อผ่านช่องทางของร้านอย่างถูกกติกาแพลตฟอร์ม</li></ol>
+<div class="warn"><h3>ระวังคอร์สดรอปชิป “ไม่ต้องสต็อก กำไรแน่นอน”</h3><p>โมเดลนี้มีจริง แต่คุณคุมคุณภาพและเวลาส่งไม่ได้ ขณะที่ลูกค้าร้องเรียนกับคุณ และคนอื่นก็ขายสินค้าตัวเดียวกันได้ทันที</p></div>
+<div class="pr">ช่วยเป็นคู่คิดเรื่องต้นทุนให้ร้านฉัน
+สินค้า: [ชื่อ] ต้นทุน: [บาท] ราคาขาย: [บาท] ค่าธรรมเนียมรวม: [%] ค่าแพ็ก: [บาท]
+คำนวณกำไรต่อชิ้น จุดคุ้มทุนต่อเดือนถ้ามีค่าใช้จ่ายคงที่ [บาท] และแสดงว่ากำไรเหลือเท่าไรถ้าลดราคา 10% และ 20% แสดงวิธีคิดทุกบรรทัด</div>
+</div></section>
+
+<section class="pg" id="ch-7" hidden><div class="art" data-art="digi"></div>
+<div class="head"><h1>ทำครั้งเดียว ขายได้หลายครั้ง</h1><p>ไฟล์ไม่มีวันหมดสต็อก แต่ก็ไม่มีใครเดินผ่านมาเห็นเองเช่นกัน</p></div>
+<div class="txt"><div class="cards wide" data-m="ebook,stick,file,pod,stock"></div>
+<h2>ขายได้ 100 บาท ถึงมือเรากี่บาท</h2>
+<div class="bars" data-bars='[["อีบุ๊กไทยบน meb / readAwrite","67.2 บาท",67.2,"m"],["สติกเกอร์ LINE","35 บาท",35],["ภาพสต็อกบน Adobe Stock","33 บาท",33]]'></div>
+<p>อีบุ๊กไทยแบ่งให้นักเขียน 70% หลังหักค่าชำระเงิน 4%<sup>20</sup> สติกเกอร์ LINE หักค่าแพลตฟอร์ม 30% แล้วแบ่งครึ่ง<sup>21</sup> ส่วน Adobe Stock ให้ 33% สำหรับภาพ และ 35% สำหรับวิดีโอ<sup>22</sup> ทั้งหมดยังไม่หักภาษี</p>
+<h2>อีบุ๊ก</h2>
+<p>เหมาะกับคนมีเรื่องเล่าหรือความรู้เฉพาะทาง เล่มสั้นที่แก้ปัญหาเดียวชัด ๆ เขียนจบง่ายกว่าเล่มหนา ถ้าขายต่างประเทศผ่าน Amazon KDP เลือกส่วนแบ่ง 35% หรือ 70% ได้<sup>23</sup> โดยแบบ 70% ต้องตั้งราคา 2.99–12.99 ดอลลาร์บน Amazon.com<sup>24</sup> และ<b>ต้องแจ้งถ้าเนื้อหา ภาพ หรือคำแปลสร้างด้วย AI</b><sup>25</sup> ก่อนเขียนเป็นภาษาไทยลง KDP ให้เช็กรายการภาษาที่รองรับก่อน</p>
+<h2>สติกเกอร์ LINE</h2>
+<p>ทำชุดละ 8, 16, 24, 32 หรือ 40 ภาพ<sup>26</sup> ถอนเงินได้เมื่อส่วนแบ่งเกิน 1,000 เยน และโอนเข้าธนาคารไทยมีค่าธรรมเนียม 50 บาท<sup>21</sup> ชุดที่มีโอกาสกว่ามักเจาะกลุ่ม เช่น คำพูดของครูอนุบาล หรือภาษาถิ่น เพราะไม่ต้องแข่งกับการ์ตูนดัง</p>
+<h2>เทมเพลตและไฟล์พร้อมพิมพ์</h2>
+<p>เช่น แพลนเนอร์ ตารางงบประมาณ การ์ดเชิญ <b>Etsy</b> คิดค่าลงรายการ 0.20 ดอลลาร์ต่อ 4 เดือน และหัก 6.5% เมื่อขายได้<sup>27</sup> คนไทยรับเงินผ่าน Payoneer ได้<sup>28</sup> ยังมีค่าประมวลผลการชำระเงิน และอาจมีค่าเปิดร้าน จึงควรเตรียมงบไว้</p>
+<h2>พิมพ์ตามสั่ง</h2>
+<p>อัปโหลดลาย มีคนสั่งแล้วโรงพิมพ์ค่อยผลิตและส่งให้ Printful ประเมินกำไรสุทธิไว้ราว 20–40% และบอกว่ามักใช้เวลา 3–6 เดือนกว่ารายได้จะสม่ำเสมอ<sup>29</sup> โปรดอ่านด้วยใจเผื่อไว้ เพราะเขาเป็นผู้ขายบริการนี้เอง</p>
+<h2>ภาพสต็อก</h2>
+<p>ค่าตอบแทนขั้นต่ำของบางแพ็กเกจอยู่ที่ 0.33 ดอลลาร์ต่อครั้ง<sup>22</sup> ถ้าทุกครั้งได้ขั้นต่ำ ต้องมีคนโหลด <b>304 ครั้งถึงจะได้ 100 ดอลลาร์</b> ภาพจาก AI ส่งได้ แต่ต้องติดป้ายว่าใช้ AI ห้ามใช้ชื่อศิลปินหรือคนจริงในคำสั่ง และห้ามส่งภาพซ้ำ ๆ จากคำสั่งเดียว<sup>30</sup></p>
+<ol class="steps"><li>หาหลักฐานว่ามีคนซื้อของแบบนี้อยู่แล้ว ดูจากรีวิวและยอดขาย</li><li>ทำเวอร์ชันเล็กที่สุดที่ใช้งานได้จริง ภายใน 7 วัน</li><li>ให้คนกลุ่มเป้าหมาย 5 คนลองใช้และบอกจุดที่ติดขัด</li><li>วางขายที่เดียวก่อน แล้วทำชิ้นที่สองให้เกี่ยวข้องกับชิ้นแรก</li></ol>
+<div class="pr">ฉันอยากทำสินค้าดิจิทัลสำหรับ [กลุ่มคน]
+ช่วยหาปัญหา 10 ข้อที่คนกลุ่มนี้เจอซ้ำทุกสัปดาห์ แล้วเสนอไฟล์ที่ช่วยแก้แต่ละข้อ ให้คะแนนตามความเร่งด่วน ความเต็มใจจ่าย และความยากในการทำ พร้อมบอกวิธีทดสอบว่ามีคนอยากซื้อจริงก่อนลงมือทำ</div>
+</div></section>
+
+<section class="pg" id="ch-8" hidden><div class="art" data-art="cam"></div>
+<div class="head"><h1>เป็นครีเอเตอร์ ทำวิดีโอและบล็อก</h1><p>เริ่มง่ายที่สุดในเล่ม และได้เงินช้าที่สุดในเล่ม</p></div>
+<div class="txt"><div class="cards wide" data-m="video,blog"></div>
+<div class="big"><h3>YouTube กำลังจะเข้มขึ้น สำหรับผู้สมัครใหม่</h3><strong>1 ก.พ. 2570</strong><p>เกณฑ์รับส่วนแบ่งโฆษณาจะเพิ่มเป็น 8,000 ชั่วโมงรับชมใน 365 วัน หรือ 20 ล้านวิว Shorts ใน 90 วัน ช่องที่อยู่ในโปรแกรมแล้วไม่กระทบจากเกณฑ์สมัครใหม่นี้<sup>31</sup></p></div>
+<h2>บันไดรายได้ของ YouTube</h2>
+<table class="stack"><thead><tr><th>ขั้น<th>ต้องมี<th>ได้อะไร</tr></thead>
+<tr><td>ขั้นแรก<td data-l="ต้องมี:">ผู้ติดตาม 500 คน วิดีโอ 3 ชิ้นใน 90 วัน และ 3,000 ชั่วโมงรับชม หรือ 3 ล้านวิว Shorts<sup>32</sup><td data-l="ได้:">เงินสนับสนุนจากแฟน ๆ และการแท็กขายสินค้า</tr>
+<tr><td>ขั้นโฆษณา ถึง 31 ม.ค. 2570<td data-l="ต้องมี:">ผู้ติดตาม 1,000 คน และ 4,000 ชั่วโมง หรือ 10 ล้านวิว Shorts<sup>32</sup><td data-l="ได้:">55% ของค่าโฆษณาวิดีโอยาว และ 45% ของส่วนที่จัดสรรให้ Shorts<sup>33</sup></tr>
+<tr><td>ขั้นโฆษณา ตั้งแต่ 1 ก.พ. 2570<td data-l="ต้องมี:">8,000 ชั่วโมง หรือ 20 ล้านวิว Shorts<sup>31</sup><td data-l="ได้:">ส่วนแบ่งโฆษณา แต่ส่วนของ Shorts ต้องรักษาระดับ 10 ล้านวิวใน 90 วันด้วย<sup>31</sup></tr></table>
+<div class="ex"><h3>8,000 ชั่วโมงเยอะแค่ไหน</h3><p>ถ้าคนดูเฉลี่ยครั้งละ 4 นาที ต้องมีคนดู <b>120,000 ครั้งในหนึ่งปี</b> หรือประมาณวันละ 329 ครั้ง ทำได้ แต่ต้องทำต่อเนื่องและเลือกหัวข้อที่คนค้นหาจริง</p></div>
+<h2>TikTok และ Facebook</h2>
+<ul><li><b>TikTok</b> บทความที่สำรวจโปรแกรมจ่ายตามยอดวิวไม่พบไทยในรายชื่อประเทศที่ร่วม ณ พฤศจิกายน 2569<sup>34</sup> รายได้ของครีเอเตอร์ไทยจึงมาจากของขวัญในไลฟ์ งานแบรนด์ และค่าคอมในบทที่ 5 เป็นหลัก ให้ดูสถานะล่าสุดในแอปอีกครั้ง</li><li><b>Facebook</b> จ่ายสำหรับ Reels รูป ข้อความ และสตอรี่ แต่<b>ยังเป็นระบบเชิญ</b> กดแสดงความสนใจได้ในเมนูการสร้างรายได้<sup>35</sup></li></ul>
+<h2>รายได้จริงมักไม่ได้มาจากค่าโฆษณา</h2>
+<p>ช่องเล็กที่คนดูตรงกลุ่ม เช่น สอนซ่อมจักรเย็บผ้า อาจรับงานแบรนด์ ขายสินค้า หรือรับลูกค้าได้ก่อนยอดถึงเกณฑ์โฆษณา ให้คิดตั้งแต่วันแรกว่า<b>คนดูจะซื้ออะไรจากเรา</b></p>
+<h2>บล็อกและเว็บไซต์</h2>
+<p>Ahrefs วิเคราะห์หน้าเว็บราว 14,000 ล้านหน้า พบว่า<b> 96.55% ไม่มีคนเข้าจาก Google เลย</b><sup>36</sup> บล็อกยังมีประโยชน์ในฐานะที่รวมผลงานและจุดวางลิงก์ แต่ไม่ควรเป็นแผนหลักของคนที่ต้องการรายได้เร็ว</p>
+<div class="warn"><h3>ช่องที่ใช้ AI ผลิตทีละร้อยคลิป</h3><p>YouTube ไม่ให้สร้างรายได้จากเนื้อหาที่ดูผลิตเป็นชุดจากแม่แบบเดียวกันและไม่มีมุมมองของผู้สร้าง แต่ใช้ AI ช่วยเขียนบทหรือสร้างตัวละครของตัวเองได้<sup>37</sup> Google Search ก็มองการสร้างหน้าเว็บจำนวนมากโดยไม่เพิ่มคุณค่าเป็นสแปม<sup>38</sup></p></div>
+<div class="pr">ช่วยวางแผนช่องเรื่อง [หัวข้อ] สำหรับ [คนดู]
+เสนอหัวข้อวิดีโอ 12 ตอนที่ตอบคำถามที่คนค้นหาจริง เรียงจากง่ายไปยาก บอกว่าฉันต้องไปถ่ายหรือทดลองอะไรเองในแต่ละตอน และช่องนี้จะมีรายได้ทางไหนได้บ้างก่อนถึงเกณฑ์โฆษณา</div>
+</div></section>
+
+<section class="pg" id="ch-9" hidden><div class="art" data-art="ai"></div>
+<div class="head"><h1>ใช้ AI ให้ได้เงินจริง</h1><p>ให้ AI ช่วยพาย ส่วนคุณถือหางเสือ</p></div>
+<div class="txt">
+<p>ไม่มีปุ่ม “กดแล้วได้เงิน” ใน AI ตัวไหน สิ่งที่มีคือเครื่องมือที่ลดเวลาจากหลายชั่วโมงเหลือไม่กี่นาที เงินมาจากการเอาเวลาที่ได้คืนไปทำของที่คนยอมจ่าย</p>
+<h2>4 ระดับการใช้ AI หาเงิน</h2>
+<ol class="steps"><li><b>น้ำตื้น ช่วยงานที่ทำอยู่</b> ร่างแคปชัน สรุปรีวิวลูกค้า ตอบแชตให้สุภาพ เริ่มได้วันนี้</li><li><b>ถึงเอว ขายบริการที่ทำเร็วขึ้น</b> ตัดคลิป ทำสไลด์ เขียนคำบรรยายสินค้า 100 ชิ้น คุณขายผลลัพธ์ที่ตรวจแล้ว</li><li><b>ถึงอก วางระบบให้ร้านเล็ก</b> แชตบอตตอบคำถามประจำ ตารางสต็อกอัตโนมัติ เก็บค่าติดตั้งและค่าดูแล</li><li><b>น้ำลึก สร้างเครื่องมือของตัวเอง</b> แอปเล็ก ๆ ที่แก้ปัญหาเฉพาะกลุ่ม AI ช่วยเขียนโค้ดได้ แต่การหาผู้ใช้ การดูแล และการรักษาข้อมูลลูกค้ายังเป็นหน้าที่คุณ</li></ol>
+<h2>ตัวอย่างแพ็กเกจที่คนทั่วไปทำได้</h2>
+<div class="ex"><h3>“เมนูออนไลน์พร้อมขาย” สำหรับร้านอาหารเล็ก</h3><p>เจ้าของร้านส่งรูปและราคา 20 เมนู คุณส่งกลับเป็นคำบรรยายที่น่ากิน รูปที่จัดแสงแล้ว และโพสต์ 8 ชิ้น AI ช่วยร่าง แต่คุณต้องเช็กราคา วัตถุดิบที่คนแพ้ และรูปไม่ให้ต่างจากของจริง</p><p>สมมติเก็บ 1,200 บาทต่อร้าน ใช้เวลา 4 ชั่วโมง รับ 5 ร้านต่อเดือนเท่ากับ <b>6,000 บาท จากงาน 20 ชั่วโมง</b> ตัวเลขนี้เป็นตัวอย่างไว้คิดตาม ไม่ใช่ราคากลาง</p></div>
+<h2>งานที่ยังต้องเป็นคุณ</h2>
+<ul><li><b>ตรวจข้อเท็จจริง</b> Google เองก็เตือนว่า AI อาจให้ข้อมูลที่ผิด และควรตรวจก่อนเผยแพร่<sup>38</sup></li><li><b>ประสบการณ์จริง</b> AI ไม่เคยชิม ไม่เคยใช้ ไม่เคยเจอลูกค้าของคุณ</li><li><b>ความรับผิดชอบ</b> ถ้างานผิด คนที่ลูกค้าโทรหาคือคุณ</li><li><b>ความลับของลูกค้า</b> อย่าใส่เลขบัตร เบอร์โทร หรือเอกสารลับลงใน AI โดยไม่ได้รับอนุญาต</li></ul>
+<div class="warn"><h3>สามอย่างที่คนขายฝันชอบขาย</h3><p>“บอตเทรดที่ชนะตลอด” “ช่องอัตโนมัติ 100% ไม่ต้องทำอะไร” และ “แพ็กคำสั่ง 10,000 ชุด” สองอย่างแรกขัดกับข้อมูลในบทที่ 8 และ 10 อย่างที่สามขอให้ AI เขียนให้ฟรีได้</p></div>
+<div class="pr">ฉันทำงาน/ทำธุรกิจ: [อธิบายสั้น ๆ]
+ถามฉันทีละข้อ รวม 7 ข้อ เพื่อหางานที่ฉันทำซ้ำทุกสัปดาห์ แล้วสรุปเป็นตารางว่างานไหนให้ AI ทำได้ งานไหนต้องให้คนตรวจ และงานไหนน่าจะเอาไปขายเป็นบริการให้คนอื่นได้</div>
+</div></section>
+
+<section class="pg" id="ch-10" hidden><div class="art" data-art="croc"></div>
+<div class="head"><h1>ระวังจระเข้</h1><p>คนที่กำลังหารายได้เสริมคือเหยื่อที่มิจฉาชีพชอบที่สุด</p></div>
+<div class="txt">
+<div class="big"><strong>34 ล้านบาทในสัปดาห์เดียว</strong><p>คือความเสียหายจากการหลอกทำงานออนไลน์ 241 คดี ระหว่าง 1–7 พฤศจิกายน 2569 เฉลี่ยคดีละราว 1.4 แสนบาท สูงที่สุดในทุกประเภท และช่วงอายุ 21–30 ปีเสี่ยงที่สุด<sup>39</sup></p></div>
+<h2>จระเข้ล่าเหยื่อ 4 จังหวะ</h2>
+<ol class="steps"><li><b>อ่อยเหยื่อ</b> งานง่าย ค่าตอบแทนสูง เช่น กดไลก์ ดูคลิป แพ็กของ</li><li><b>ให้จ่ายก่อน</b> ดึงเข้ากลุ่มแชต ให้โอนเงินสำรองหรือค่าภารกิจ สัญญาว่าจะคืนพร้อมค่าคอม</li><li><b>อ้างว่าทำผิด</b> ทำไม่ครบ เขียนบันทึกผิด บัญชีถูกล็อก ต้องโอนเพิ่มเพื่อปลด</li><li><b>ใช้บัญชีม้า</b> ให้โอนเข้าบัญชีบุคคลหรือบริษัทที่ไม่เกี่ยวข้อง</li></ol>
+<p>สี่ขั้นนี้มาจากคำเตือนของศูนย์ปราบปรามอาชญากรรมออนไลน์<sup>39</sup> จำประโยคเดียวพอ <b>งานจริงจ่ายเงินให้เรา ไม่ใช่ให้เราจ่ายก่อน</b></p>
+<div class="warn"><h3>ถ้าโอนไปแล้ว</h3><p>โทร <b>1441</b> ทันที ตลอด 24 ชั่วโมง<sup>39</sup> เก็บสลิป แชต และเลขบัญชีไว้ อย่าโอนเพิ่มเพื่อ “กู้เงินคืน” และระวังคนที่ทักมาเสนอช่วยตามเงิน เพราะมักเป็นการหลอกรอบสอง</p></div>
+<h2>ถูกกฎหมายก็จริง แต่โอกาสต่ำมาก</h2>
+<h3>เทรดรายวัน</h3>
+<p>งานวิจัยในบราซิลติดตามคนที่เทรดรายวันในตลาดฟิวเจอร์สอย่างน้อย 300 วัน เกือบทั้งหมดขาดทุน มีเพียง <b>0.4% ที่ได้มากกว่าเงินเดือนพนักงานธนาคาร</b><sup>40</sup> งานวิจัยในไต้หวันก็พบว่า<b>ไม่ถึง 1%</b> ทำกำไรหลังหักค่าใช้จ่ายได้อย่างสม่ำเสมอ<sup>41</sup> เทรดรายวันจึงไม่อยู่ใน 14 วิธีของเล่มนี้</p>
+<h3>ธุรกิจเครือข่าย</h3>
+<p>หน่วยงานคุ้มครองผู้บริโภคสหรัฐฯ (FTC) อ่านเอกสารรายได้ของบริษัทเครือข่าย 70 แห่ง พบว่าผู้เข้าร่วมส่วนใหญ่ได้<b>ไม่เกิน 1,000 ดอลลาร์ต่อปี</b> และมักยังไม่ได้หักค่าใช้จ่าย<sup>42</sup></p>
+<h3>ลงทุนที่ “การันตีผลตอบแทน”</h3>
+<p>ก.ล.ต. เตือนเรื่องสัญญาผลตอบแทนสูงในเวลาสั้น การเร่งให้ตัดสินใจ และการใช้ AI ปลอมเป็นคนดัง ตรวจรายชื่อผู้ได้รับอนุญาตได้ในแอป SEC Check First หรือโทร 1207 กด 22<sup>43</sup></p>
+<h2>ก่อนจ่ายเงินซื้อคอร์สหาเงิน</h2>
+<ul class="chk"><li><label><input type="checkbox" id="k1"><span>ผู้สอนมีรายได้จากสิ่งที่สอน ไม่ใช่จากการขายคอร์สอย่างเดียว</span></label></li><li><label><input type="checkbox" id="k2"><span>บอกจำนวนคนเรียนทั้งหมด ไม่ใช่แค่โชว์คนที่สำเร็จ</span></label></li><li><label><input type="checkbox" id="k3"><span>มีเงื่อนไขคืนเงินเป็นลายลักษณ์อักษร</span></label></li><li><label><input type="checkbox" id="k4"><span>ไม่เร่งด้วยนาฬิกานับถอยหลังหรือ “เหลือ 2 ที่สุดท้าย”</span></label></li><li><label><input type="checkbox" id="k5"><span>ลองหาเนื้อหาเดียวกันจากคู่มือฟรีของแพลตฟอร์มแล้ว แต่ยังไม่พอ</span></label></li></ul>
+<p>ถ้าติ๊กไม่ครบ ให้รอหนึ่งสัปดาห์ก่อนตัดสินใจ</p>
+</div></section>
+
+<section class="pg" id="ch-11" hidden><div class="art" data-art="tax"></div>
+<div class="head"><h1>ภาษีและเอกสาร</h1><p>น่าเบื่อที่สุดในเล่ม แต่ช่วยให้นอนหลับ และบางครั้งได้เงินคืนด้วย</p></div>
+<div class="txt">
+<h2>รายได้ของคุณอยู่กลุ่มไหน</h2>
+<table class="stack"><thead><tr><th>ทำอะไร<th>ประเภทเงินได้<th>หักค่าใช้จ่ายแบบเหมา</tr></thead>
+<tr><td>Affiliate รับรีวิว รับจ้างทำงานด้วยตัวเอง<td data-l="ประเภท:">ปกติเป็นมาตรา 40(2)<sup>44</sup><td data-l="หักเหมา:">50% แต่รวมกับเงินเดือนแล้วไม่เกิน 100,000 บาท<sup>45</sup></tr>
+<tr><td>ขายสินค้าของตัวเอง<td data-l="ประเภท:">มาตรา 40(8)<sup>44</sup><td data-l="หักเหมา:">60% สำหรับกิจการในรายการที่กำหนด หรือหักตามจริงถ้ามีเอกสาร<sup>46</sup></tr>
+<tr><td>ส่วนแบ่งโฆษณาจากแพลตฟอร์ม<td data-l="ประเภท:">ยังไม่ชัด ควรถามสรรพากรพื้นที่<sup>47</sup><td data-l="หักเหมา:">ขึ้นกับประเภทที่สรุปได้</tr></table>
+<h2>เส้นสำคัญที่ต้องจำ</h2>
+<ul><li><b>เกิน 60,000 บาทต่อปี</b> คนโสดที่มีรายได้นอกเหนือจากเงินเดือนต้องยื่นแบบ ถ้ามีคู่สมรสคือ 120,000 บาท แม้คำนวณแล้วไม่ต้องเสียภาษี<sup>48</sup></li><li><b>มกราคม–มีนาคม</b> ยื่น ภ.ง.ด.90 ของปีก่อนหน้า<sup>47</sup></li><li><b>กรกฎาคม–กันยายน</b> ยื่น ภ.ง.ด.94 ถ้ามีเงินได้ 40(5)–(8) ช่วงครึ่งปีแรกเกิน 60,000 บาทสำหรับคนโสด<sup>49</sup></li><li><b>ยอดขายเกิน 1.8 ล้านบาทต่อปี</b> ต้องจดทะเบียน VAT ภายใน 30 วัน<sup>46</sup> เส้นนี้ดู<b>ยอดขาย ไม่ใช่กำไร</b></li></ul>
+<div class="ex"><h3>ตัวอย่าง คนโสดที่มีรายได้จาก affiliate อย่างเดียว 240,000 บาทต่อปี</h3><p>หักค่าใช้จ่าย 50% ได้ 120,000 แต่ติดเพดานจึงหักได้ 100,000 แล้วหักลดหย่อนส่วนตัว 60,000 เหลือเงินได้สุทธิ 80,000 บาท ต่ำกว่า 150,000 บาทแรกที่ได้รับยกเว้น</p><p>จึง<b>ไม่ต้องเสียภาษี แต่ยังต้องยื่นแบบ</b> และถ้าถูกหัก ณ ที่จ่ายไว้ 3% รวม 7,200 บาท ก็ยื่นเพื่อขอคืนได้</p></div>
+<h2>จดทะเบียนพาณิชย์อิเล็กทรอนิกส์</h2>
+<p>คนขายของออนไลน์ต้องจดภายใน 30 วันนับจากเริ่มทำ ค่าธรรมเนียม 50 บาท ถ้าไม่จดมีโทษปรับไม่เกิน 2,000 บาท และปรับรายวันอีกไม่เกินวันละ 100 บาท<sup>50</sup> ตอนนี้ยังเป็นเงื่อนไขของการขอลดค่าธรรมเนียมแพลตฟอร์มในบทที่ 6 ด้วย</p>
+<h2>สมุดบัญชีฉบับขี้เกียจ</h2>
+<ol class="steps"><li>เปิดบัญชีธนาคารแยกสำหรับงานออนไลน์</li><li>จดห้าช่อง วันที่ รายการ เงินเข้า เงินออก หลักฐาน</li><li>เก็บหนังสือรับรองการหักภาษี (50 ทวิ) ทุกใบ</li><li>กันเงินไว้ 10% ของรายได้จนกว่าจะรู้ภาษีจริง</li></ol>
+<p>บัญชีที่มีเงินเข้าตั้งแต่ 3,000 ครั้งต่อปี หรือ 400 ครั้งและรวมตั้งแต่ 2 ล้านบาท ธนาคารต้องส่งข้อมูลให้สรรพากร<sup>46</sup></p>
+<p>บทนี้เป็นความรู้เบื้องต้น ไม่ใช่คำปรึกษาภาษีเฉพาะราย ถ้ารายได้เริ่มเยอะหรือมีหลายแบบ ให้ถามสรรพากรที่ 1161 หรือนักบัญชี</p>
+</div></section>
+
+<section class="pg" id="ch-12" hidden><div class="art" data-art="plan"></div>
+<div class="head"><h1>เลือกเรือ แล้วออกพาย</h1><p>ตอบสี่ข้อ รับสามวิธีที่น่าจะเหมาะ แล้วลองจริง 30 วัน</p></div>
+<div class="txt">
+<div class="ex wide"><h3>เรือลำไหนเหมาะกับคุณ</h3><div class="form">
+<label for="q1">สิ่งที่มีอยู่แล้ว<select id="q1"><option value="skill">ทักษะที่คนจ้างได้</option><option value="know">ความรู้ที่อธิบายเป็น</option><option value="goods">ของหรือสินค้าที่ขายได้</option><option value="make">ชอบเขียน วาด หรือออกแบบ</option><option value="talk">ชอบถ่ายคลิปหรือรีวิว</option><option value="none">ยังไม่แน่ใจ</option></select></label>
+<label for="q2">เวลาต่อสัปดาห์<select id="q2"><option value="1">ไม่เกิน 5 ชั่วโมง</option><option value="2" selected>5–10 ชั่วโมง</option><option value="3">มากกว่า 10 ชั่วโมง</option></select></label>
+<label for="q3">เงินที่เสียได้โดยไม่เดือดร้อน<select id="q3"><option value="0">0 บาท</option><option value="1" selected>ไม่เกิน 3,000 บาท</option><option value="2">มากกว่า 3,000 บาท</option></select></label>
+<label for="q4">อยากได้เงินก้อนแรกเมื่อไร<select id="q4"><option value="1">ภายในเดือนนี้</option><option value="2" selected>ภายใน 3–6 เดือน</option><option value="3">รอได้เป็นปี</option></select></label></div>
+<div class="cards" id="q-out" aria-live="polite"></div></div>
+<h2>ถ้ามีแค่ช่วงหยุดยาว</h2>
+<p>วันแรกอ่านบทที่ 1, 2, 10 และเลือกหนึ่งวิธี วันที่สองดูคนที่ทำอยู่แล้ว 10 ราย วันที่สามทำตัวอย่างชิ้นแรก วันที่สี่ให้คนจริงดู วันสุดท้ายปล่อยของสู่โลก แค่นี้ก็ไปไกลกว่าคนที่ดูคลิปหาเงินทั้งวันหยุดแล้ว</p>
+<h2>แผน 30 วัน</h2><p>ติ๊กได้เลย หน้านี้จำไว้ให้ในเครื่องที่คุณใช้อ่าน</p>
+<div id="plan"></div>
+<h2>วันที่ 30 ไปต่อหรือเปลี่ยนเรือ</h2>
+<ul><li><b>มีคนจ่ายเงินแล้ว</b> ทำแบบเดิมให้มากขึ้น อย่าเพิ่งเพิ่มวิธีใหม่</li><li><b>มีคนสนใจแต่ไม่จ่าย</b> เปลี่ยนข้อเสนอหรือราคา แล้วลองอีก 30 วัน</li><li><b>เงียบสนิททั้งที่ทำครบ</b> เปลี่ยนกลุ่มลูกค้าก่อน ถ้ายังเงียบค่อยเปลี่ยนวิธี</li><li><b>ไม่ได้ทำ</b> เลือกลำที่เล็กลง ไม่ใช่ความผิดของคุณ แค่เรือใหญ่เกินไป</li></ul>
+<div class="pr">ฉันจะลองหารายได้ด้วยวิธี [ชื่อวิธี] มีเวลาสัปดาห์ละ [ชั่วโมง] และงบ [บาท]
+ช่วยทำแผน 30 วัน แบ่งเป็นงานละไม่เกิน 60 นาที มีตัวเลขวัดผลทุกสัปดาห์ และกำหนดเงื่อนไขชัดเจนว่าเมื่อไรควรหยุด ห้ามรับประกันรายได้</div>
+</div></section>
+
+<section class="pg" id="refs" hidden><div class="head"><h1>ที่มาของข้อมูลทั้งหมด</h1><p>กดอ่านต้นฉบับได้ทุกรายการ ป้ายกำกับบอกว่าแหล่งนั้นเป็นใคร</p></div><div class="txt"><ul><li><b>ทางการ</b> หน่วยงานรัฐหรือเจ้าของแพลตฟอร์มเอง</li><li><b>งานวิจัย</b> บทความวิชาการหรือการวิเคราะห์ข้อมูล</li><li><b>สื่อและบริษัท</b> สำนักข่าว ธนาคาร หรือบริษัทที่สรุปไว้ ควรเช็กกับต้นทางก่อนใช้ตัดสินใจเรื่องเงิน</li></ul><div class="src" id="all"></div></div></section>
+</main>
+<script>
+{
+const $=i=>document.getElementById(i),A=(s,r=document)=>[...r.querySelectorAll(s)];
+const store={get(k,d){try{return JSON.parse(localStorage.getItem('boat-'+k))??d}catch{return d}},set(k,v){try{localStorage.setItem('boat-'+k,JSON.stringify(v))}catch{}}};
+const G='ทางการ',R='งานวิจัย',N='สื่อและบริษัท';
+const REF=[0,
+[N,'TheWrap: รายงาน State of Creators 2026 ของ CreatorIQ และ Influencers.club','https://thewrap.com/media-platforms/tv/creators-annual-salary-2026-study'],
+[R,'NBER: Generative AI at Work','https://nber.org/papers/w31161'],
+[N,'Sondhi Talk: Fastwork ประกาศปิดเว็บและแอปเดิมสิ้นปี 2569','https://sondhitalk.com/detail/9690000094794'],
+[N,'Sanook Money: Fastwork ชี้แจงว่าย้ายไป fastwork.com ไม่ได้เลิกกิจการ','https://www.sanook.com/money/958287/'],
+[G,'Upwork Support: Freelancer Service Fee','https://support.upwork.com/hc/en-us/articles/211062538'],
+[N,'SelfEmployed: สรุปรายงาน In-Demand Skills 2026 ของ Upwork','https://www.selfemployed.com/news/ai-freelance-skills-demand-2026/'],
+[G,'Preply Help: Commission model','https://help.preply.com/en/articles/4171383-preply-commission-model'],
+[G,'Udemy Support: Instructor revenue share','https://support.udemy.com/hc/en-us/articles/229605008'],
+[G,'Udemy: การปรับส่วนแบ่งรายได้จากระบบสมาชิก','https://teach.udemy.com/enabling-investment-subscription-terms-update/'],
+[G,'Shopee ไทย: อัตราค่าตอบแทน Shopee Affiliate มีผล 20 เม.ย. 2569','https://help.shopee.co.th/portal/10/article/123898-%E0%B8%AD%E0%B8%B1%E0%B8%95%E0%B8%A3%E0%B8%B2%E0%B8%84%E0%B9%88%E0%B8%B2%E0%B8%95%E0%B8%AD%E0%B8%9A%E0%B9%81%E0%B8%97%E0%B8%99%E0%B8%82%E0%B8%AD%E0%B8%87%E0%B9%82%E0%B8%9B%E0%B8%A3%E0%B9%81%E0%B8%81%E0%B8%A3%E0%B8%A1-Shopee-Affiliate'],
+[G,'Shopee ไทย: ข้อกำหนดและเงื่อนไข Shopee Affiliate Program','https://help.shopee.co.th/portal/4/article/77257-Shopee-Affiliate-Program'],
+[N,'Relevant Audience: TikTok Shop Affiliate ทำงานอย่างไร','https://www.relevantaudience.com/th/%E0%B9%82%E0%B8%86%E0%B8%A9%E0%B8%93%E0%B8%B2-tiktok-ads/tiktok-shop-affiliate-%E0%B8%84%E0%B8%B7%E0%B8%AD%E0%B8%AD%E0%B8%B0%E0%B9%84%E0%B8%A3/'],
+[G,'TikTok Shop ไทย: เงื่อนไขครีเอเตอร์ อัปเดต 29 มิ.ย. 2569','https://seller-th.tiktok.com/university/essay?knowledge_id=6837882170361601'],
+[G,'Lazada ไทย: Affiliate ทำงานอย่างไร','https://pages.lazada.co.th/wow/i/th/corp/affiliate-howitworks?hybrid=1'],
+[G,'อย.: เตือนผู้รีวิวอาหารเสริมเกินจริง','https://www.fda.moph.go.th/news/%E0%B8%A3%E0%B8%B5%E0%B8%A7%E0%B8%B4%E0%B8%A7/'],
+[N,'Marketing Oops: ตัวเลขอีคอมเมิร์ซไทยปี 2569 จาก Priceza','https://www.marketingoops.com/news/seminar-and-forum/ecom-talk-2026/'],
+[N,'FlowAccount: ค่าธรรมเนียม Shopee, Lazada, TikTok Shop ปี 2569','https://flowaccount.com/blog/commission-fees-ecommerce-shopee-lazada-tiktok/'],
+[N,'Thai PBS: สามแพลตฟอร์มลดค่าธรรมเนียม 6 เดือน','https://www.thaipbs.or.th/news/content/571788'],
+[N,'MarketThink: เงื่อนไขและขั้นตอนขอลดค่าธรรมเนียม','https://www.marketthink.co/82038'],
+[G,'readAwrite: ส่วนแบ่งรายได้นักเขียน','https://www.readawrite.com/?action=revenue_sharing'],
+[G,'LINE Creators Market: ส่วนแบ่งและการถอนเงิน','https://help2.line.me/creators/web/categoryId/20002319/3/pc?lang=th'],
+[G,'Adobe Stock: อัตราค่าตอบแทน','https://helpx.adobe.com/stock/contributor/payments-earnings/royalties-pricing/royalty-rates-assets.html'],
+[G,'Amazon KDP: eBook Royalties','https://kdp.amazon.com/us_US/help/topic/G200644210'],
+[G,'Amazon KDP: ช่วงราคาที่กำหนด','https://kdp.amazon.com/en_US/help/topic/G200634560'],
+[G,'Amazon KDP: กติกาเนื้อหาจาก AI','https://kdp.amazon.com/en_US/help/topic/G200672390'],
+[G,'LINE Creators Market: การสร้างสติกเกอร์','https://help2.line.me/creators/web/categoryId/20002318/3/pc?lang=th'],
+[G,'Etsy: Fees & Payments Policy','https://etsy.com/legal/fees'],
+[G,'Etsy Help: ประเทศที่ใช้ Etsy Payments ได้','https://help.etsy.com/hc/articles/115015710408'],
+[N,'Printful: Is print on demand profitable','https://printful.com/blog/is-print-on-demand-profitable'],
+[G,'Adobe Stock: กติกาภาพจาก AI อัปเดต 11 มิ.ย. 2569','https://helpx.adobe.com/stock/contributor/submit-your-content/submit-generative-ai-content/generative-ai-content-guidelines.html'],
+[G,'YouTube Blog: การเปลี่ยนแปลง YouTube Partner Program ปี 2570','https://blog.youtube/news-and-events/youtube-partner-program-updates-2027-new-opportunities-earn/'],
+[G,'YouTube Help: เกณฑ์เข้าร่วมและประเทศที่รองรับ','https://support.google.com/youtube/answer/13429240?hl=en'],
+[G,'YouTube Help: ส่วนแบ่งรายได้','https://support.google.com/youtube/answer/72902?hl=en'],
+[N,'Lilach Bullock: การสร้างรายได้จาก TikTok ในไทย อัปเดต 1 พ.ย. 2569','https://www.lilachbullock.com/sang-rai-dai-jak-tiktok/'],
+[G,'Meta: Facebook Content Monetization','https://creators.facebook.com/tools/facebook-content-monetization/?locale=th_TH'],
+[R,'Ahrefs: Search Traffic Study','https://ahrefs.com/blog/search-traffic-study/'],
+[G,'YouTube Help: นโยบายเนื้อหาที่ไม่เป็นต้นฉบับ','https://support.google.com/youtube/answer/1311392?hl=en'],
+[G,'Google Search Central: การใช้ AI สร้างเนื้อหา','https://developers.google.com/search/docs/fundamentals/using-gen-ai-content?authuser=5'],
+[N,'THE STANDARD: สถิติอาชญากรรมออนไลน์ 1–7 พ.ย. 2569','https://thestandard.co/cybercrime-weekly-stats-job-scam-warning/'],
+[R,'Chague, De-Losso, Giovannetti: Day trading for a living?','https://ideas.repec.org/p/fgv/eesptd/525.html'],
+[R,'Barber และคณะ: The Cross-Section of Speculator Skill, UC Berkeley','https://faculty.haas.berkeley.edu/odean/papers/day%20traders/Day%20Trading%20Skill%20110523.pdf'],
+[G,'FTC สหรัฐฯ: รายงานเอกสารรายได้ธุรกิจเครือข่าย','https://www.ftc.gov/node/86215'],
+[G,'ก.ล.ต.: คำเตือนการหลอกลงทุน 2569','https://www.sec.or.th/TH/Template3/Articles/2569/280569.pdf'],
+[N,'PEAK: ภาษีอินฟลูเอนเซอร์และ affiliate','https://www.peakaccount.com/blog/tax/personal-income-tax/influencer-affiliate-tax'],
+[G,'กรมสรรพากร: วิธีกรอก ภ.ง.ด.90 ปีภาษี 2568','https://www.rd.go.th/fileadmin/tax_pdf/pit/2568/Ins90_241268.pdf'],
+[N,'ธนาคารกสิกรไทย: ภาษีสำหรับคนขายของออนไลน์','https://www.kasikornbank.com/special/pages/tax-for-mol.aspx'],
+[N,'PEAK: ภาษีครีเอเตอร์และฟรีแลนซ์ 2569','https://www.peakaccount.com/blog/tax/personal-income-tax/online-content-creator-how-to-pay-taxes'],
+[G,'กรมสรรพากร: เงินได้ขั้นต่ำที่ต้องยื่นแบบ','https://www.rd.go.th/551.html'],
+[G,'กรมสรรพากร: วิธีกรอก ภ.ง.ด.94 ปีภาษี 2569','https://www.rd.go.th/fileadmin/tax_pdf/pit/2569/Ins94_160669.pdf'],
+[N,'ธนาคารกสิกรไทย: จดทะเบียนพาณิชย์ 2026','https://www.kasikornbank.com/th/kbiz/article/pages/commercial-registration.aspx']];
+const CH=[['home','หน้าปก',''],['ch-1','ก่อนลงเรือ รู้ความจริงก่อน','รายได้จริง ที่มาของเงิน และวิธีอ่านเล่มนี้'],['ch-2','แผนที่ความลึกของ 14 วิธี','เทียบทุกวิธีในภาพเดียว'],['ch-3','ขายฝีมือ งานฟรีแลนซ์','รับจ้างและบริการที่ใช้ AI ช่วย'],['ch-4','ขายความรู้ สอนออนไลน์','สอนสดและคอร์สสำเร็จรูป'],['ch-5','เป็นนายหน้า ทำ Affiliate','Shopee, TikTok Shop, Lazada และเครื่องคำนวณ'],['ch-6','เปิดร้านบนมาร์เก็ตเพลส','ต้นทุน ค่าธรรมเนียม และส่วนลดช่วงนี้'],['ch-7','ทำครั้งเดียว ขายได้หลายครั้ง','อีบุ๊ก สติกเกอร์ เทมเพลต เสื้อ ภาพสต็อก'],['ch-8','เป็นครีเอเตอร์','YouTube, TikTok, Facebook และบล็อก'],['ch-9','ใช้ AI ให้ได้เงินจริง','สี่ระดับ ตัวอย่างแพ็กเกจ และข้อจำกัด'],['ch-10','ระวังจระเข้','กลโกงและทางที่โอกาสต่ำมาก'],['ch-11','ภาษีและเอกสาร','ยื่นอะไร เมื่อไร พร้อมตัวอย่าง'],['ch-12','เลือกเรือ แล้วออกพาย','แบบเลือกวิธีและแผน 30 วัน'],['refs','ที่มาของข้อมูลทั้งหมด','50 แหล่ง']];
+const CAT={sv:['ขายฝีมือ','#ffc43a'],sell:['ขายของ','#e02f4a'],mid:['นายหน้า','#ff8a3c'],dig:['สินค้าดิจิทัล','#8a5bb0'],att:['คอนเทนต์','#2f6fb5']};
+// id:[ชื่อ,หมวด,เริ่มยาก,ได้เงินยาก,เงินเริ่มต้น,เวลาถึงเงินก้อนแรก,บท,เหมาะกับ,ระดับทุน,ระดับเวลา,ชั่วโมงขั้นต่ำ]
+const M={used:['ขายของที่มีอยู่แล้ว','sell',1,1,'0 บาท','ไม่กี่วัน',6,'goods none',0,1,1],
+free:['ฟรีแลนซ์','sv',2,2,'แทบ 0 บาท','2–8 สัปดาห์',3,'skill none',0,1,2],
+teach:['สอนสดออนไลน์','sv',2,2,'แทบ 0 บาท','2–8 สัปดาห์',4,'know',0,1,1],
+aisv:['บริการที่ใช้ AI ช่วย','sv',2,3,'ค่าเครื่องมือ','1–3 เดือน',3,'skill make',1,2,2],
+aff:['Affiliate','mid',1,3,'แทบ 0 บาท','1–6 เดือน',5,'talk none',0,2,2],
+shop:['ร้านบนมาร์เก็ตเพลส','sell',2,3,'1,000–10,000 บาท','1–3 เดือน',6,'goods',2,2,2],
+ebook:['อีบุ๊ก','dig',2,3,'แทบ 0 บาท','2–6 เดือน',7,'know make',0,2,1],
+stick:['สติกเกอร์ LINE','dig',2,4,'แทบ 0 บาท','2–6 เดือน',7,'make',0,2,1],
+file:['เทมเพลตและไฟล์','dig',2,4,'หลักร้อยบาท','3–6 เดือน',7,'make skill',1,2,2],
+pod:['พิมพ์ตามสั่ง','dig',2,4,'หลักร้อยบาท','3–6 เดือน',7,'make',1,2,2],
+stock:['ภาพสต็อก','dig',2,4,'0 บาทถ้ามีกล้อง','3–12 เดือน',7,'make',0,3,1],
+course:['คอร์สสำเร็จรูป','sv',3,4,'ค่าไมค์และเวลา','3–12 เดือน',4,'know',1,3,3],
+video:['ช่องวิดีโอ','att',1,5,'แทบ 0 บาท','6–24 เดือน',8,'talk',0,3,3],
+blog:['บล็อกและเว็บไซต์','att',2,5,'หลักร้อยถึงพันบาทต่อปี','6–24 เดือน',8,'make know',1,3,2]};
+const LV=[0,['ตื้นแค่ข้อเท้า','ลูกค้าคนเดียวก็ได้เงิน'],['ถึงเข่า','ต้องมีฝีมือและหาลูกค้าเอง'],['ถึงเอว','ต้องมีระบบ และขายได้หลายครั้ง'],['ถึงอก','ต้องมีหลายชิ้นงานหรือมีคนตาม'],['น้ำลึก','ต้องทำต่อเนื่องเป็นปี']];
+
+/* ---------- ภาพประกอบ ---------- */
+let n=0;
+const P=(d,f,x='')=>`<path d="${d}" fill="${f}" ${x}/>`,RC=(x,y,w,h,f,r=0,e='')=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${r}" fill="${f}" ${e}/>`,CI=(x,y,r,f)=>`<circle cx="${x}" cy="${y}" r="${r}" fill="${f}"/>`,T=(x,y,s,t,f='#0c2b30')=>`<text x="${x}" y="${y}" font-size="${s}" text-anchor="middle" fill="${f}" font-family="Chonburi,Thonburi,sans-serif">${t}</text>`,at=(x,y,s,c,k='')=>`<g transform="translate(${x} ${y}) scale(${s})"><g class="${k}">${c}</g></g>`;
+const hull=(c='#a4532a',d='#7c3819',l='#e39a5b')=>P('M-165,-24C-150,30-100,54 0,54C100,54 150,30 172,-30C140,-6 80,4 0,4C-80,4-140,-4-165,-24Z',c)+P('M-126,24C-90,47-50,54 0,54C100,54 150,30 172,-30C152,10 92,33 0,33C-60,33-100,31-126,24Z',d)+`<path d="M-165,-24C-140,-4-80,4 0,4C80,4 140,-6 172,-30" fill="none" stroke="${l}" stroke-width="7" stroke-linecap="round"/><ellipse cx="0" cy="56" rx="150" ry="7" fill="#033c43" opacity=".35"/><path d="M-190,62H-120M-60,68H70M130,60H200" stroke="#d9f6ef" stroke-width="4" stroke-linecap="round" opacity=".7"/>`;
+const man=(x,sh='#2b5fa8',pad=1,hat=1)=>`<g transform="translate(${x} 0)">${P('M-32,24C-36,-38-24,-60 0,-62C24,-60 36,-38 32,24Z',sh)}${P('M6,-61C26,-58 36,-38 32,24H12C18,-10 18,-40 6,-61Z','#0003')}${RC(-7,-72,14,16,'#c98a5c')}${CI(0,-86,21,'#dca06f')}${P('M-21,-88C-22,-112 22,-112 21,-88C10,-96-10,-96-21,-88Z','#2a1a14')}${CI(-7,-83,2.4,'#2a1a14')}${CI(8,-83,2.4,'#2a1a14')}<path d="M-6,-75Q1,-69 8,-75" stroke="#7a3b22" stroke-width="2.4" fill="none" stroke-linecap="round"/>${hat?P('M-48,-92L-17,-122H17L48,-92C22,-85-22,-85-48,-92Z','#efc063')+P('M17,-122L48,-92C36,-88 22,-87 8,-87L4,-122Z','#d19a3b')+`<path d="M-32,-108H32" stroke="#b97f28" stroke-width="2"/>`:''}${pad?`<path d="M46,-78L96,62" stroke="#6b3a1c" stroke-width="7" stroke-linecap="round"/>${P('M84,34L104,28L116,74C110,86 98,86 94,78Z','#8d5128')}<path d="M22,-42Q44,-46 56,-48" stroke="${sh}" stroke-width="15" stroke-linecap="round" fill="none"/>${CI(58,-46,8,'#dca06f')}`:''}</g>`;
+const box=(x,y,w,h)=>RC(x,y,w,h,'#d69a5c',3)+RC(x+w*.72,y,w*.28,h,'#b97c42',3)+RC(x+w*.4,y,w*.16,h,'#f3d9a8')+RC(x+6,y+h-14,w*.26,8,'#fff');
+const board=(x,y,w,h,t,s=20,f='#fff',c='#0c2b30',l=60)=>RC(x-4,y+h-4,8,l,'#6b3a1c')+RC(x-w/2,y,w,h,f,7)+T(x,y+h/2+s*.35,s,t,c);
+const para=(x,y,a='#e02f4a',b='#fff')=>`<g transform="translate(${x} ${y})">${RC(-3,-10,6,140,'#6b3a1c')}${P('M-92,0C-80,-60 80,-60 92,0C62,-9 32,-9 0,0C-32,-9-62,-9-92,0Z',a)}${P('M-31,-5C-26,-40-12,-46 0,-46C12,-46 26,-40 31,-5C20,-8 10,-5 0,0C-10,-5-20,-8-31,-5Z',b)}${P('M61,-7C56,-34 34,-44 0,-46C60,-46 84,-28 92,0C82,-4 72,-6 61,-7Z','#0002')}</g>`;
+const palm=(x,y,s)=>at(x,y,s,`<path d="M0,0C8,-50 4,-90 14,-140" stroke="#5a4a2c" stroke-width="11" fill="none"/>`+[[-80,-130],[-62,-172],[-6,-200],[70,-186],[100,-140],[76,-104]].map(([a,b])=>P(`M14,-140Q${(a+14)/2},${b-26} ${a},${b+24}Q${(a+14)/2+4},${b+6} 14,-140Z`,'#2e8a5c')).join(''));
+const house=(x,y,s,w='#c8763a')=>at(x,y,s,RC(-60,0,8,60,'#5a3018')+RC(52,0,8,60,'#5a3018')+RC(-6,0,8,60,'#5a3018')+RC(-72,-62,144,66,w)+RC(26,-62,46,66,'#0002')+RC(-46,-44,30,30,'#4b2412')+RC(-8,-48,28,52,'#4b2412')+P('M-92,-58C-60,-74-24,-110 0,-140C24,-110 60,-74 92,-58Z','#8e2f27')+P('M0,-140C24,-110 60,-74 92,-58H34C24,-90 12,-116 0,-140Z','#6d201c'));
+const S=(c,o={})=>{const i='g'+n++,y=o.y||330;return `<svg viewBox="0 0 1200 560" preserveAspectRatio="xMidYMid slice" role="img" aria-label="${o.a||''}"><defs><linearGradient id="${i}a" x2="0" y2="1"><stop stop-color="${o.s1||'#ffd27a'}"/><stop offset="1" stop-color="${o.s2||'#ffecc2'}"/></linearGradient><linearGradient id="${i}b" x2="0" y2="1"><stop stop-color="#5cc3bd"/><stop offset="1" stop-color="#0a747b"/></linearGradient></defs>${RC(0,0,1200,560,`url(#${i}a)`)}${CI(o.sx||860,150,62,o.sun||'#fff4d6')}${P('M0,262C140,214 260,252 380,236C520,214 640,262 780,234C920,208 1060,250 1200,226V360H0Z','#a9cf9f')}${P('M0,300C160,262 300,300 470,282C640,262 800,304 960,280C1060,268 1140,284 1200,276V360H0Z','#5fa87c')}${o.bg||''}${RC(0,y,1200,560-y,`url(#${i}b)`)}<path d="M80,${y+26}H210M330,${y+16}H410M930,${y+22}H1080M700,${y+14}H760M20,${y+150}H150M1010,${y+140}H1170M420,${y+196}H560" stroke="#d9f6ef" stroke-width="4" stroke-linecap="round" opacity=".55"/>${c}</svg>`};
+const side=palm(130,345,1.1)+house(270,310,1)+house(960,312,1.05,'#d98b48')+palm(1090,345,1.2);
+const cam=RC(-34,-30,68,44,'#1f2a30',7)+CI(0,-8,17,'#4d6a75')+CI(0,-8,9,'#0c1417')+RC(-24,-38,20,10,'#1f2a30',3)+CI(24,-21,4,'#e02f4a');
+const robot=RC(-34,-58,68,80,'#eef6f7',14)+RC(12,-58,22,80,'#c7dadd',14)+RC(-38,-122,76,56,'#eef6f7',18)+RC(-28,-110,56,32,'#0c3b42',12)+CI(-12,-94,6,'#7ff0df')+CI(12,-94,6,'#7ff0df')+`<path d="M0,-122V-140M-34,-40Q-60,-36-66,-30" stroke="#9fb9bd" stroke-width="8" stroke-linecap="round"/>`+CI(0,-144,8,'#ffc43a')+`<path d="M-58,-66L-104,66" stroke="#6b3a1c" stroke-width="7" stroke-linecap="round"/>`+P('M-94,36L-112,30L-124,76C-118,88-106,88-102,80Z','#8d5128')+CI(-67,-34,9,'#9fb9bd');
+const book=(x,y,c,t='')=>RC(x,y,54,74,c,4)+RC(x,y,9,74,'#0003',3)+RC(x+17,y+14,28,16,'#fff',2)+T(x+31,y+58,16,t,'#fff');
+const lap=RC(-46,-58,92,60,'#26343a',6)+RC(-40,-52,80,48,'#c9f2ea')+`<path d="M-30,-40H8M-30,-28H22M-30,-16H-4" stroke="#0a747b" stroke-width="5" stroke-linecap="round"/>`+RC(-56,0,112,8,'#8fa3a8',4);
+const ART={
+cover:()=>S(at(330,392,.8,para(20,-120,'#ff8a3c')+box(-110,-46,56,50)+box(-52,-36,48,42)+box(-100,-84,44,38)+man(66,'#e02f4a',0)+hull('#3f7f5f','#2b5b43','#a7d6b4'),'bob')+at(890,382,.82,at(-70,-22,1.1,cam)+RC(-74,-10,5,30,'#1f2a30')+man(30,'#8a5bb0')+hull('#2f6fb5','#1f4e85','#a9ccee'),'bob')+at(600,452,1.35,para(-88,-120)+book(-128,-66,'#e02f4a','ก')+book(-68,-62,'#ffc43a','ข')+book(-100,-80,'#2f6fb5','ค')+at(6,-4,.72,lap)+man(82)+hull(),'bob'),{bg:side+house(600,306,.9,'#e0a35c'),a:'ตลาดน้ำยามเช้า มีเรือขายพัสดุ เรือครีเอเตอร์ และเรือขายหนังสือกับงานฝีมือ'}),
+start:()=>S(RC(0,430,430,130,'#8d5128')+RC(0,430,430,14,'#c98a4f')+RC(350,440,22,120,'#5a3018')+at(330,440,1.5,man(0,'#e02f4a',0))+at(740,430,1.35,hull('#c9772f','#985218','#f3bd7a')+RC(-60,-10,120,14,'#e39a5b',4),'bob')+`<path d="M425,470Q500,520 560,452" stroke="#f3e2b8" stroke-width="6" fill="none"/>`+board(590,160,300,64,'น้ำลึกแค่ไหน ดูก่อน',28,'#ffc43a')+RC(586,220,8,130,'#6b3a1c'),{bg:side,a:'คนยืนบนท่าน้ำกำลังมองเรือก่อนลง'}),
+free:()=>S(at(600,420,1.6,at(-70,-4,1,lap)+board(-6,-150,92,44,'รับงาน',22,'#ffc43a','#0c2b30',116)+man(74)+hull(),'bob')+at(250,400,.7,man(0,'#e02f4a')+hull('#3f7f5f','#2b5b43','#a7d6b4'),'bob'),{bg:side,s1:'#9fdcf0',s2:'#e5f7f4',a:'ฟรีแลนซ์นั่งทำงานกับแล็ปท็อปบนเรือ มีป้ายรับงาน'}),
+teach:()=>S(at(680,416,1.5,RC(-148,-128,130,92,'#6b3a1c',5)+RC(-141,-121,116,78,'#1f5a45')+T(-84,-84,30,'ก ข ค','#fff')+T(-84,-54,20,'A B C','#ffc43a')+RC(-138,-40,7,40,'#6b3a1c')+RC(-34,-40,7,40,'#6b3a1c')+man(48,'#e02f4a')+hull(),'bob')+at(310,440,1,man(-44,'#ffc43a',0,0)+man(34,'#2f6fb5',0,0)+hull('#2f6fb5','#1f4e85','#a9ccee'),'bob'),{bg:side,s1:'#ffc9b0',s2:'#fff0dc',a:'ครูสอนหนังสือบนเรือ มีนักเรียนสองคนในเรืออีกลำ'}),
+aff:()=>S(at(860,398,1.15,para(0,-130,'#ffc43a')+box(-90,-50,60,54)+box(-24,-42,52,46)+box(-70,-88,46,38)+man(70,'#8a5bb0',0)+hull('#3f7f5f','#2b5b43','#a7d6b4'),'bob')+at(420,436,1.5,P('M-60,-84L16,-124V-28L-60,-62Z','#ffc43a')+P('M-60,-73V-62L16,-28V-60Z','#d99a13')+RC(-82,-86,24,26,'#e02f4a',5)+`<path d="M34,-100L62,-116M38,-76H72M34,-52L62,-36" stroke="#e02f4a" stroke-width="7" stroke-linecap="round"/>`+man(-104,'#2b5fa8',0)+hull(),'bob')+`<path d="M560,300Q690,180 800,262" stroke="#e02f4a" stroke-width="7" stroke-dasharray="4 16" stroke-linecap="round" fill="none"/>`+P('M812,274L786,264L806,246Z','#e02f4a'),{bg:side,a:'นายหน้าถือโทรโข่งชี้ทางไปยังเรือขายของอีกลำ'}),
+shop:()=>S(at(600,424,1.65,para(-50,-134)+box(-136,-52,62,56)+box(-70,-58,66,62)+box(-120,-92,54,42)+box(-60,-98,50,42)+box(0,-40,40,44)+man(84,'#ff8a3c')+hull(),'bob')+at(1000,380,.7,box(-60,-44,52,48)+man(40,'#2b5fa8')+hull('#2f6fb5','#1f4e85','#a9ccee'),'bob'),{bg:side,s1:'#9fdcf0',s2:'#e5f7f4',a:'เรือขายของเต็มไปด้วยกล่องพัสดุใต้ร่ม'}),
+digi:()=>S([[250,372,.5],[430,384,.7],[660,410,1],[950,452,1.4]].map(([x,y,s],i)=>at(x,y,s,book(-100,-70,'#e02f4a','ก')+book(-38,-70,'#ffc43a','ก')+(i==3?man(70,'#8a5bb0'):book(24,-70,'#2f6fb5','ก'))+hull('#8a5bb0','#643e85','#d2b4ea'),'bob')).join(''),{bg:palm(130,345,1.1)+house(780,308,.9),s1:'#d9c6f0',s2:'#fff0e2',sx:470,a:'เรือขายหนังสือเล่มเดียวกันเรียงต่อกันหลายลำ สื่อว่าทำครั้งเดียวขายซ้ำได้'}),
+cam:()=>S(at(740,424,1.5,`<circle cx="-20" cy="-96" r="40" fill="none" stroke="#fff" stroke-width="11"/>`+RC(-23,-56,6,60,'#1f2a30')+RC(-34,-118,28,46,'#1f2a30',5)+RC(-31,-113,22,36,'#7fdcd3')+man(76,'#e02f4a',0)+box(-120,-40,48,44)+hull(),'bob')+at(330,410,1,at(-20,-46,1.2,cam)+RC(-23,-34,6,40,'#1f2a30')+man(60,'#2b5fa8')+hull('#2f6fb5','#1f4e85','#a9ccee'),'bob')+[[560,170],[600,120],[640,190]].map(([x,y],i)=>at(x,y,1+i*.2,P('M0,14C-30,-8-14,-26 0,-10C14,-26 30,-8 0,14Z','#e02f4a'))).join(''),{bg:side,s1:'#ffb59a',s2:'#ffe9c9',a:'ครีเอเตอร์ถ่ายคลิปบนเรือ มีไฟวงแหวนและกล้อง'}),
+ai:()=>S(at(600,424,1.7,at(-58,0,1,robot)+man(66,'#e02f4a')+RC(-14,-34,38,38,'#ffc43a',4)+T(5,-8,18,'งาน')+hull(),'bob'),{bg:side,s1:'#8fd9d2',s2:'#e8f8ef',a:'หุ่นยนต์ช่วยพายเรือ โดยมีคนเป็นผู้คัดท้าย'}),
+croc:()=>S(P('M210,452C270,404 350,392 430,396C436,348 506,340 520,390C640,384 790,394 926,416C962,404 986,420 982,446C980,470 940,474 900,472H240Z','#4f8a55')+P('M210,452L240,472H900C940,474 980,470 982,446C880,456 700,446 540,446C420,446 300,440 210,452Z','#35663d')+CI(476,382,20,'#ffe27a')+P('M476,364C484,374 484,390 476,400C468,390 468,374 476,364Z','#16241a')+CI(946,420,6,'#24472b')+Array.from({length:11},(_,i)=>P(`M${590+i*32},446L${606+i*32},474L${620+i*32},446Z`,'#fff')).join('')+[270,316,362].map(x=>P(`M${x},412L${x+18},380L${x+36},402Z`,'#35663d')).join('')+RC(690,220,12,180,'#6b3a1c')+RC(520,120,352,116,'#e02f4a',12)+T(696,170,34,'งานง่าย รายได้ดี','#fff')+T(696,214,26,'แค่โอนมัดจำก่อน','#ffe27a')+RC(0,476,1200,90,'#0a747b')+`<path d="M180,482H980M260,502H420M700,510H900" stroke="#d9f6ef" stroke-width="5" stroke-linecap="round" opacity=".7"/>`+at(300,520,.55,man(0)+hull()),{bg:palm(90,345,1.2)+palm(1110,345,1.2),s1:'#5b7f9c',s2:'#f2c79a',sun:'#ffe9b8',sx:300,a:'จระเข้ซ่อนในน้ำ ชูป้ายงานง่าย รายได้ดี แค่โอนมัดจำก่อน'}),
+tax:()=>S(RC(560,404,640,170,'#8d5128')+RC(560,404,640,14,'#c98a4f')+RC(600,416,20,140,'#5a3018')+at(860,410,1.35,man(0,'#e9eef0',0,0)+RC(-90,-28,180,62,'#6b3a1c',4)+RC(-90,-28,180,10,'#8f5630',4)+RC(-74,-40,56,14,'#fff')+RC(20,-52,40,26,'#e02f4a',4)+RC(34,-66,12,16,'#a31c33',4))+board(1040,150,250,58,'ท่ายื่นภาษี',30,'#ffc43a','#0c2b30',210)+at(330,440,1.35,RC(-100,-60,66,64,'#fff',4)+`<path d="M-90,-46H-46M-90,-32H-46M-90,-18H-60" stroke="#0a747b" stroke-width="5"/>`+man(50)+hull(),'bob'),{bg:palm(130,345,1.1)+house(330,310,.9),s1:'#9fdcf0',s2:'#e5f7f4',sx:560,a:'เรือเข้าเทียบท่ายื่นภาษี มีเจ้าหน้าที่นั่งที่โต๊ะ'}),
+plan:()=>S(P('M420,560C470,470 300,400 140,360H330C470,384 560,420 600,450C660,410 760,380 900,356H1100C900,396 740,470 780,560Z','#9be0d8','opacity=".5"')+RC(592,190,16,200,'#6b3a1c')+P('M600,196H770L800,222L770,248H600Z','#ffc43a')+T(690,232,26,'น้ำตื้นก่อน')+P('M600,262H430L400,288L430,314H600Z','#e02f4a')+T(510,298,26,'น้ำลึกทีหลัง','#fff')+at(600,474,1.35,P('M-120,-70L-50,-84V-12L-120,2Z','#fff')+`<path d="M-110,-20Q-90,-60-62,-66" stroke="#e02f4a" stroke-width="5" stroke-dasharray="7 6" fill="none"/>`+man(40)+hull(),'bob'),{bg:side,a:'คนพายเรือถึงทางแยก มีป้ายบอกน้ำตื้นก่อน น้ำลึกทีหลัง'})};
+const mini=c=>`<svg viewBox="-180 -130 360 200" aria-hidden="true">${man(0,c,0)}${hull()}</svg>`;
+const gauge=d=>{const y=[0,171,158,136,104,68][d],i='q'+n++;return `<svg viewBox="0 0 92 190" preserveAspectRatio="xMidYMax slice" role="img" aria-label="ความลึกระดับ ${d} จาก 5"><rect width="92" height="190" fill="#ffe3a6"/><g transform="translate(46 128) scale(.98)">${RC(-17,18,13,36,'#24466f')}${RC(4,18,13,36,'#24466f')}${man(0,'#e02f4a',0,0)}</g><rect y="${y}" width="92" height="190" fill="#0a747b" opacity=".72"/><path d="M0,${y}q11.5,-9 23,0t23,0t23,0t23,0" fill="none" stroke="#fff" stroke-width="4"/></svg>`};
+
+A('[data-art]').forEach(e=>e.innerHTML=ART[e.dataset.art]());
+$('fleet').innerHTML=Array.from({length:100},(_,i)=>`<svg viewBox="-20 -16 40 26" width="100%" aria-hidden="true">${P('M-18,-2C-14,8 14,8 18,-3C10,1-10,1-18,-2Z',i<67?'#e02f4a':'#2a9d9a')}${CI(0,-7,5,i<67?'#e02f4a':'#2a9d9a')}</svg>`).join('');
+const card=(k,why='')=>{const m=M[k];return `<div class="card">${gauge(m[3])}<div><h3>${m[0]}</h3><dl><dt>ประเภท</dt><dd>${CAT[m[1]][0]}</dd><dt>เริ่ม</dt><dd>${'●'.repeat(m[2])}${'○'.repeat(5-m[2])}</dd><dt>ได้เงินจริง</dt><dd>${'●'.repeat(m[3])}${'○'.repeat(5-m[3])} ${LV[m[3]][0]}</dd><dt>เงินเริ่มต้น</dt><dd>${m[4]}</dd><dt>เงินก้อนแรก</dt><dd>${m[5]}</dd></dl>${why}</div></div>`};
+A('[data-m]').forEach(e=>e.innerHTML=e.dataset.m.split(',').map(k=>card(k)).join(''));
+A('[data-bars]').forEach(e=>{const r=JSON.parse(e.dataset.bars),mx=Math.max(...r.map(x=>x[2]));e.innerHTML=r.map(x=>`<div><span>${x[0]}</span><b>${x[1]}</b><i class="${x[3]||''}" style="width:${x[2]/mx*100}%"></i></div>`).join('')});
+
+/* แผนที่ */
+let cat='all';
+const map=()=>{$('flt').innerHTML=[['all','ทั้งหมด'],...Object.entries(CAT).map(([k,v])=>[k,v[0]])].map(([k,t])=>`<button data-c="${k}" aria-pressed="${k==cat}">${t}</button>`).join('');
+$('map').innerHTML=[1,2,3,4,5].map(l=>{const r=Object.values(M).filter(m=>m[3]==l&&(cat=='all'||m[1]==cat));return `<div class="lv L${l}"><h3>${LV[l][0]}</h3><p>${LV[l][1]}</p><ul>${r.map(m=>`<li><a href="#ch-${m[6]}">${mini(CAT[m[1]][1])}<span><b>${m[0]}</b><small>${CAT[m[1]][0]} · ${m[5]}</small></span></a></li>`).join('')||'<li>ไม่มีวิธีในหมวดนี้</li>'}</ul></div>`}).join('')};
+map();$('flt').onclick=e=>{const b=e.target.closest('button');if(b){cat=b.dataset.c;map();A('#flt button').find(x=>x.dataset.c==cat).focus()}};
+
+A('h1').forEach(h=>h.innerHTML=h.textContent.split(' ').map(w=>`<span>${w}</span>`).join(' '));
+/* อ้างอิง */
+const li=i=>`<li data-n="${i}"><b>${i}</b><a href="${REF[i][2]}" target="_blank" rel="noopener">${REF[i][1]}</a><small>${REF[i][0]}</small></li>`;
+CH.forEach(([id],i)=>{const pg=$(id),txt=pg.querySelector('.txt'),set=new Set;
+A('sup',pg).forEach(s=>{const k=+s.textContent;set.add(k);s.innerHTML=`<a href="${REF[k][2]}" data-k="${k}" aria-label="ที่มาหมายเลข ${k}">[${k}]</a>`});
+if(set.size)txt.insertAdjacentHTML('beforeend',`<div class="src"><h2>ที่มาของบทนี้</h2><ol>${[...set].sort((a,b)=>a-b).map(li).join('')}</ol></div>`);
+if(i)txt.insertAdjacentHTML('beforeend',`<div class="nav"><a class="btn alt" href="#${CH[i-1][0]}">ก่อนหน้า</a>${CH[i+1]?`<a class="btn" href="#${CH[i+1][0]}">บทถัดไป</a>`:''}</div>`)});
+$('all').innerHTML=`<ol>${REF.slice(1).map((_,i)=>li(i+1)).join('')}</ol>`;
+document.addEventListener('click',e=>{const a=e.target.closest('sup a');if(!a)return;e.preventDefault();const t=a.closest('.pg').querySelector(`.src [data-n="${a.dataset.k}"]`);A('.hit').forEach(x=>x.classList.remove('hit'));t.classList.add('hit');t.scrollIntoView({block:'center'});t.querySelector('a').focus({preventScroll:true})});
+
+/* คำสั่ง AI */
+A('.pr').forEach(e=>{const t=e.textContent.trim();e.innerHTML='<h3 style="margin:0">คำสั่งสำหรับ AI</h3><p></p><button>คัดลอก</button>';e.querySelector('p').textContent=t;const b=e.querySelector('button');b.onclick=async()=>{try{await navigator.clipboard.writeText(t);b.textContent='คัดลอกแล้ว'}catch{const r=document.createRange();r.selectNodeContents(e.querySelector('p'));getSelection().removeAllRanges();getSelection().addRange(r);b.textContent='เลือกข้อความไว้ให้แล้ว กดคัดลอกได้เลย'}setTimeout(()=>b.textContent='คัดลอก',3000)}});
+
+/* เครื่องคำนวณ */
+const cf=['c-goal','c-price','c-rate','c-extra','c-conv'],nf=(x,d=0)=>x.toLocaleString('th-TH',{maximumFractionDigits:d});
+const calc=()=>{const [g,p,r,x,c]=cf.map(i=>+$(i).value),per=Math.min(p*r/100,225)+p*x/100;
+if(!(g>0&&p>0&&per>0&&c>0)){$('c-out').textContent='ใส่ตัวเลขที่มากกว่า 0 เพื่อดูผล';return}
+const o=Math.ceil(g/per-1e-9);$('c-out').innerHTML=`ได้ค่าคอมชิ้นละ ${nf(per,2)} บาท ต้องขายให้ได้<br><strong>${nf(o)} ออเดอร์ต่อเดือน</strong><br>หรือราว ${nf(Math.ceil(o/30))} ออเดอร์ต่อวัน และต้องมีคนกดลิงก์ประมาณ ${nf(Math.ceil(o/c*100-1e-9))} ครั้งต่อเดือน`};
+/* แบบเลือกเรือ */
+const qf=['q1','q2','q3','q4'];
+const quiz=()=>{const [h,t,c,w]=qf.map(i=>$(i).value);
+const r=Object.entries(M).map(([k,m])=>{let s=0,y=[];if(m[7].split(' ').includes(h)){s+=5;y.push('ใช้สิ่งที่คุณมีอยู่แล้ว')}if(m[8]<=+c){s+=2;if(!m[8])y.push('แทบไม่ต้องลงทุน')}else s-=4*(m[8]-c);if(m[9]<=+w){s+=2;y.push('ทันเวลาที่ต้องการ')}else s-=3*(m[9]-w);if(m[10]<=+t)s+=1;else s-=2;return{k,s:s-m[3]*.3,y}}).sort((a,b)=>b.s-a.s).slice(0,3);
+$('q-out').innerHTML=r.map(({k,y})=>card(k,`<p style="font-size:15px;line-height:1.6">${y.join(' ')}<br><a href="#ch-${M[k][6]}">อ่านบทที่ ${M[k][6]}</a></p>`)).join('')};
+const sv=store.get('form',{});[...cf,...qf].forEach(i=>{if(sv[i]!=null)$(i).value=sv[i];$(i).addEventListener('input',()=>{sv[i]=$(i).value;store.set('form',sv);calc();quiz()})});calc();quiz();
+/* แผน */
+const PL=[['สัปดาห์ที่ 1 สำรวจน้ำ',['เลือกหนึ่งวิธีจากแบบด้านบน','ศึกษาคนที่ทำอยู่แล้ว 10 ราย จดราคาและจุดที่ลูกค้าบ่น','คุยกับคนที่อาจเป็นลูกค้า 5 คน']],['สัปดาห์ที่ 2 ต่อเรือ',['ทำตัวอย่างหรือสินค้าชิ้นแรกให้เสร็จ','ให้คนจริง 3 คนดูแล้วแก้หนึ่งรอบ','ตั้งราคาหลังหักค่าธรรมเนียมทุกอย่าง']],['สัปดาห์ที่ 3 ออกจากท่า',['ลงขายหรือเผยแพร่ชิ้นแรก','เสนอขายหรือเผยแพร่เพิ่มทุกวันรวม 7 ครั้ง','ตอบทุกคำถามและจดไว้ใช้ทำชิ้นถัดไป']],['สัปดาห์ที่ 4 ดูเข็มทิศ',['นับตัวเลข คนเห็น คนถาม คนจ่าย','ทำซ้ำสิ่งที่ได้ผลที่สุดอีก 5 ครั้ง','จดรายรับรายจ่ายและตัดสินใจว่าจะไปต่อหรือเปลี่ยน']]];
+$('plan').innerHTML=PL.map(([h,t],i)=>`<h3>${h}</h3><ul class="chk">${t.map((x,j)=>`<li><label><input type="checkbox" id="p${i}${j}"><span>${x}</span></label></li>`).join('')}</ul>`).join('');
+const ck=store.get('check',{});A('.chk input').forEach(e=>{e.checked=!!ck[e.id];e.onchange=()=>{ck[e.id]=e.checked;store.set('check',ck)}});
+
+/* เปิดหน้า */
+A('[data-toc]').forEach(e=>e.innerHTML=CH.map(([id,t,s],i)=>i||e.closest('dialog')?`<li><a href="#${id}"><i>${i&&id!='refs'?i:''}</i><span>${t}<small>${s}</small></span></a></li>`:'').join(''));
+let cur=0,fs=store.get('fs',17);
+const prog=()=>{const h=document.documentElement,m=h.scrollHeight-innerHeight;$('prog').style.width=(cur?((cur-1+Math.min(1,m>0?h.scrollTop/m:1))/(CH.length-1))*100:0)+'%'};
+const last=()=>{const l=store.get('last',0);if(l>0&&CH[l]){$('go').href='#'+CH[l][0];$('go').textContent=`อ่านต่อ${l<13?` บทที่ ${l}`:''}`}};
+const show=()=>{const i=Math.max(0,CH.findIndex(c=>'#'+c[0]==location.hash));cur=i;CH.forEach(([id],j)=>$(id).hidden=j!=i);$('now').textContent=i?(i<13?`บทที่ ${i} `:'')+CH[i][1]:'พายเรือหาเงินออนไลน์';if($('dlg').open)$('dlg').close();if(i)store.set('last',i);last();scrollTo(0,0);prog()};
+addEventListener('hashchange',show);addEventListener('scroll',prog,{passive:true});
+$('menu').onclick=$('now').onclick=()=>$('dlg').showModal();$('x').onclick=()=>$('dlg').close();$('dlg').onclick=e=>{if(e.target==$('dlg'))$('dlg').close()};
+A('.toc a').forEach(a=>a.addEventListener('click',()=>{if($('dlg').open)$('dlg').close()}));
+const size=d=>{fs=Math.min(23,Math.max(15,fs+d));document.documentElement.style.setProperty('--fs',fs+'px');store.set('fs',fs)};size(0);$('fm').onclick=()=>size(-1);$('fp').onclick=()=>size(1);
+addEventListener('keydown',e=>{if($('dlg').open||e.altKey||e.ctrlKey||e.metaKey||/INPUT|SELECT|TEXTAREA/.test(e.target.tagName))return;const d=e.key=='ArrowRight'?1:e.key=='ArrowLeft'?-1:0;if(d&&CH[cur+d])location.hash=CH[cur+d][0]});
+show();
+}
+</script></body></html>
