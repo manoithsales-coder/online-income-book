@@ -1,109 +1,102 @@
 <!DOCTYPE html>
 <html lang="th"><head><meta charset="utf-8">
 <title>พายเรือหาเงินออนไลน์</title>
-<meta name="claude:search" content="หนังสือดิจิทัลภาษาไทย 22 บท ภาคแรกสอนหาเงินออนไลน์ 14 วิธีที่ทำได้จริง ภาคสองสอนการเงินและการลงทุนทุกระดับความเสี่ยง มีภาพประกอบธีมตลาดน้ำและทะเล เครื่องคำนวณ แผนที่สินทรัพย์ คลังศัพท์ และแหล่งอ้างอิง. Illustrated Thai ebook on online income, personal finance, stocks, bonds, funds, gold, crypto, derivatives, portfolio and tax.">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chonburi&family=IBM+Plex+Sans+Thai+Looped:wght@400;600;700&display=swap">
+<meta name="claude:search" content="แอปเรียนภาษาไทย 22 บท 57 บทเรียนสั้นพร้อมคำถาม เรียนแล้วสร้างเมืองสามมิติริมคลอง ภาคแรกหาเงินออนไลน์ 14 วิธีที่ทำได้จริง ภาคสองการเงินและการลงทุนทุกระดับความเสี่ยง มีเหรียญ วันต่อเนื่อง ทบทวน เครื่องคำนวณ แผนที่สินทรัพย์ คลังศัพท์ และแหล่งอ้างอิง. Gamified Thai learning app on online income, personal finance and investing.">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#8fe0f0">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Mitr:wght@500;600&family=IBM+Plex+Sans+Thai+Looped:wght@400;600;700&display=swap">
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#fff,#06262b);--ink:light-dark(#0c2b30,#e9f6f3);--mut:light-dark(#45656a,#a3c4c4);--soft:light-dark(#dcf3ee,#0d3a40);--line:light-dark(#b5d9d4,#24565b);--link:light-dark(#08666d,#7fdcd3);--river:#0a747b;--deep:#054a52;--mango:#ffc43a;--pink:#e02f4a;--hot:light-dark(#c71f3a,#ff8d9b);--fs:17px}
+:root{color-scheme:light dark;--bg:light-dark(#fff,#141b34);--ink:light-dark(#232b4d,#eef2ff);--mut:light-dark(#5c6688,#aab4d6);--soft:light-dark(#eef6fd,#1e2747);--line:light-dark(#dde6f3,#33406b);--link:light-dark(#1f63c9,#8fc0ff);--hot:light-dark(#c9303c,#ff9a9a);--sea:light-dark(#8fe0f0,#1b4a73);--sea2:light-dark(#4fc4e4,#12365a);--shore:light-dark(#c5f3f8,#2a6690);
+--mango:#ffb51f;--mango2:#d68a00;--coral:#ff6159;--jade:#14a97d;--jade2:#0b7d5b;--blue:#3f86f0;--blue2:#2a61b8;--navy:#2a3a78;--river:#0f8ea0;--deep:#2a3a78;--pink:#ff6159;--fs:17px;--safe:env(safe-area-inset-bottom,0px);--tab:calc(66px + var(--safe))}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
-*{box-sizing:border-box;min-width:0}
-html{scroll-padding-top:72px}
-body{margin:0;background:var(--bg);color:var(--ink);font:400 var(--fs)/1.8 "IBM Plex Sans Thai Looped","Noto Sans Thai Looped",Thonburi,Tahoma,sans-serif;overflow-x:clip}
-h1,h2,h3{font-family:Chonburi,"IBM Plex Sans Thai Looped",Thonburi,sans-serif;font-weight:400;line-height:1.35;margin:0;text-wrap:balance}
-h1{font-size:clamp(32px,5.4vw,50px)}h2{font-size:clamp(23px,3vw,30px);margin:1.35em 0 .3em}h1 span{display:inline-block}h3{font-size:1.18em;margin:1.5em 0 .3em}
-p{margin:.7em 0}a{color:var(--link)}b{font-weight:700}
-button,select,input{font:inherit;font-size:max(16px,1em)}
-:focus-visible{outline:3px solid var(--pink);outline-offset:2px}
-svg{display:block}
-/* bar */
-#bar{position:sticky;top:0;z-index:5;background:var(--deep);color:#fff;display:flex;align-items:center;gap:4px;padding:4px max(12px,calc(50vw - 600px))}
-#bar button{background:none;border:0;color:#fff;min-height:44px;min-width:44px;padding:0 10px;border-radius:8px;cursor:pointer}
-#bar button:hover{background:#ffffff22}
-#bar #now{flex:1;text-align:start;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-#prog{position:absolute;left:0;bottom:0;height:3px;background:var(--mango);width:0}
-dialog{border:0;border-radius:16px;padding:20px;width:min(560px,calc(100vw - 24px));max-height:86vh;background:var(--bg);color:var(--ink)}
-dialog::backdrop{background:#02181ccc}
-.toc{list-style:none;margin:0;padding:0}
-.toc a{display:flex;gap:12px;padding:10px 4px;min-height:48px;text-decoration:none;color:var(--ink);border-bottom:1px solid var(--line);line-height:1.5}
-.toc a:hover{color:var(--link)}.toc i{font-style:normal;font-family:Chonburi;color:var(--hot);width:1.6em;flex:none}
-.toc small{display:block;color:var(--mut);font-size:14px}
-/* pages */
-.pg[hidden]{display:none}
-.art svg{width:100%;height:clamp(230px,40vw,460px)}
-#home .art{position:relative;background:#0a747b}
-#home .art svg{height:clamp(330px,52vw,600px)}
-.head{background:var(--river);color:#fff;padding:clamp(22px,3.5vw,44px) 16px}
-.head>*{max-width:760px;margin-inline:auto}
-.head p{font-size:1.1em;margin-bottom:0}
-.txt{padding:12px 16px 40px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,760px) minmax(0,1fr)}
-.txt>*{grid-column:2}.txt>.wide{grid-column:1/-1;width:100%;max-width:1120px;margin-inline:auto}
-.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:8px 22px;border-radius:10px;border:0;background:var(--mango);color:#2b1c00;font-weight:700;text-decoration:none;cursor:pointer}
-.btn.alt{background:var(--deep);color:#fff}
-.nav{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:36px 0 0}.nav .btn:only-child{grid-column:2}
-sup{line-height:0;font-size:.72em}sup a{text-decoration:none;font-weight:700;padding:6px 2px}
-ul,ol{padding-inline-start:1.4em;margin:.6em 0}li{margin:.35em 0}
-/* method cards */
-.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:14px;margin:18px 0}
-.card{display:grid;grid-template-columns:92px minmax(0,1fr);gap:14px;background:var(--soft);border-radius:14px;overflow:hidden}
-.cards .card:only-child{width:100%;max-width:760px;margin-inline:auto}.card svg{width:92px;height:100%;min-height:176px}
-.card div{padding:12px 14px 14px 0}.card h3{margin:0 0 4px}.card dl{margin:0;display:grid;grid-template-columns:auto minmax(0,1fr);gap:0 10px;font-size:15px;line-height:1.65}
-.card dt{color:var(--mut)}.card dd{margin:0;font-weight:600}
-/* depth map */
-.lv{padding:16px max(16px,calc(50vw - 560px)) 26px;position:relative}
-.lv h3{margin:0}.lv>p{margin:0 0 10px;font-size:15px}
-.lv ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,230px),1fr));gap:10px}
-.lv li{margin:0}.lv a{display:grid;grid-template-columns:52px minmax(0,1fr);gap:10px;align-items:center;background:#fff;color:#0c2b30;border-radius:12px;padding:10px;text-decoration:none;line-height:1.45;height:100%}
-.lv a:hover{background:#fff3d1}.lv a small{display:block;font-size:14px;color:#45656a}.lv a svg{width:52px;height:44px}
-.L1{background:#c4eee6;color:#0c2b30}.L2{background:#86d6ce;color:#0c2b30}.L3{background:#45b3b0;color:#04252a}.L4{background:#0a747b;color:#fff}.L5{background:#043a41;color:#fff}
-.map{margin:20px calc(50% - 50vw)!important;width:100vw!important;max-width:none!important}
-.flt{display:flex;gap:8px;overflow-x:auto;padding:6px 0}.flt button{flex:none;min-height:44px;border-radius:22px;border:1.5px solid var(--line);background:none;color:var(--ink);padding:0 16px;cursor:pointer}.flt [aria-pressed=true]{background:var(--deep);color:#fff;border-color:var(--deep)}
-/* blocks */
-.big{background:var(--mango);color:#2b1c00;border-radius:14px;padding:18px 20px;margin:20px 0}.big strong{display:block;font:400 clamp(34px,6vw,54px)/1.3 Chonburi,sans-serif}.big a{color:#5a2b00}
-.warn{background:light-dark(#ffe3e6,#4a1520);border-radius:14px;padding:14px 20px;margin:20px 0}
-.ex{background:var(--soft);border-radius:14px;padding:14px 20px;margin:20px 0}.ex h3,.warn h3,.big h3{margin-top:0}
-.bars{margin:12px 0}.bars div{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:0 12px;margin:10px 0;line-height:1.5}
-.bars i{grid-column:1/-1;height:16px;border-radius:4px;background:var(--river);margin-top:3px}.bars .p{background:var(--pink)}.bars .m{background:var(--mango)}.bars b{white-space:nowrap}
-.steps{list-style:none;padding:0;counter-reset:s}.steps li{counter-increment:s;padding-inline-start:50px;position:relative;margin:14px 0}
-.steps li::before{content:counter(s);position:absolute;inset-inline-start:0;top:0;width:34px;height:34px;border-radius:50%;background:var(--river);color:#fff;font:400 17px/34px Chonburi;text-align:center}
-.pr{background:var(--deep);color:#eafaf6;border-radius:14px;padding:14px 18px;margin:20px 0}.pr p{white-space:pre-line}.pr button{background:#fff;color:var(--deep);border:0;border-radius:8px;min-height:44px;padding:0 16px;font-weight:700;cursor:pointer}
-.src{border-top:3px solid var(--river);margin-top:44px;padding-top:6px;font-size:15px}.src h2{font-size:22px;margin:.6em 0}.src ol{list-style:none;padding:0}.src li{padding-inline-start:42px;position:relative;line-height:1.6;scroll-margin-top:80px}.src li>b{position:absolute;inset-inline-start:0;color:var(--hot)}.src a{overflow-wrap:anywhere}.src small{color:var(--mut);font-size:14px;display:block}
-.src li:target,.src li.hit{background:var(--soft)}
-.form{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:14px}
-.form label{display:block;font-size:15px;line-height:1.5}
-.form input,.form select{width:100%;min-height:46px;border:1.5px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink);padding:0 12px;margin-top:4px}
-output{display:block;margin-top:14px}output strong{font:400 1.7em/1.4 Chonburi;color:var(--hot)}
-.chk{list-style:none;padding:0}.chk label{display:flex;gap:12px;padding:9px 0;cursor:pointer;line-height:1.6}.chk input{width:24px;height:24px;flex:none;accent-color:var(--river);margin:2px 0 0}.chk input:checked+span{color:var(--mut);text-decoration:line-through}
-.fleet{display:grid;grid-template-columns:repeat(20,minmax(0,1fr));gap:3px 4px;margin:14px 0}
-@media(max-width:600px){.fleet{grid-template-columns:repeat(10,minmax(0,1fr))}.fleet svg{height:22px;width:100%}}
-table{border-collapse:collapse;width:100%;font-size:.94em;margin:14px 0}th,td{text-align:start;vertical-align:top;padding:9px 10px 9px 0;border-bottom:1px solid var(--line);line-height:1.6}th{color:var(--mut);font-weight:600}
-@media(max-width:600px){.stack thead{display:none}.stack tr{display:block;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:block;border:0;padding:2px 0}.stack td:first-child{font-weight:700}.stack td+td::before{content:attr(data-l) " ";color:var(--mut)}}
-@media(prefers-reduced-motion:no-preference){.bob{animation:b 5s ease-in-out infinite alternate}@keyframes b{to{transform:translateY(7px)}}}
-.sea .head{background:#17587c}
-.W1{background:#c3e7f3;color:#0c2b30}.W2{background:#86c9e2;color:#0c2b30}.W3{background:#4b9fc4;color:#03202e}.W4{background:#1b5f87;color:#fff}.W5{background:#0d2c47;color:#fff}
-#amap .lv{padding-top:14px;padding-bottom:52px}#amap .lv:last-child{padding-bottom:26px}#amap .lv>svg{position:absolute;left:0;right:0;top:-27px;width:100%;height:28px}
-#amap ul{align-items:start;grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),1fr))}
-#amap details{background:#fff;color:#0c2b30;border-radius:12px;line-height:1.55}#amap summary{cursor:pointer;padding:11px 14px;min-height:46px;font-weight:700}#amap summary small{display:block;font-weight:400;font-size:14px;color:#45656a}
-#amap dl{margin:0;padding:0 14px 12px;font-size:15px}#amap dt{color:#45656a;font-size:14px}#amap dd{margin:0 0 6px}#amap dd a{display:inline;background:none;padding:0;color:#08666d;text-decoration:underline}
-#gl div{padding:9px 0;border-bottom:1px solid var(--line);line-height:1.65}#gl dt{font-weight:700}#gl dd{margin:0}
-.toc .part{font-family:Chonburi,Thonburi,sans-serif;font-size:1.2em;padding:22px 4px 6px;color:var(--link);margin:0}
-.hr{display:grid;grid-template-columns:minmax(0,1fr) auto auto;gap:0 14px;margin:14px 0;line-height:1.5}.hr div{grid-column:1/-1;display:flex;flex-direction:column;gap:3px;margin-top:3px}.hr i{height:12px;border-radius:4px;background:var(--mango)}.hr i+i{background:var(--pink)}.hr b+b{color:var(--hot)}.hr b{min-width:4.2em;text-align:end}
+*{box-sizing:border-box;min-width:0;-webkit-tap-highlight-color:transparent}
+html{scroll-padding-top:76px}[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 var(--fs)/1.75 "IBM Plex Sans Thai Looped","Noto Sans Thai Looped",Thonburi,sans-serif;overflow-x:clip}
+h1,h2,h3,button,.btn,.ui{font-family:Mitr,"IBM Plex Sans Thai Looped",Thonburi,sans-serif}
+h1,h2,h3{font-weight:600;line-height:1.4;margin:0;text-wrap:balance}h1{font-size:clamp(26px,6.6vw,38px)}h1 span{display:inline-block}h2{font-size:clamp(21px,5vw,26px);margin:1.4em 0 .3em}h3{font-size:1.12em;margin:1.3em 0 .3em}
+p{margin:.7em 0}a{color:var(--link)}b{font-weight:700}button,select,input{font-size:max(16px,1em);color:inherit}select,input{font-family:inherit}button{cursor:pointer}
+:focus-visible{outline:3px solid var(--blue);outline-offset:3px}img,svg{display:block}
+.btn{display:flex;align-items:center;justify-content:center;gap:8px;min-height:52px;padding:8px 24px;border:0;border-radius:16px;background:var(--mango);color:#3a2500;box-shadow:0 5px 0 var(--mango2);font-weight:600;font-size:17px;text-decoration:none;text-align:center;line-height:1.35}
+.btn:active{transform:translateY(4px);box-shadow:0 1px 0 var(--mango2)}.btn.blue{background:var(--blue2);color:#fff;box-shadow:0 5px 0 #1b4486}.btn.jade{background:var(--jade2);color:#fff;box-shadow:0 5px 0 #075740}.btn.red{background:#c9303c;color:#fff;box-shadow:0 5px 0 #8f1c27}.btn.alt{background:var(--bg);color:var(--ink);box-shadow:0 5px 0 var(--line);border:2px solid var(--line)}.btn:disabled{background:var(--line);color:var(--mut);box-shadow:none;cursor:default}
+/* แถบบนและล่าง */
+#top{position:fixed;z-index:30;top:0;left:0;right:0;padding:calc(8px + env(safe-area-inset-top,0px)) 14px 8px;display:flex;gap:8px;align-items:center;pointer-events:none}
+#top>*{pointer-events:auto}.pill{display:flex;align-items:center;gap:7px;min-height:44px;padding:0 14px 0 9px;border:0;border-radius:22px;background:var(--bg);color:var(--ink);box-shadow:0 3px 0 #0b2a4a26;font:600 17px/1 Mitr,sans-serif}.pill img,.pill svg{width:28px;height:28px}.pill.off svg{filter:grayscale(1);opacity:.55}#top .sp{flex:1}
+body:not([data-v=city]) #top{background:var(--bg);border-bottom:2px solid var(--line)}body:not([data-v=city]) .pill{box-shadow:none;background:none;padding-inline:4px 10px}
+#tabs{position:fixed;z-index:30;bottom:0;left:0;right:0;height:var(--tab);padding:6px 8px var(--safe);background:var(--bg);border-top:2px solid var(--line);display:flex;justify-content:center;gap:4px}
+#tabs a{flex:1;max-width:120px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px;text-decoration:none;color:var(--mut);font:500 13px/1.3 Mitr,sans-serif;border-radius:14px}#tabs svg{width:27px;height:27px}#tabs a[aria-current]{color:var(--link);background:var(--soft)}
+main{padding-bottom:calc(var(--tab) + 24px)}.view{max-width:680px;margin:auto;padding:calc(76px + env(safe-area-inset-top,0px)) 16px 20px}
+/* เมือง */
+#city{position:fixed;inset:0 0 var(--tab);background:radial-gradient(circle at 50% 42%,var(--sea),var(--sea2));overflow:hidden}
+#pan{position:absolute;inset:0;isolation:isolate;overflow:auto;scrollbar-width:none;overscroll-behavior:contain;cursor:grab}#pan::-webkit-scrollbar{display:none}#pan.drag{cursor:grabbing}
+#world{--w:136px;position:relative;width:calc(var(--w)*7 + 80px);height:calc(var(--w)*3.5 + 200px + var(--w)*1.05);min-width:100%;min-height:100%}
+#iso{position:absolute;left:50%;top:calc(110px + var(--w)*1.02)}
+#shore{position:absolute;left:calc(var(--w)*-3.95);top:calc(var(--w)*-.21);width:calc(var(--w)*7.9);height:calc(var(--w)*3.95);transform:none}
+#shore i{position:absolute;left:50%;top:50%;width:70.7%;aspect-ratio:1;transform:translate(-50%,-50%) scaleY(.5) rotate(45deg);background:var(--shore);border-radius:9%}#shore i+i{width:67%;background:#fff;opacity:.4}
+.tl{position:absolute;left:calc((var(--a) - var(--b))*var(--w)/2);top:calc((var(--a) + var(--b) + 1)*var(--w)/4);width:0;height:0;z-index:calc(var(--a) + var(--b));pointer-events:none}
+.tl img{position:absolute;width:calc(var(--w)*1.0435);max-width:none;left:calc(var(--w)*-.5217);bottom:calc(var(--w)*-.3587);transition:opacity .5s,filter .5s;user-select:none;-webkit-user-drag:none}
+.tl .gh{filter:grayscale(1) contrast(.5) brightness(1.42)}
+.tl button{position:absolute;pointer-events:auto;left:calc(var(--w)*-.36);width:calc(var(--w)*.72);bottom:calc(var(--w)*-.2);height:calc(var(--w)*.72);background:none;border:0;padding:0;border-radius:18px}
+.pin{position:absolute;bottom:calc(var(--w)*.62);left:0;transform:translateX(-50%);white-space:nowrap;background:var(--mango);color:#3a2500;font:600 15px/1 Mitr,sans-serif;padding:10px 14px;border-radius:14px;box-shadow:0 4px 0 var(--mango2);z-index:99}.pin::after{content:"";position:absolute;left:50%;bottom:-11px;margin-left:-8px;border:8px solid transparent;border-top-color:var(--mango2);border-bottom:0}
+.tl:has(.pin){z-index:60}
+#ctl{position:absolute;right:14px;top:calc(66px + env(safe-area-inset-top,0px));display:grid;gap:8px}#ctl button{width:46px;height:46px;border:0;border-radius:15px;background:var(--bg);box-shadow:0 3px 0 #0b2a4a26;display:grid;place-items:center}#ctl svg{width:24px}
+#next{position:absolute;left:12px;right:12px;bottom:14px;max-width:560px;margin:auto;background:var(--bg);border-radius:22px;box-shadow:0 5px 0 #0b2a4a2e;padding:12px 14px 16px 104px;min-height:112px}
+#next>img{position:absolute;left:4px;bottom:8px;width:98px}#next small{color:var(--mut);display:block;font-size:14px;line-height:1.5}#next b{font-family:Mitr;font-weight:600;display:block;line-height:1.4;margin-bottom:8px}#next .btn{min-height:46px}
+@media(prefers-reduced-motion:no-preference){.pin{animation:bob 1.4s ease-in-out infinite alternate}@keyframes bob{to{translate:0 -6px}}.pop{animation:pop .7s cubic-bezier(.3,1.7,.5,1)}@keyframes pop{0%{transform:translateY(-60px) scale(.6);opacity:0}}}
+/* ต้อนรับ */
+#hello{position:absolute;left:0;right:0;bottom:0;background:var(--bg);border-radius:28px 28px 0 0;padding:20px 20px 26px;z-index:40;text-align:center}#hello>div{max-width:460px;margin:auto}#hello img{width:150px;margin:-104px auto 4px}#hello p{margin:.4em 0 1.1em;color:var(--mut)}
+body.first #tabs,body.first #top,body.first #next,body.first #ctl,body.first .pin{display:none}body.first #city{bottom:0}
+/* เส้นทางเรียน */
+.unit{margin:26px 0 8px;scroll-margin-top:80px}.ban{position:relative;border-radius:22px;padding:16px 112px 16px 18px;color:#fff;background:var(--c);box-shadow:0 5px 0 var(--d);min-height:104px;display:flex;flex-direction:column;justify-content:center}.ban h2{margin:0;font-size:20px}.ban p{margin:2px 0 0;font-size:15px;line-height:1.5}.ban img{position:absolute;right:6px;bottom:4px;width:100px}.ban img.gh{filter:grayscale(1) contrast(.5) brightness(1.42)}
+.trail{position:relative;display:flex;flex-direction:column;align-items:center;gap:20px;padding:30px 0 10px}.nd{position:relative;transform:translateX(var(--x));display:grid;justify-items:center;gap:8px;border:0;background:none;padding:0;width:180px}
+.nd i{width:76px;height:70px;border-radius:50%;background:var(--line);box-shadow:0 8px 0 light-dark(#b9c6da,#27325a);display:grid;place-items:center}.nd svg{width:34px;color:var(--mut)}.nd.done i,.nd.cur i{background:var(--c);box-shadow:0 8px 0 var(--d)}.nd.done svg,.nd.cur svg{color:#fff}.nd:active i{transform:translateY(6px);box-shadow:0 2px 0 var(--d)}.nd span{margin-top:6px;font:500 15px/1.4 Mitr,sans-serif;color:var(--ink)}.nd.cur i{outline:5px solid var(--line);outline-offset:5px}
+.nd.cur::before{content:"เริ่มตรงนี้";position:absolute;top:-44px;z-index:2;background:var(--bg);border:2px solid var(--line);border-radius:12px;padding:5px 12px;font:600 15px/1.4 Mitr;color:var(--link)}.trail:has(.nd:first-child.cur){padding-top:62px}.trail .pal{position:absolute;width:118px;top:46px}
+.part{font:600 24px/1.4 Mitr,sans-serif;margin:34px 0 0}.part small{display:block;font:400 16px/1.6 "IBM Plex Sans Thai Looped";color:var(--mut)}
+/* หน้าบทเรียน */
+#les{position:fixed;inset:0;z-index:50;background:var(--bg);display:grid;grid-template-rows:auto minmax(0,1fr) auto}#les header{display:flex;align-items:center;gap:12px;padding:calc(10px + env(safe-area-inset-top,0px)) 14px 8px;max-width:760px;width:100%;margin:auto}#les header button{width:44px;height:44px;border:0;background:none;color:var(--mut);padding:8px}
+.bar{flex:1;height:16px;border-radius:8px;background:var(--line);overflow:hidden}.bar i{display:block;height:100%;border-radius:8px;background:var(--jade);width:0;transition:width .4s}
+#stage{overflow:auto;overscroll-behavior:contain}.in{max-width:680px;margin:auto;padding:8px 18px 30px}#foot{padding:14px 18px calc(18px + var(--safe));border-top:2px solid var(--line)}#foot>div{max-width:680px;margin:auto}#foot .btn{width:100%}
+#foot.ok{background:light-dark(#d5f7e8,#0f3d34);border-color:transparent}#foot.no{background:light-dark(#ffe1df,#4a1f2b);border-color:transparent}#foot .say{position:relative;padding-right:84px;min-height:66px;margin-bottom:10px;line-height:1.6}#foot .say img{position:absolute;right:-6px;bottom:-10px;width:86px}#foot .say b{font:600 20px/1.4 Mitr;display:block}#foot.ok .say b{color:light-dark(#0b6b4e,#7ff0c4)}#foot.no .say b{color:light-dark(#b3212e,#ffb0ae)}
+.ask{display:flex;gap:4px;align-items:center;margin:4px 0 22px}.ask img{width:104px;flex:none;margin-left:-10px}.ask p{margin:0;border:2px solid var(--line);border-radius:18px;padding:14px 16px;font:500 19px/1.5 Mitr,sans-serif;position:relative}
+.ops{display:grid;gap:12px}.op{min-height:58px;width:100%;text-align:start;padding:12px 16px;border:2px solid var(--line);border-bottom-width:5px;border-radius:16px;background:var(--bg);color:var(--ink);font:500 17px/1.45 Mitr,sans-serif}.op:disabled{cursor:default;color:var(--ink)}.op[aria-pressed=true]{border-color:var(--blue);background:light-dark(#e4f0ff,#1f3566)}.op.g{border-color:var(--jade);background:light-dark(#d5f7e8,#0f3d34)}.op.r{border-color:var(--coral);background:light-dark(#ffe1df,#4a1f2b)}.op.f{opacity:.38}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:12px}.two .op{text-align:center;height:100%;font-size:16px;padding:10px}
+.slot{border:2px dashed var(--line);border-radius:16px;min-height:64px;padding:8px;display:grid;gap:8px;margin-bottom:18px}.slot .op{display:flex;gap:10px;align-items:center}.slot .op::before{content:attr(data-i);flex:none;width:28px;height:28px;border-radius:50%;background:var(--navy);color:#fff;display:grid;place-items:center;font-size:15px}
+.big1{text-align:center;padding:26px 14px;border-radius:20px;background:var(--soft);font:600 22px/1.5 Mitr;margin-bottom:18px}.dots{display:flex;gap:6px;justify-content:center;margin-bottom:12px}.dots i{width:12px;height:12px;border-radius:50%;background:var(--line)}.dots .g{background:var(--jade)}.dots .r{background:var(--coral)}.dots .c{background:var(--blue)}
+.num{text-align:center}.num output{display:block;font:600 34px/1.4 Mitr;margin:0 0 14px}.num input{width:100%;height:44px;margin:0;-webkit-appearance:none;appearance:none;background:none}.num input::-webkit-slider-runnable-track{height:14px;border-radius:7px;background:var(--line)}.num input::-webkit-slider-thumb{-webkit-appearance:none;width:42px;height:42px;margin-top:-14px;border-radius:50%;background:var(--mango);border:5px solid #fff;box-shadow:0 3px 8px #0b2a4a55}.num input::-moz-range-track{height:14px;border-radius:7px;background:var(--line)}.num input::-moz-range-thumb{width:34px;height:34px;border-radius:50%;background:var(--mango);border:5px solid #fff}.num div{display:flex;justify-content:space-between;color:var(--mut);font-size:15px}
+.fin{text-align:center;padding-top:3vh}.fin>img{width:min(56vw,230px);margin:0 auto 4px}.fin .bd{width:min(72vw,300px);margin:-40px auto 0}.fin h1{color:var(--link)}.st{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:20px 0}.st div{border-radius:18px;background:var(--soft);padding:12px 6px;font:600 24px/1.4 Mitr}.st small{display:block;font:400 14px/1.4 "IBM Plex Sans Thai Looped";color:var(--mut)}
+#conf{position:fixed;inset:0;z-index:70;pointer-events:none;overflow:hidden}#conf i{position:absolute;top:-20px;width:10px;height:16px;border-radius:3px;animation:fall 2.6s cubic-bezier(.3,.2,.6,1) forwards}@keyframes fall{to{transform:translate(var(--dx),108vh) rotate(var(--r))}}
+/* แผ่นล่าง */
+dialog{border:0;padding:0;background:var(--bg);color:var(--ink);width:100%;max-width:560px;max-height:84dvh;margin:auto auto 0;border-radius:26px 26px 0 0;overflow:auto}dialog::backdrop{background:#0b1b3aa6}.sh{padding:22px 20px calc(26px + var(--safe))}.sh h2{margin:0 48px 4px 0}.sh .x{position:absolute;right:12px;top:12px;width:44px;height:44px;border:0;border-radius:50%;background:var(--soft);padding:10px}.sh .bd{width:190px;margin:-34px auto -6px}.sh h2:focus{outline:0}.sh .bd+.bar{position:relative}.sh .btn{margin-top:18px}@media(min-width:700px){dialog{margin:auto;border-radius:26px}}
+.shop{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:14px}.shop button{border:2px solid var(--line);border-bottom-width:5px;border-radius:18px;background:var(--bg);padding:4px 8px 12px;color:var(--ink);font-weight:500;line-height:1.5}.shop img{width:120px;margin:-26px auto 0}.shop span{display:flex;gap:5px;justify-content:center;align-items:center;font-weight:600}.shop span img{width:22px;margin:0}.shop button:disabled{opacity:.5;cursor:default}
+/* คลัง */
+.list{display:grid;gap:10px;list-style:none;margin:10px 0 0;padding:0}.list a,.list button{display:grid;grid-template-columns:64px minmax(0,1fr);gap:12px;align-items:center;width:100%;text-align:start;text-decoration:none;color:var(--ink);background:var(--soft);border:0;border-radius:18px;padding:8px 14px 8px 8px;min-height:76px;font:500 17px/1.45 Mitr}.list small{display:block;color:var(--mut);font:400 15px/1.5 "IBM Plex Sans Thai Looped"}.list img{width:64px;margin-top:-22px}.list li{margin:0}.seg{display:flex;gap:6px;background:var(--soft);padding:5px;border-radius:16px;margin-top:14px}.seg button{flex:1;border:0;background:none;min-height:44px;border-radius:12px;font-weight:500;color:var(--mut)}.seg [aria-pressed=true]{background:var(--bg);color:var(--ink);box-shadow:0 2px 0 var(--line)}
+.rv{text-align:center;padding-top:10px}.rv img{width:210px;margin:auto}.set{display:flex;gap:10px;align-items:center;margin-top:28px}.set .btn{min-height:46px;padding:4px 18px}
+/* หน้าอ่าน */
+.pg{max-width:760px;margin:auto}.head{position:relative;margin:calc(62px + env(safe-area-inset-top,0px)) 0 0;padding:20px 18px 18px;background:linear-gradient(var(--sea2),var(--sea));color:#12254d;text-align:center}@media(min-width:760px){.head{border-radius:0 0 26px 26px}}.head img{width:220px;margin:-40px auto 0}.head h1{color:light-dark(#12254d,#fff)}.head p{margin:.4em auto 0;max-width:34em;color:light-dark(#1d3560,#e3efff)}
+.txt{padding:14px 18px 30px}.txt>:first-child{margin-top:8px}ul,ol{padding-inline-start:1.3em;margin:.6em 0}li{margin:.4em 0}sup{line-height:0;font-size:.72em}sup a{text-decoration:none;font-weight:700;padding:8px 3px}
+.big{background:var(--mango);color:#3a2500;border-radius:20px;padding:18px 20px;margin:20px 0}.big strong{display:block;font:600 clamp(32px,9vw,46px)/1.3 Mitr}.big a{color:#5a2b00}.warn{background:light-dark(#ffe1df,#4a1f2b);border-radius:20px;padding:16px 18px;margin:20px 0}.ex{background:var(--soft);border-radius:20px;padding:16px 18px;margin:20px 0}.ex h3,.warn h3,.big h3{margin-top:0}
+.bars{margin:14px 0}.bars div{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:0 12px;margin:12px 0;line-height:1.5}.bars i{grid-column:1/-1;height:18px;border-radius:9px;background:var(--blue);margin-top:4px}.bars .p{background:var(--coral)}.bars .m{background:var(--mango)}.bars b{white-space:nowrap}
+.steps{list-style:none;padding:0;counter-reset:s}.steps li{counter-increment:s;padding-inline-start:52px;position:relative;margin:16px 0}.steps li::before{content:counter(s);position:absolute;inset-inline-start:0;top:0;width:36px;height:36px;border-radius:50%;background:var(--blue2);color:#fff;font:600 17px/36px Mitr;text-align:center}
+.pr{background:var(--navy);color:#fff;border-radius:20px;padding:16px 18px;margin:20px 0}.pr p{white-space:pre-line}.pr button{background:#fff;color:var(--navy);border:0;border-radius:12px;min-height:46px;padding:0 18px;font-weight:600}
+.src{border-top:2px solid var(--line);margin-top:36px;font-size:15px}.src h2{font-size:19px;margin:1em 0 .4em}.src ol{list-style:none;padding:0}.src li,.one{padding-inline-start:42px;position:relative;line-height:1.6}.src li>b{position:absolute;inset-inline-start:0;color:var(--hot)}.src a{overflow-wrap:anywhere;display:inline-block;padding:3px 0}.src small{color:var(--mut);display:block;font-size:14px}.nav{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:28px 0 0}
+.form{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:14px}.form label{display:block;font-size:15px;line-height:1.5}.form input,.form select,#gs{width:100%;min-height:50px;border:2px solid var(--line)!important;border-radius:14px!important;background:var(--bg);padding:0 12px;margin-top:4px}#q-out,#c-out,#g-out{margin-top:16px}#c-out,#g-out{display:block}output strong{font:600 1.7em/1.4 Mitr;color:var(--hot)}
+.chk{list-style:none;padding:0}.chk label{display:flex;gap:12px;padding:10px 0;cursor:pointer;line-height:1.6}.chk input{width:26px;height:26px;flex:none;accent-color:var(--jade2);margin:2px 0 0}.chk input:checked+span{color:var(--mut);text-decoration:line-through}
+.fleet{display:grid;grid-template-columns:repeat(10,1fr);gap:5px;margin:14px 0}.fleet svg{width:100%}
+table{border-collapse:collapse;width:100%;font-size:.94em;margin:14px 0}th,td{text-align:start;vertical-align:top;padding:9px 10px 9px 0;border-bottom:2px solid var(--line);line-height:1.6}th{color:var(--mut)}@media(max-width:600px){.stack thead{display:none}.stack tr{display:block;background:var(--soft);border-radius:16px;padding:12px 14px;margin:10px 0}.stack td{display:block;border:0;padding:2px 0}.stack td:first-child{font:600 17px/1.5 Mitr}.stack td+td::before{content:attr(data-l) " ";color:var(--mut)}}
+.cards{display:grid;gap:12px;margin:18px 0}.card{position:relative;background:var(--soft);border-radius:20px;padding:14px 16px 16px}.ex .card{background:var(--bg)}.card>img{position:absolute;right:4px;top:-20px;width:92px}.card h3{margin:0 90px 8px 0}.card dl{margin:0;display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 12px;font-size:15px;line-height:1.6}.card dt{color:var(--mut)}.card dd{margin:0;font-weight:600}.mt{display:inline-flex;gap:4px;vertical-align:middle;margin-right:7px}.mt i{width:17px;height:10px;border-radius:5px;background:var(--line)}.mt .o{background:var(--blue)}
+.flt{display:flex;gap:8px;overflow-x:auto;padding:6px 0;scrollbar-width:none}.flt button{flex:none;min-height:46px;border-radius:23px;border:2px solid var(--line);background:none;color:var(--ink);padding:0 16px;font-weight:500}.flt [aria-pressed=true]{background:var(--navy);color:#fff;border-color:var(--navy)}
+#amap{margin-top:12px!important}.lv{border-radius:22px;padding:16px 14px;margin:12px 0}.lv h3{margin:0}.lv>p{margin:0 0 10px;font-size:15px}.lv ul{list-style:none;margin:0;padding:0;display:grid;gap:8px;grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr));align-items:start}.lv li{margin:0}.L1,.W1{background:#c9f1f7;color:#12254d}.L2,.W2{background:#93dcef;color:#12254d}.L3,.W3{background:#5fbfe4;color:#0c1d40}.L4,.W4{background:#2a61b8;color:#fff}.L5,.W5{background:#22306a;color:#fff}
+.lv li>a{display:grid;grid-template-columns:58px minmax(0,1fr);gap:10px;align-items:center;background:#fff;color:#232b4d;border-radius:16px;padding:6px 12px 6px 6px;text-decoration:none;line-height:1.45}.lv a small{display:block;font-size:14px;color:#5c6688}.lv a img{width:58px;margin-top:-18px}
+.lv details{background:#fff;color:#232b4d;border-radius:16px;line-height:1.55}.lv summary{cursor:pointer;padding:11px 14px;min-height:46px;font-weight:700}.lv summary small{display:block;font-weight:400;font-size:14px;color:#5c6688}.lv dl{margin:0;padding:0 14px 12px;font-size:15px}.lv dt{color:#5c6688;font-size:14px}.lv dd{margin:0 0 6px}.lv dd a{color:#1f63c9}
+#gl div{padding:10px 0;border-bottom:2px solid var(--line);line-height:1.65}#gl dt{font-weight:700}#gl dd{margin:0}
+.hr{display:grid;grid-template-columns:minmax(0,1fr) auto auto;gap:0 12px;margin:14px 0;line-height:1.5}.hr div{grid-column:1/-1;display:grid;gap:3px;margin-top:4px}.hr i{height:13px;border-radius:7px;background:var(--mango)}.hr i+i{background:var(--coral)}.hr b+b{color:var(--hot)}.hr b{min-width:4.2em;text-align:end}
+@media(min-width:900px){#tabs{top:0;right:auto;width:104px;height:auto;flex-direction:column;justify-content:center;border-top:0;border-right:2px solid var(--line)}#tabs a{flex:none;height:78px;max-width:none}#top{left:104px}main{margin-left:104px;padding-bottom:30px}#city{left:104px;bottom:0}body.first #city{left:0}#next{left:24px;right:auto;width:400px;bottom:24px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}#conf{display:none}}
 </style></head><body>
-
-<div id="bar"><button id="menu" aria-haspopup="dialog">สารบัญ</button><button id="now">พายเรือหาเงินออนไลน์</button><button id="fm" aria-label="ลดขนาดตัวอักษร">ก−</button><button id="fp" aria-label="เพิ่มขนาดตัวอักษร">ก+</button><div id="prog"></div></div>
-<dialog id="dlg" aria-label="สารบัญ"><ol class="toc" data-toc></ol><p><button class="btn alt" id="x">ปิด</button></p></dialog>
-
+<div id="top"><button class="pill" id="fire"></button><span class="sp"></span><button class="pill" id="coins"></button></div>
 <main>
-<section class="pg" id="home">
-<div class="art" data-art="cover"></div>
-<div class="head"><h1>พายเรือหาเงินออนไลน์</h1><p>ภาค 1 หาเงินออนไลน์ 14 วิธีที่ทำได้จริง ภาค 2 การเงินและการลงทุนทุกระดับความเสี่ยง พร้อมที่มาของข้อมูล</p><p><a class="btn" id="go" href="#ch-1">เริ่มอ่านบทแรก</a></p></div>
-<div class="txt"><p>ลองนึกว่าโลกออนไลน์คือตลาดน้ำ มีเรือหลายลำขายของคนละอย่าง บางลำลงง่ายแต่ขายยาก บางลำต้องฝึกพายก่อนแต่มีลูกค้าประจำ หนังสือเล่มนี้พาดูทีละลำ บอกตรง ๆ ว่าน้ำลึกแค่ไหน แล้วช่วยเลือกลำที่เหมาะกับคุณ</p><p>พอมีเงินแล้ว ภาค 2 จะพาออกจากคลองสู่ทะเลของการลงทุน ตั้งแต่น้ำนิ่งอย่างเงินฝากไปจนถึงพายุอย่างคริปโตและอนุพันธ์</p>
-<h2>สารบัญ</h2><ol class="toc" data-toc></ol>
-<p style="color:var(--mut);font-size:15px">ข้อมูลตรวจเมื่อ 26 ธันวาคม 2569 ค่าธรรมเนียมและเงื่อนไขของแพลตฟอร์มเปลี่ยนบ่อย ควรกดเข้าแหล่งที่มาเพื่อเช็กซ้ำก่อนตัดสินใจ</p></div>
-</section>
-
-<section class="pg" id="ch-1" hidden><div class="art" data-art="start"></div>
-<div class="head"><h1>ก่อนลงเรือ รู้ความจริงก่อน</h1><p>คนที่หาเงินออนไลน์ได้มีจริง แต่คนที่ได้น้อยมีมากกว่า และแทบไม่มีใครเอามาโฆษณา</p></div>
+<div id="city"><div id="pan"><div id="world"><div id="iso"></div></div></div><div id="ctl"><button id="zoom" aria-label="ดูทั้งเมือง"></button><button id="home" aria-label="ไปที่ตึกที่กำลังสร้าง"></button></div><div id="next"></div>
+<div id="hello" hidden><div><img src="img/o_wave.webp" alt="นากใส่หมวกโบกมือทักทาย"><h1>สร้างเมืองด้วยความรู้เรื่องเงิน</h1><p>เรียนจบหนึ่งบท ตึกหนึ่งหลังจะมีสีขึ้นมา มาทำให้ครบทั้ง 22 หลังกัน</p><button class="btn" id="begin" style="width:100%">เริ่มสร้างเมือง</button></div></div></div>
+<div id="learn" class="view" hidden></div><div id="review" class="view" hidden></div><div id="library" class="view" hidden></div>
+<section class="pg" id="ch-1" hidden><div class="head"><img src="img/b1.webp" alt="" loading="lazy"><h1>ก่อนลงเรือ รู้ความจริงก่อน</h1><p>คนที่หาเงินออนไลน์ได้มีจริง แต่คนที่ได้น้อยมีมากกว่า และแทบไม่มีใครเอามาโฆษณา</p></div>
 <div class="txt">
 <p>คำโฆษณามักเอาคนที่สำเร็จที่สุดมาเป็นตัวอย่าง เราจึงเห็นแต่เรือลำที่ขายดี ลองดูทั้งคลองกัน รายงานปี 2569 ถามครีเอเตอร์ 5,095 คนจาก 100 ภูมิภาคทั่วโลก<sup>1</sup></p>
 <h3>ถ้าครีเอเตอร์ 100 คนคือเรือ 100 ลำ</h3>
@@ -121,16 +114,14 @@ table{border-collapse:collapse;width:100%;font-size:.94em;margin:14px 0}th,td{te
 <p>คะแนน เงินลงทุน และเวลาถึงเงินก้อนแรก เป็น<b>การประเมินของหนังสือเล่มนี้</b> โดยดูจากเงื่อนไขแพลตฟอร์มและลักษณะงาน ไม่ใช่สถิติ ส่วนตัวเลขที่มีหมายเลขกำกับคือข้อมูลที่กดดูต้นทางได้</p>
 </div></section>
 
-<section class="pg" id="ch-2" hidden>
-<div class="head"><h1>แผนที่ความลึกของ 14 วิธี</h1><p>ยิ่งน้ำลึก ยิ่งใช้เวลาและความอดทนมากกว่าจะได้เงินจริง แตะที่เรือเพื่อไปอ่านบทของวิธีนั้น</p></div>
+<section class="pg" id="ch-2" hidden><div class="head"><img src="img/b2.webp" alt="" loading="lazy"><h1>แผนที่ความลึกของ 14 วิธี</h1><p>ยิ่งน้ำลึก ยิ่งใช้เวลาและความอดทนมากกว่าจะได้เงินจริง แตะที่เรือเพื่อไปอ่านบทของวิธีนั้น</p></div>
 <div class="txt"><div class="flt" id="flt" role="group" aria-label="เลือกประเภท"></div>
 <div class="wide map" id="map"></div>
 <h2>อ่านแผนที่นี้ให้ได้ประโยชน์</h2>
 <ul><li><b>อยากได้เงินเร็ว</b> ให้เริ่มที่น้ำตื้น คือขายของที่มีอยู่แล้ว รับจ้าง หรือสอน เพราะลูกค้าหนึ่งคนก็ทำให้มีรายได้แล้ว</li><li><b>อยากได้รายได้ที่ไม่ผูกกับเวลา</b> ต้องยอมลงน้ำลึก เช่น ไฟล์ดิจิทัลหรือช่องวิดีโอ ซึ่งช่วงแรกมักไม่ได้อะไรเลย</li><li><b>ทางที่ลงตัวสำหรับหลายคน</b> คือใช้เงินจากน้ำตื้นเลี้ยงงานน้ำลึก เช่น รับจ้างตัดต่อไปด้วย ทำช่องของตัวเองไปด้วย</li></ul>
 </div></section>
 
-<section class="pg" id="ch-3" hidden><div class="art" data-art="free"></div>
-<div class="head"><h1>ขายฝีมือ งานฟรีแลนซ์</h1><p>ทางที่สั้นที่สุดจากศูนย์ถึงเงินก้อนแรก เพราะต้องการลูกค้าแค่คนเดียว</p></div>
+<section class="pg" id="ch-3" hidden><div class="head"><img src="img/b3.webp" alt="" loading="lazy"><h1>ขายฝีมือ งานฟรีแลนซ์</h1><p>ทางที่สั้นที่สุดจากศูนย์ถึงเงินก้อนแรก เพราะต้องการลูกค้าแค่คนเดียว</p></div>
 <div class="txt"><div class="cards wide" data-m="free,aisv"></div>
 <h2>ขายอะไรได้บ้าง</h2>
 <p>งานที่คนจ้างออนไลน์มักเป็นงานที่เขา<b>ทำเองได้แต่ไม่มีเวลา</b> หรือ<b>ทำเองไม่เป็น</b> เช่น ออกแบบโพสต์ ตัดคลิปสั้น เขียนคำขาย แปลเอกสาร ทำสไลด์ คีย์ข้อมูล ดูแลเพจ ทำเว็บไซต์ หรือทำบัญชี</p>
@@ -152,8 +143,7 @@ table{border-collapse:collapse;width:100%;font-size:.94em;margin:14px 0}th,td{te
 ช่วยเสนอ 5 บริการที่เจ้าของร้านเล็กในไทยน่าจะยอมจ่าย บอกว่าแก้ปัญหาอะไร ต้องส่งมอบอะไร และตัวอย่างงาน 3 ชิ้นที่ฉันควรทำก่อน แล้วบอกข้อเสียของแต่ละบริการแบบไม่เกรงใจ</div>
 </div></section>
 
-<section class="pg" id="ch-4" hidden><div class="art" data-art="teach"></div>
-<div class="head"><h1>ขายความรู้ สอนออนไลน์</h1><p>ไม่ต้องเก่งที่สุดในโลก แค่นำหน้าคนเรียนสองสามก้าวและอธิบายเป็น</p></div>
+<section class="pg" id="ch-4" hidden><div class="head"><img src="img/b4.webp" alt="" loading="lazy"><h1>ขายความรู้ สอนออนไลน์</h1><p>ไม่ต้องเก่งที่สุดในโลก แค่นำหน้าคนเรียนสองสามก้าวและอธิบายเป็น</p></div>
 <div class="txt"><div class="cards wide" data-m="teach,course"></div>
 <h2>สอนสดตัวต่อตัว เริ่มจากตรงนี้ก่อน</h2>
 <p>ภาษาไทยสำหรับชาวต่างชาติ การบ้านเด็กประถม ดนตรี โปรแกรมตารางคำนวณ หรือการใช้มือถือสำหรับผู้สูงอายุ ล้วนสอนผ่านวิดีโอคอลได้ ข้อดีคือได้เงินทันทีที่สอน และรู้เลยว่าคนเรียนงงตรงไหน</p>
@@ -168,8 +158,7 @@ table{border-collapse:collapse;width:100%;font-size:.94em;margin:14px 0}th,td{te
 ช่วยออกแบบคาบเรียน 60 นาทีที่จบแล้วคนเรียนทำสิ่งหนึ่งได้จริง แบ่งเวลาเป็นช่วง มีแบบฝึกหัด 2 ข้อ และเขียนคำถาม 5 ข้อไว้เช็กว่าเขาเข้าใจหรือยัง</div>
 </div></section>
 
-<section class="pg" id="ch-5" hidden><div class="art" data-art="aff"></div>
-<div class="head"><h1>เป็นนายหน้า ทำ Affiliate</h1><p>แปะลิงก์ มีคนซื้อ ได้ค่าคอม ฟังดูง่าย ความยากซ่อนอยู่ในจำนวนออเดอร์</p></div>
+<section class="pg" id="ch-5" hidden><div class="head"><img src="img/b5.webp" alt="" loading="lazy"><h1>เป็นนายหน้า ทำ Affiliate</h1><p>แปะลิงก์ มีคนซื้อ ได้ค่าคอม ฟังดูง่าย ความยากซ่อนอยู่ในจำนวนออเดอร์</p></div>
 <div class="txt"><div class="cards wide" data-m="aff"></div>
 <h2>มันทำงานอย่างไร</h2>
 <p>ร้านค้าให้ลิงก์เฉพาะตัวเรา เราเอาไปวางในคลิป โพสต์ หรือบทความ เมื่อคนกดแล้วซื้อสำเร็จ เราได้ส่วนแบ่ง คนซื้อจ่ายราคาปกติ เราไม่ต้องสต็อกและไม่ต้องส่งของ</p>
@@ -190,8 +179,7 @@ table{border-collapse:collapse;width:100%;font-size:.94em;margin:14px 0}th,td{te
 ช่วยคิดคำถาม 20 ข้อที่คนกลุ่มนี้สงสัยก่อนตัดสินใจซื้อ แล้วเลือก 5 ข้อที่ทำเป็นคลิป 30 วินาทีได้ เขียนโครงคลิปให้ โดยเว้นช่องให้ฉันใส่ประสบการณ์จริง ห้ามแต่งสรรพคุณหรือรีวิวปลอม</div>
 </div></section>
 
-<section class="pg" id="ch-6" hidden><div class="art" data-art="shop"></div>
-<div class="head"><h1>เปิดร้านขายของบนมาร์เก็ตเพลส</h1><p>ตลาดใหญ่ คนเยอะ และค่าที่ก็ไม่ถูก ต้องคิดเลขก่อนตั้งราคา</p></div>
+<section class="pg" id="ch-6" hidden><div class="head"><img src="img/b6.webp" alt="" loading="lazy"><h1>เปิดร้านขายของบนมาร์เก็ตเพลส</h1><p>ตลาดใหญ่ คนเยอะ และค่าที่ก็ไม่ถูก ต้องคิดเลขก่อนตั้งราคา</p></div>
 <div class="txt"><div class="cards wide" data-m="used,shop"></div>
 <h2>เริ่มจากของที่มีอยู่ในบ้าน</h2>
 <p>ก่อนลงทุนซื้อสต็อก ลองขายเสื้อผ้า หนังสือ หรือของใช้ที่ไม่ได้ใช้สัก 10 ชิ้น คุณจะได้ฝึกถ่ายรูป เขียนรายละเอียด ตอบแชต และแพ็กของ โดยไม่เสี่ยงเงินเลย</p>
@@ -208,8 +196,7 @@ table{border-collapse:collapse;width:100%;font-size:.94em;margin:14px 0}th,td{te
 คำนวณกำไรต่อชิ้น จุดคุ้มทุนต่อเดือนถ้ามีค่าใช้จ่ายคงที่ [บาท] และแสดงว่ากำไรเหลือเท่าไรถ้าลดราคา 10% และ 20% แสดงวิธีคิดทุกบรรทัด</div>
 </div></section>
 
-<section class="pg" id="ch-7" hidden><div class="art" data-art="digi"></div>
-<div class="head"><h1>ทำครั้งเดียว ขายได้หลายครั้ง</h1><p>ไฟล์ไม่มีวันหมดสต็อก แต่ก็ไม่มีใครเดินผ่านมาเห็นเองเช่นกัน</p></div>
+<section class="pg" id="ch-7" hidden><div class="head"><img src="img/b7.webp" alt="" loading="lazy"><h1>ทำครั้งเดียว ขายได้หลายครั้ง</h1><p>ไฟล์ไม่มีวันหมดสต็อก แต่ก็ไม่มีใครเดินผ่านมาเห็นเองเช่นกัน</p></div>
 <div class="txt"><div class="cards wide" data-m="ebook,stick,file,pod,stock"></div>
 <h2>ขายได้ 100 บาท ถึงมือเรากี่บาท</h2>
 <div class="bars" data-bars='[["อีบุ๊กไทยบน meb / readAwrite","67.2 บาท",67.2,"m"],["สติกเกอร์ LINE","35 บาท",35],["ภาพสต็อกบน Adobe Stock","33 บาท",33]]'></div>
@@ -229,8 +216,7 @@ table{border-collapse:collapse;width:100%;font-size:.94em;margin:14px 0}th,td{te
 ช่วยหาปัญหา 10 ข้อที่คนกลุ่มนี้เจอซ้ำทุกสัปดาห์ แล้วเสนอไฟล์ที่ช่วยแก้แต่ละข้อ ให้คะแนนตามความเร่งด่วน ความเต็มใจจ่าย และความยากในการทำ พร้อมบอกวิธีทดสอบว่ามีคนอยากซื้อจริงก่อนลงมือทำ</div>
 </div></section>
 
-<section class="pg" id="ch-8" hidden><div class="art" data-art="cam"></div>
-<div class="head"><h1>เป็นครีเอเตอร์ ทำวิดีโอและบล็อก</h1><p>เริ่มง่ายที่สุดในเล่ม และได้เงินช้าที่สุดในเล่ม</p></div>
+<section class="pg" id="ch-8" hidden><div class="head"><img src="img/b8.webp" alt="" loading="lazy"><h1>เป็นครีเอเตอร์ ทำวิดีโอและบล็อก</h1><p>เริ่มง่ายที่สุดในเล่ม และได้เงินช้าที่สุดในเล่ม</p></div>
 <div class="txt"><div class="cards wide" data-m="video,blog"></div>
 <div class="big"><h3>YouTube กำลังจะเข้มขึ้น สำหรับผู้สมัครใหม่</h3><strong>1 ก.พ. 2570</strong><p>เกณฑ์รับส่วนแบ่งโฆษณาจะเพิ่มเป็น 8,000 ชั่วโมงรับชมใน 365 วัน หรือ 20 ล้านวิว Shorts ใน 90 วัน ช่องที่อยู่ในโปรแกรมแล้วไม่กระทบจากเกณฑ์สมัครใหม่นี้<sup>31</sup></p></div>
 <h2>บันไดรายได้ของ YouTube</h2>
@@ -250,8 +236,7 @@ table{border-collapse:collapse;width:100%;font-size:.94em;margin:14px 0}th,td{te
 เสนอหัวข้อวิดีโอ 12 ตอนที่ตอบคำถามที่คนค้นหาจริง เรียงจากง่ายไปยาก บอกว่าฉันต้องไปถ่ายหรือทดลองอะไรเองในแต่ละตอน และช่องนี้จะมีรายได้ทางไหนได้บ้างก่อนถึงเกณฑ์โฆษณา</div>
 </div></section>
 
-<section class="pg" id="ch-9" hidden><div class="art" data-art="ai"></div>
-<div class="head"><h1>ใช้ AI ให้ได้เงินจริง</h1><p>ให้ AI ช่วยพาย ส่วนคุณถือหางเสือ</p></div>
+<section class="pg" id="ch-9" hidden><div class="head"><img src="img/b9.webp" alt="" loading="lazy"><h1>ใช้ AI ให้ได้เงินจริง</h1><p>ให้ AI ช่วยพาย ส่วนคุณถือหางเสือ</p></div>
 <div class="txt">
 <p>ไม่มีปุ่ม “กดแล้วได้เงิน” ใน AI ตัวไหน สิ่งที่มีคือเครื่องมือที่ลดเวลาจากหลายชั่วโมงเหลือไม่กี่นาที เงินมาจากการเอาเวลาที่ได้คืนไปทำของที่คนยอมจ่าย</p>
 <h2>4 ระดับการใช้ AI หาเงิน</h2>
@@ -265,8 +250,7 @@ table{border-collapse:collapse;width:100%;font-size:.94em;margin:14px 0}th,td{te
 ถามฉันทีละข้อ รวม 7 ข้อ เพื่อหางานที่ฉันทำซ้ำทุกสัปดาห์ แล้วสรุปเป็นตารางว่างานไหนให้ AI ทำได้ งานไหนต้องให้คนตรวจ และงานไหนน่าจะเอาไปขายเป็นบริการให้คนอื่นได้</div>
 </div></section>
 
-<section class="pg" id="ch-10" hidden><div class="art" data-art="croc"></div>
-<div class="head"><h1>ระวังจระเข้</h1><p>คนที่กำลังหารายได้เสริมคือเหยื่อที่มิจฉาชีพชอบที่สุด</p></div>
+<section class="pg" id="ch-10" hidden><div class="head"><img src="img/b10.webp" alt="" loading="lazy"><h1>ระวังจระเข้</h1><p>คนที่กำลังหารายได้เสริมคือเหยื่อที่มิจฉาชีพชอบที่สุด</p></div>
 <div class="txt">
 <div class="big"><strong>34 ล้านบาทในสัปดาห์เดียว</strong><p>คือความเสียหายจากการหลอกทำงานออนไลน์ 241 คดี ระหว่าง 1–7 พฤศจิกายน 2569 เฉลี่ยคดีละราว 1.4 แสนบาท สูงที่สุดในทุกประเภท และช่วงอายุ 21–30 ปีเสี่ยงที่สุด<sup>39</sup></p></div>
 <h2>จระเข้ล่าเหยื่อ 4 จังหวะ</h2>
@@ -285,8 +269,7 @@ table{border-collapse:collapse;width:100%;font-size:.94em;margin:14px 0}th,td{te
 <p>ถ้าติ๊กไม่ครบ ให้รอหนึ่งสัปดาห์ก่อนตัดสินใจ</p>
 </div></section>
 
-<section class="pg" id="ch-11" hidden><div class="art" data-art="tax"></div>
-<div class="head"><h1>ภาษีและเอกสาร</h1><p>น่าเบื่อที่สุดในเล่ม แต่ช่วยให้นอนหลับ และบางครั้งได้เงินคืนด้วย</p></div>
+<section class="pg" id="ch-11" hidden><div class="head"><img src="img/b11.webp" alt="" loading="lazy"><h1>ภาษีและเอกสาร</h1><p>น่าเบื่อที่สุดในเล่ม แต่ช่วยให้นอนหลับ และบางครั้งได้เงินคืนด้วย</p></div>
 <div class="txt">
 <h2>รายได้ของคุณอยู่กลุ่มไหน</h2>
 <table class="stack"><thead><tr><th>ทำอะไร<th>ประเภทเงินได้<th>หักค่าใช้จ่ายแบบเหมา</tr></thead>
@@ -304,8 +287,7 @@ table{border-collapse:collapse;width:100%;font-size:.94em;margin:14px 0}th,td{te
 <p>บทนี้เป็นความรู้เบื้องต้น ไม่ใช่คำปรึกษาภาษีเฉพาะราย ถ้ารายได้เริ่มเยอะหรือมีหลายแบบ ให้ถามสรรพากรที่ 1161 หรือนักบัญชี</p>
 </div></section>
 
-<section class="pg" id="ch-12" hidden><div class="art" data-art="plan"></div>
-<div class="head"><h1>เลือกเรือ แล้วออกพาย</h1><p>ตอบสี่ข้อ รับสามวิธีที่น่าจะเหมาะ แล้วลองจริง 30 วัน</p></div>
+<section class="pg" id="ch-12" hidden><div class="head"><img src="img/b12.webp" alt="" loading="lazy"><h1>เลือกเรือ แล้วออกพาย</h1><p>ตอบสี่ข้อ รับสามวิธีที่น่าจะเหมาะ แล้วลองจริง 30 วัน</p></div>
 <div class="txt">
 <div class="ex wide"><h3>เรือลำไหนเหมาะกับคุณ</h3><div class="form">
 <label for="q1">สิ่งที่มีอยู่แล้ว<select id="q1"><option value="skill">ทักษะที่คนจ้างได้</option><option value="know">ความรู้ที่อธิบายเป็น</option><option value="goods">ของหรือสินค้าที่ขายได้</option><option value="make">ชอบเขียน วาด หรือออกแบบ</option><option value="talk">ชอบถ่ายคลิปหรือรีวิว</option><option value="none">ยังไม่แน่ใจ</option></select></label>
@@ -323,8 +305,7 @@ table{border-collapse:collapse;width:100%;font-size:.94em;margin:14px 0}th,td{te
 ช่วยทำแผน 30 วัน แบ่งเป็นงานละไม่เกิน 60 นาที มีตัวเลขวัดผลทุกสัปดาห์ และกำหนดเงื่อนไขชัดเจนว่าเมื่อไรควรหยุด ห้ามรับประกันรายได้</div>
 </div></section>
 
-<section class="pg sea" id="ch-13" hidden><div class="art" data-art="fix"></div>
-<div class="head"><h1>ซ่อมเรือก่อน ออกทะเล</h1><p>เริ่มภาค 2 ดูแลเงินและลงทุน เรือที่ยังรั่วอยู่ ไม่ควรออกไปเจอคลื่น</p></div>
+<section class="pg" id="ch-13" hidden><div class="head"><img src="img/b13.webp" alt="" loading="lazy"><h1>ซ่อมเรือก่อน ออกทะเล</h1><p>เริ่มภาค 2 ดูแลเงินและลงทุน เรือที่ยังรั่วอยู่ ไม่ควรออกไปเจอคลื่น</p></div>
 <div class="txt">
 <p>ภาคแรกพาหาเงิน ภาคนี้พา<b>รักษาเงินและให้เงินทำงาน</b> ตั้งแต่เงินฝากไปจนถึงของเสี่ยงที่สุดในโลก เป้าหมายคือให้รู้จักทุกอย่าง ไม่ใช่ให้ซื้อทุกอย่าง</p>
 <p>เนื้อหาทั้งหมดเป็นความรู้เพื่อศึกษา <b>ไม่ใช่คำแนะนำให้ซื้อหรือขายสินทรัพย์ใด</b></p>
@@ -340,8 +321,7 @@ table{border-collapse:collapse;width:100%;font-size:.94em;margin:14px 0}th,td{te
 แล้วเรียงลำดับว่าควรทำอะไรก่อนใน 90 วัน แสดงวิธีคิดทุกตัวเลข เทียบแผนปิดหนี้แบบดอกเบี้ยสูงก่อนกับก้อนเล็กก่อน ห้ามแนะนำสินทรัพย์รายตัว</div>
 </div></section>
 
-<section class="pg sea" id="ch-14" hidden><div class="art" data-art="grow"></div>
-<div class="head"><h1>เงินโตและเงินหดได้อย่างไร</h1><p>ห้าเรื่องนี้ใช้ได้กับทุกสินทรัพย์บนโลก เข้าใจครั้งเดียวคุ้มตลอดชีวิต</p></div>
+<section class="pg" id="ch-14" hidden><div class="head"><img src="img/b14.webp" alt="" loading="lazy"><h1>เงินโตและเงินหดได้อย่างไร</h1><p>ห้าเรื่องนี้ใช้ได้กับทุกสินทรัพย์บนโลก เข้าใจครั้งเดียวคุ้มตลอดชีวิต</p></div>
 <div class="txt">
 <h2>1. เงินเฟ้อ รูรั่วที่มองไม่เห็น</h2>
 <p>ต้นเดือนธันวาคม 2569 บัญชีออมทรัพย์ของธนาคารใหญ่ให้ดอกเบี้ยราว 0.25%<sup>55</sup> ขณะที่ธนาคารแห่งประเทศไทยคาดเงินเฟ้อเฉลี่ยทั้งปีที่ 2.0%<sup>56</sup> และเดือนพฤศจิกายนเดือนเดียวอยู่ที่ 3.13%<sup>57</sup></p>
@@ -360,8 +340,7 @@ table{border-collapse:collapse;width:100%;font-size:.94em;margin:14px 0}th,td{te
 <div class="ex wide"><h3>เครื่องคำนวณเงินออม</h3><div class="form"><label for="g-m">ออมต่อเดือน (บาท)<input id="g-m" type="number" min="1" value="2000" inputmode="decimal"></label><label for="g-r">ผลตอบแทนสมมติต่อปี (%)<input id="g-r" type="number" step="0.1" value="5" inputmode="decimal"></label><label for="g-f">ค่าธรรมเนียมต่อปี (%)<input id="g-f" type="number" min="0" step="0.1" value="0" inputmode="decimal"></label><label for="g-i">เงินเฟ้อต่อปี (%)<input id="g-i" type="number" step="0.1" value="2" inputmode="decimal"></label><label for="g-y">กี่ปี<input id="g-y" type="number" min="1" max="60" value="20" inputmode="numeric"></label></div><output id="g-out" aria-live="polite"></output><p style="font-size:15px;color:var(--mut)">ชีวิตจริงผลตอบแทนไม่เท่ากันทุกปี ลองใส่ตัวเลขต่ำกว่าที่หวังไว้ แล้วดูว่ายังรับได้ไหม</p></div>
 </div></section>
 
-<section class="pg sea" id="ch-15" hidden>
-<div class="head"><h1>แผนที่ทะเล สินทรัพย์ทั้งโลก</h1><p id="ascount"></p></div>
+<section class="pg" id="ch-15" hidden><div class="head"><img src="img/b15.webp" alt="" loading="lazy"><h1>แผนที่ทะเล สินทรัพย์ทั้งโลก</h1><p id="ascount"></p></div>
 <div class="txt"><div class="flt" id="aflt" role="group" aria-label="เลือกกลุ่มสินทรัพย์"></div>
 <div class="wide map" id="amap" style="margin-top:44px!important"></div>
 <h2>แผนที่นี้จัดอย่างไร</h2>
@@ -369,8 +348,7 @@ table{border-collapse:collapse;width:100%;font-size:.94em;margin:14px 0}th,td{te
 <p>เวลาซื้อกองทุนในไทย จะเห็นเลขความเสี่ยงอีกชุดคือ 1–8 ระดับ 1 คือกองทุนตลาดเงินในประเทศ ระดับ 4 ตราสารหนี้ ระดับ 5 กองทุนผสม ระดับ 6 หุ้น ระดับ 7 หุ้นรายอุตสาหกรรม และระดับ 8 สินทรัพย์ทางเลือก เช่น ทองคำและน้ำมัน<sup>61</sup> เลขนี้บอกประเภทของที่ลงทุน ไม่ได้บอกว่ากองไหนดี</p>
 </div></section>
 
-<section class="pg sea" id="ch-16" hidden><div class="art" data-art="safe"></div>
-<div class="head"><h1>น้ำนิ่ง เงินฝากและตราสารหนี้</h1><p>เราเป็นฝ่ายให้กู้ ธนาคาร รัฐ หรือบริษัทเป็นฝ่ายจ่ายดอกเบี้ย</p></div>
+<section class="pg" id="ch-16" hidden><div class="head"><img src="img/b16.webp" alt="" loading="lazy"><h1>น้ำนิ่ง เงินฝากและตราสารหนี้</h1><p>เราเป็นฝ่ายให้กู้ ธนาคาร รัฐ หรือบริษัทเป็นฝ่ายจ่ายดอกเบี้ย</p></div>
 <div class="txt">
 <h2>เงินฝาก สลาก และกองทุนตลาดเงิน</h2>
 <ul><li><b>ออมทรัพย์และฝากประจำ</b> ธนาคารใหญ่ให้ฝากประจำ 12 เดือนราว 0.75–0.90%<sup>55</sup> เหมาะกับเงินสำรอง ไม่เหมาะกับเงินเกษียณอีก 30 ปี</li><li><b>สลากออมทรัพย์</b> ได้คืนเงินต้นเมื่อถือครบกำหนดพร้อมลุ้นรางวัล ถอนก่อนอาจได้ไม่ครบ ให้ดูดอกเบี้ยตอนไม่ถูกรางวัลเป็นหลัก</li><li><b>กองทุนตลาดเงิน</b> ลงในเงินฝากและตราสารอายุสั้น ขายแล้วมักได้เงินวันทำการถัดไป ไม่ใช่เงินฝากและไม่ได้รับการคุ้มครองแบบเงินฝาก</li></ul>
@@ -385,8 +363,7 @@ table{border-collapse:collapse;width:100%;font-size:.94em;margin:14px 0}th,td{te
 ช่วยสรุปเป็นภาษาง่าย ๆ ว่าใครเป็นผู้กู้ อันดับเครดิต อายุ หลักประกัน ลำดับสิทธิ ค่าธรรมเนียม และเหตุการณ์ที่ทำให้ฉันเสียเงิน ถ้าข้อมูลไหนไม่มีในเอกสารให้บอกว่าไม่มี ห้ามเดา</div>
 </div></section>
 
-<section class="pg sea" id="ch-17" hidden><div class="art" data-art="sail"></div>
-<div class="head"><h1>หุ้น กองทุน และ ETF</h1><p>เป็นเจ้าของกิจการชิ้นเล็ก ๆ ได้ลมแรงที่สุดในระยะยาว และเมาคลื่นที่สุดระหว่างทาง</p></div>
+<section class="pg" id="ch-17" hidden><div class="head"><img src="img/b17.webp" alt="" loading="lazy"><h1>หุ้น กองทุน และ ETF</h1><p>เป็นเจ้าของกิจการชิ้นเล็ก ๆ ได้ลมแรงที่สุดในระยะยาว และเมาคลื่นที่สุดระหว่างทาง</p></div>
 <div class="txt">
 <p>ผู้ถือหุ้นได้เงินสองทาง <b>ปันผล</b> และ<b>ราคาที่เพิ่ม</b> ถ้ากิจการโต ตั้งแต่ปี 2443–2568 หุ้นสหรัฐฯ ให้ผลตอบแทนหลังหักเงินเฟ้อเฉลี่ยปีละ 6.6% เทียบกับพันธบัตรระยะยาว 1.6% และตั๋วเงินคลัง 0.5%<sup>58</sup></p>
 <div class="warn"><h3>แต่ระหว่างทางไม่ได้เรียบ</h3><p>รายงานเดียวกันพบว่า ทั้งหุ้นและพันธบัตรเคยลดลงเกิน 70% หลังหักเงินเฟ้อหลายครั้ง<sup>58</sup> ปี 2551 หุ้นใหญ่สหรัฐฯ ลดลง 36.55% ในปีเดียว<sup>59</sup> เงินที่ต้องใช้ปีหน้าจึงไม่ควรอยู่ในหุ้น</p></div>
@@ -403,8 +380,7 @@ table{border-collapse:collapse;width:100%;font-size:.94em;margin:14px 0}th,td{te
 อธิบายว่ากองนี้ถืออะไร ค่าธรรมเนียมรวมต่อปี ความเสี่ยงค่าเงิน เคยลดลงมากที่สุดเท่าไร และเทียบกับดัชนีของกองเป็นอย่างไร จบด้วยคำถาม 5 ข้อที่ฉันควรตอบตัวเองก่อนซื้อ ไม่ต้องบอกว่าควรซื้อหรือไม่</div>
 </div></section>
 
-<section class="pg sea" id="ch-18" hidden><div class="art" data-art="real"></div>
-<div class="head"><h1>ทอง อสังหาฯ และของจับต้องได้</h1><p>จับได้ เห็นได้ อุ่นใจได้ แต่ไม่ได้แปลว่าไม่ขาดทุน</p></div>
+<section class="pg" id="ch-18" hidden><div class="head"><img src="img/b18.webp" alt="" loading="lazy"><h1>ทอง อสังหาฯ และของจับต้องได้</h1><p>จับได้ เห็นได้ อุ่นใจได้ แต่ไม่ได้แปลว่าไม่ขาดทุน</p></div>
 <div class="txt">
 <h2>ทองคำ</h2>
 <p>ทองไม่จ่ายดอกเบี้ยหรือปันผล กำไรมาจากราคาอย่างเดียว ตั้งแต่ปี 2443 ทองให้ผลตอบแทนหลังหักเงินเฟ้อราว 1.3% ต่อปี และใน 28 ปีที่เงินเฟ้อเกิน 3% ทองขาดทุนถึง <b>13 ปี</b><sup>58</sup> จึงไม่ใช่เกราะกันเงินเฟ้อที่ได้ผลทุกปี จุดเด่นคือมักเดินคนละทางกับหุ้น เช่นปี 2551 หุ้นลด 36.55% แต่ทองขึ้น 4.32%<sup>59</sup></p>
@@ -418,8 +394,7 @@ table{border-collapse:collapse;width:100%;font-size:.94em;margin:14px 0}th,td{te
 <h2>งานศิลปะ นาฬิกา ไวน์ พระเครื่อง การ์ดสะสม</h2><p>งานวิจัยพบว่าของสะสมให้ผลตอบแทนระยะยาวดีกว่าพันธบัตรและทอง <b>แต่ก่อนหักค่าซื้อขายและค่าดูแล</b> และราคาผันผวนกว่าที่ดัชนีบอก<sup>68</sup> ยังมีเรื่องของปลอมและการหาคนซื้อ ซื้อเพราะรักก่อน กำไรถือเป็นของแถม</p>
 </div></section>
 
-<section class="pg sea" id="ch-19" hidden><div class="art" data-art="storm"></div>
-<div class="head"><h1>พายุ คริปโตและอนุพันธ์</h1><p>เรื่องที่ควรรู้จัก แม้จะตัดสินใจไม่แตะเลยก็ตาม</p></div>
+<section class="pg" id="ch-19" hidden><div class="head"><img src="img/b19.webp" alt="" loading="lazy"><h1>พายุ คริปโตและอนุพันธ์</h1><p>เรื่องที่ควรรู้จัก แม้จะตัดสินใจไม่แตะเลยก็ตาม</p></div>
 <div class="txt">
 <h2>คริปโต</h2>
 <p><b>Bitcoin</b> ไม่มีกำไรบริษัทหรือดอกเบี้ยรองรับ ราคาขึ้นกับความต้องการล้วน ๆ ณ 25 ธันวาคม 2569 ราคาต่ำกว่าจุดสูงสุดเมื่อตุลาคม 2568 อยู่ <b>60.1%</b><sup>69</sup></p>
@@ -436,8 +411,7 @@ table{border-collapse:collapse;width:100%;font-size:.94em;margin:14px 0}th,td{te
 <p>ใช้เฉพาะเงินที่หายหมดแล้วชีวิตไม่เปลี่ยน ห้ามกู้ ห้ามใช้เงินสำรอง กำหนดเพดานเป็นเปอร์เซ็นต์ของเงินลงทุนก่อนซื้อ และเขียนไว้ว่าจะออกเมื่อไร</p>
 </div></section>
 
-<section class="pg sea" id="ch-20" hidden><div class="art" data-art="sub"></div>
-<div class="head"><h1>ใต้น้ำ การลงทุนนอกตลาด</h1><p>ข้อมูลน้อย ถอนยาก ส่วนใหญ่สร้างมาเพื่อคนมีเงินมาก แต่คนทั่วไปถูกชวนบ่อยขึ้น</p></div>
+<section class="pg" id="ch-20" hidden><div class="head"><img src="img/b20.webp" alt="" loading="lazy"><h1>ใต้น้ำ การลงทุนนอกตลาด</h1><p>ข้อมูลน้อย ถอนยาก ส่วนใหญ่สร้างมาเพื่อคนมีเงินมาก แต่คนทั่วไปถูกชวนบ่อยขึ้น</p></div>
 <div class="txt">
 <h2>กองทุนส่วนบุคคลขนาดใหญ่</h2>
 <ul><li><b>เฮดจ์ฟันด์</b> ใช้ได้เกือบทุกกลยุทธ์ รวมถึงกู้และขายชอร์ต มักเก็บ 1–2% ของเงินบวก 15–20% ของกำไร ถอนได้ปีละไม่กี่ครั้ง และอาจล็อกเงินตั้งแต่หนึ่งปี<sup>75</sup></li><li><b>Private equity</b> ซื้อกิจการนอกตลาด ปรับปรุงแล้วขาย เงินอาจถูกล็อก 10 ปีหรือนานกว่านั้น<sup>76</sup></li><li><b>Private credit</b> ให้บริษัทกู้โดยตรงแทนธนาคาร ดอกเบี้ยสูงกว่าเพราะผู้กู้เสี่ยงกว่าและขายต่อยาก</li></ul>
@@ -454,8 +428,7 @@ table{border-collapse:collapse;width:100%;font-size:.94em;margin:14px 0}th,td{te
 ช่วยทำรายการคำถามที่ต้องถามผู้เสนอขาย เรื่องใบอนุญาต ใครถือเงิน รายได้มาจากไหน ค่าธรรมเนียม ถอนได้เมื่อไร และกรณีแย่ที่สุด แล้วชี้สัญญาณเตือนในข้อความที่ฉันวาง ห้ามสรุปว่าปลอดภัยถ้าข้อมูลไม่พอ</div>
 </div></section>
 
-<section class="pg sea" id="ch-21" hidden><div class="art" data-art="port"></div>
-<div class="head"><h1>จัดพอร์ตและจัดการภาษี</h1><p>เลือกส่วนผสมสำคัญกว่าหาตัวเด็ด และภาษีคือค่าธรรมเนียมที่วางแผนได้</p></div>
+<section class="pg" id="ch-21" hidden><div class="head"><img src="img/b21.webp" alt="" loading="lazy"><h1>จัดพอร์ตและจัดการภาษี</h1><p>เลือกส่วนผสมสำคัญกว่าหาตัวเด็ด และภาษีคือค่าธรรมเนียมที่วางแผนได้</p></div>
 <div class="txt">
 <h2>สองคำถามที่กำหนดพอร์ต</h2>
 <p>ก.ล.ต. สหรัฐฯ สรุปว่าส่วนผสมที่เหมาะขึ้นกับ<b>อีกกี่ปีจะใช้เงิน</b> และ<b>ทนเห็นมันลดได้แค่ไหน</b><sup>79</sup></p>
@@ -481,8 +454,7 @@ table{border-collapse:collapse;width:100%;font-size:.94em;margin:14px 0}th,td{te
 <p>กฎภาษีเปลี่ยนได้และมีข้อยกเว้น ก่อนขายก้อนใหญ่หรือนำเงินเข้าประเทศ ให้ถามสรรพากรที่ 1161</p>
 </div></section>
 
-<section class="pg sea" id="ch-22" hidden><div class="art" data-art="light"></div>
-<div class="head"><h1>เริ่มลงทุน อย่างคนไม่รีบ</h1><p>รายการตรวจก่อนซื้อ แผนเรียน 6 สัปดาห์ และศัพท์ที่ควรรู้</p></div>
+<section class="pg" id="ch-22" hidden><div class="head"><img src="img/b22.webp" alt="" loading="lazy"><h1>เริ่มลงทุน อย่างคนไม่รีบ</h1><p>รายการตรวจก่อนซื้อ แผนเรียน 6 สัปดาห์ และศัพท์ที่ควรรู้</p></div>
 <div class="txt">
 <h2>เจ็ดข้อก่อนกดซื้อ</h2>
 <ul class="chk"><li><label><input type="checkbox" id="i1"><span>ฉันมีเงินสำรองและไม่มีหนี้ดอกเบี้ยแพงแล้ว</span></label></li><li><label><input type="checkbox" id="i2"><span>ฉันอธิบายได้ในสองประโยคว่าสินทรัพย์นี้ทำเงินจากอะไร</span></label></li><li><label><input type="checkbox" id="i3"><span>ฉันรู้ว่าจะขาดทุนได้มากสุดเท่าไร และยังนอนหลับ</span></label></li><li><label><input type="checkbox" id="i4"><span>ฉันรู้ค่าธรรมเนียมรวมต่อปี</span></label></li><li><label><input type="checkbox" id="i5"><span>ฉันรู้ว่าถอนได้เมื่อไรและเสียอะไรถ้าถอนก่อน</span></label></li><li><label><input type="checkbox" id="i6"><span>ฉันตรวจชื่อผู้ขายใน SEC Check First แล้ว</span></label></li><li><label><input type="checkbox" id="i7"><span>ฉันไม่ได้ซื้อเพราะกลัวตกรถหรือเพราะคนดังพูดถึง</span></label></li></ul>
@@ -497,7 +469,11 @@ table{border-collapse:collapse;width:100%;font-size:.94em;margin:14px 0}th,td{te
 
 <section class="pg" id="refs" hidden><div class="head"><h1>ที่มาของข้อมูลทั้งหมด</h1><p>กดอ่านต้นฉบับได้ทุกรายการ ป้ายกำกับบอกว่าแหล่งนั้นเป็นใคร</p></div><div class="txt"><ul><li><b>ทางการ</b> หน่วยงานรัฐหรือเจ้าของแพลตฟอร์มเอง</li><li><b>งานวิจัย</b> บทความวิชาการหรือการวิเคราะห์ข้อมูล</li><li><b>สื่อและบริษัท</b> สำนักข่าว ธนาคาร หรือบริษัทที่สรุปไว้ ควรเช็กกับต้นทางก่อนใช้ตัดสินใจเรื่องเงิน</li></ul><div class="src" id="all"></div></div></section>
 </main>
+<nav id="tabs" aria-label="เมนูหลัก"><a href="#city"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M3 21h18M5 21V9l5-3v15M10 21V4l9 4v13M14 11h1M14 15h1"/></svg>เมือง</a><a href="#learn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M4 5.500C7 4 10 4.300 12 6c2-1.700 5-2 8-.5V19c-3-1.500-6-1.200-8 .5-2-1.700-5-2-8-.5zM12 6v13.500"/></svg>เรียน</a><a href="#review"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M4 12a8 8 0 0 1 14-5.300L20 9M20 4v5h-5M20 12a8 8 0 0 1-14 5.300L4 15M4 20v-5h5"/></svg>ทบทวน</a><a href="#library"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="M4 4h4v16H4zM8 4h4v16H8zM13.500 5l3.800-1 3.700 15-3.800 1z"/></svg>คลัง</a></nav>
+<div id="les" role="dialog" aria-label="บทเรียน" hidden><header><button id="lx" aria-label="ออกจากบทเรียน"></button><div class="bar"><i id="lbar"></i></div></header><div id="stage"></div><div id="foot"></div></div>
+<dialog id="sheet"></dialog><div id="conf" aria-hidden="true"></div>
 <script>
+
 {
 const $=i=>document.getElementById(i),A=(s,r=document)=>[...r.querySelectorAll(s)];
 const store={get(k,d){try{return JSON.parse(localStorage.getItem('boat-'+k))??d}catch{return d}},set(k,v){try{localStorage.setItem('boat-'+k,JSON.stringify(v))}catch{}}};
@@ -608,67 +584,16 @@ video:['ช่องวิดีโอ','att',1,5,'แทบ 0 บาท','6–2
 blog:['บล็อกและเว็บไซต์','att',2,5,'หลักร้อยถึงพันบาทต่อปี','6–24 เดือน',8,'make know',1,3,2]};
 const LV=[0,['ตื้นแค่ข้อเท้า','ลูกค้าคนเดียวก็ได้เงิน'],['ถึงเข่า','ต้องมีฝีมือและหาลูกค้าเอง'],['ถึงเอว','ต้องมีระบบ และขายได้หลายครั้ง'],['ถึงอก','ต้องมีหลายชิ้นงานหรือมีคนตาม'],['น้ำลึก','ต้องทำต่อเนื่องเป็นปี']];
 
-/* ---------- ภาพประกอบ ---------- */
-let n=0;
-const P=(d,f,x='')=>`<path d="${d}" fill="${f}" ${x}/>`,RC=(x,y,w,h,f,r=0,e='')=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${r}" fill="${f}" ${e}/>`,CI=(x,y,r,f)=>`<circle cx="${x}" cy="${y}" r="${r}" fill="${f}"/>`,T=(x,y,s,t,f='#0c2b30')=>`<text x="${x}" y="${y}" font-size="${s}" text-anchor="middle" fill="${f}" font-family="Chonburi,Thonburi,sans-serif">${t}</text>`,at=(x,y,s,c,k='')=>`<g transform="translate(${x} ${y}) scale(${s})"><g class="${k}">${c}</g></g>`;
-const hull=(c='#a4532a',d='#7c3819',l='#e39a5b')=>P('M-165,-24C-150,30-100,54 0,54C100,54 150,30 172,-30C140,-6 80,4 0,4C-80,4-140,-4-165,-24Z',c)+P('M-126,24C-90,47-50,54 0,54C100,54 150,30 172,-30C152,10 92,33 0,33C-60,33-100,31-126,24Z',d)+`<path d="M-165,-24C-140,-4-80,4 0,4C80,4 140,-6 172,-30" fill="none" stroke="${l}" stroke-width="7" stroke-linecap="round"/><ellipse cx="0" cy="56" rx="150" ry="7" fill="#033c43" opacity=".35"/><path d="M-190,62H-120M-60,68H70M130,60H200" stroke="#d9f6ef" stroke-width="4" stroke-linecap="round" opacity=".7"/>`;
-const man=(x,sh='#2b5fa8',pad=1,hat=1)=>`<g transform="translate(${x} 0)">${P('M-32,24C-36,-38-24,-60 0,-62C24,-60 36,-38 32,24Z',sh)}${P('M6,-61C26,-58 36,-38 32,24H12C18,-10 18,-40 6,-61Z','#0003')}${RC(-7,-72,14,16,'#c98a5c')}${CI(0,-86,21,'#dca06f')}${P('M-21,-88C-22,-112 22,-112 21,-88C10,-96-10,-96-21,-88Z','#2a1a14')}${CI(-7,-83,2.4,'#2a1a14')}${CI(8,-83,2.4,'#2a1a14')}<path d="M-6,-75Q1,-69 8,-75" stroke="#7a3b22" stroke-width="2.4" fill="none" stroke-linecap="round"/>${hat?P('M-48,-92L-17,-122H17L48,-92C22,-85-22,-85-48,-92Z','#efc063')+P('M17,-122L48,-92C36,-88 22,-87 8,-87L4,-122Z','#d19a3b')+`<path d="M-32,-108H32" stroke="#b97f28" stroke-width="2"/>`:''}${pad?`<path d="M46,-78L96,62" stroke="#6b3a1c" stroke-width="7" stroke-linecap="round"/>${P('M84,34L104,28L116,74C110,86 98,86 94,78Z','#8d5128')}<path d="M22,-42Q44,-46 56,-48" stroke="${sh}" stroke-width="15" stroke-linecap="round" fill="none"/>${CI(58,-46,8,'#dca06f')}`:''}</g>`;
-const box=(x,y,w,h)=>RC(x,y,w,h,'#d69a5c',3)+RC(x+w*.72,y,w*.28,h,'#b97c42',3)+RC(x+w*.4,y,w*.16,h,'#f3d9a8')+RC(x+6,y+h-14,w*.26,8,'#fff');
-const board=(x,y,w,h,t,s=20,f='#fff',c='#0c2b30',l=60)=>RC(x-4,y+h-4,8,l,'#6b3a1c')+RC(x-w/2,y,w,h,f,7)+T(x,y+h/2+s*.35,s,t,c);
-const para=(x,y,a='#e02f4a',b='#fff')=>`<g transform="translate(${x} ${y})">${RC(-3,-10,6,140,'#6b3a1c')}${P('M-92,0C-80,-60 80,-60 92,0C62,-9 32,-9 0,0C-32,-9-62,-9-92,0Z',a)}${P('M-31,-5C-26,-40-12,-46 0,-46C12,-46 26,-40 31,-5C20,-8 10,-5 0,0C-10,-5-20,-8-31,-5Z',b)}${P('M61,-7C56,-34 34,-44 0,-46C60,-46 84,-28 92,0C82,-4 72,-6 61,-7Z','#0002')}</g>`;
-const palm=(x,y,s)=>at(x,y,s,`<path d="M0,0C8,-50 4,-90 14,-140" stroke="#5a4a2c" stroke-width="11" fill="none"/>`+[[-80,-130],[-62,-172],[-6,-200],[70,-186],[100,-140],[76,-104]].map(([a,b])=>P(`M14,-140Q${(a+14)/2},${b-26} ${a},${b+24}Q${(a+14)/2+4},${b+6} 14,-140Z`,'#2e8a5c')).join(''));
-const house=(x,y,s,w='#c8763a')=>at(x,y,s,RC(-60,0,8,60,'#5a3018')+RC(52,0,8,60,'#5a3018')+RC(-6,0,8,60,'#5a3018')+RC(-72,-62,144,66,w)+RC(26,-62,46,66,'#0002')+RC(-46,-44,30,30,'#4b2412')+RC(-8,-48,28,52,'#4b2412')+P('M-92,-58C-60,-74-24,-110 0,-140C24,-110 60,-74 92,-58Z','#8e2f27')+P('M0,-140C24,-110 60,-74 92,-58H34C24,-90 12,-116 0,-140Z','#6d201c'));
-const S=(c,o={})=>{const i='g'+n++,y=o.y||330;return `<svg viewBox="0 0 1200 560" preserveAspectRatio="xMidYMid slice" role="img" aria-label="${o.a||''}"><defs><linearGradient id="${i}a" x2="0" y2="1"><stop stop-color="${o.s1||'#ffd27a'}"/><stop offset="1" stop-color="${o.s2||'#ffecc2'}"/></linearGradient><linearGradient id="${i}b" x2="0" y2="1"><stop stop-color="#5cc3bd"/><stop offset="1" stop-color="#0a747b"/></linearGradient></defs>${RC(0,0,1200,560,`url(#${i}a)`)}${CI(o.sx||860,150,62,o.sun||'#fff4d6')}${P('M0,262C140,214 260,252 380,236C520,214 640,262 780,234C920,208 1060,250 1200,226V360H0Z','#a9cf9f')}${P('M0,300C160,262 300,300 470,282C640,262 800,304 960,280C1060,268 1140,284 1200,276V360H0Z','#5fa87c')}${o.bg||''}${RC(0,y,1200,560-y,`url(#${i}b)`)}<path d="M80,${y+26}H210M330,${y+16}H410M930,${y+22}H1080M700,${y+14}H760M20,${y+150}H150M1010,${y+140}H1170M420,${y+196}H560" stroke="#d9f6ef" stroke-width="4" stroke-linecap="round" opacity=".55"/>${c}</svg>`};
-const side=palm(130,345,1.1)+house(270,310,1)+house(960,312,1.05,'#d98b48')+palm(1090,345,1.2);
-const cam=RC(-34,-30,68,44,'#1f2a30',7)+CI(0,-8,17,'#4d6a75')+CI(0,-8,9,'#0c1417')+RC(-24,-38,20,10,'#1f2a30',3)+CI(24,-21,4,'#e02f4a');
-const robot=RC(-34,-58,68,80,'#eef6f7',14)+RC(12,-58,22,80,'#c7dadd',14)+RC(-38,-122,76,56,'#eef6f7',18)+RC(-28,-110,56,32,'#0c3b42',12)+CI(-12,-94,6,'#7ff0df')+CI(12,-94,6,'#7ff0df')+`<path d="M0,-122V-140M-34,-40Q-60,-36-66,-30" stroke="#9fb9bd" stroke-width="8" stroke-linecap="round"/>`+CI(0,-144,8,'#ffc43a')+`<path d="M-58,-66L-104,66" stroke="#6b3a1c" stroke-width="7" stroke-linecap="round"/>`+P('M-94,36L-112,30L-124,76C-118,88-106,88-102,80Z','#8d5128')+CI(-67,-34,9,'#9fb9bd');
-const book=(x,y,c,t='')=>RC(x,y,54,74,c,4)+RC(x,y,9,74,'#0003',3)+RC(x+17,y+14,28,16,'#fff',2)+T(x+31,y+58,16,t,'#fff');
-const lap=RC(-46,-58,92,60,'#26343a',6)+RC(-40,-52,80,48,'#c9f2ea')+`<path d="M-30,-40H8M-30,-28H22M-30,-16H-4" stroke="#0a747b" stroke-width="5" stroke-linecap="round"/>`+RC(-56,0,112,8,'#8fa3a8',4);
-const ART={
-cover:()=>S(at(330,392,.8,para(20,-120,'#ff8a3c')+box(-110,-46,56,50)+box(-52,-36,48,42)+box(-100,-84,44,38)+man(66,'#e02f4a',0)+hull('#3f7f5f','#2b5b43','#a7d6b4'),'bob')+at(890,382,.82,at(-70,-22,1.1,cam)+RC(-74,-10,5,30,'#1f2a30')+man(30,'#8a5bb0')+hull('#2f6fb5','#1f4e85','#a9ccee'),'bob')+at(600,452,1.35,para(-88,-120)+book(-128,-66,'#e02f4a','ก')+book(-68,-62,'#ffc43a','ข')+book(-100,-80,'#2f6fb5','ค')+at(6,-4,.72,lap)+man(82)+hull(),'bob'),{bg:side+house(600,306,.9,'#e0a35c'),a:'ตลาดน้ำยามเช้า มีเรือขายพัสดุ เรือครีเอเตอร์ และเรือขายหนังสือกับงานฝีมือ'}),
-start:()=>S(RC(0,430,430,130,'#8d5128')+RC(0,430,430,14,'#c98a4f')+RC(350,440,22,120,'#5a3018')+at(330,440,1.5,man(0,'#e02f4a',0))+at(740,430,1.35,hull('#c9772f','#985218','#f3bd7a')+RC(-60,-10,120,14,'#e39a5b',4),'bob')+`<path d="M425,470Q500,520 560,452" stroke="#f3e2b8" stroke-width="6" fill="none"/>`+board(590,160,300,64,'น้ำลึกแค่ไหน ดูก่อน',28,'#ffc43a')+RC(586,220,8,130,'#6b3a1c'),{bg:side,a:'คนยืนบนท่าน้ำกำลังมองเรือก่อนลง'}),
-free:()=>S(at(600,420,1.6,at(-70,-4,1,lap)+board(-6,-150,92,44,'รับงาน',22,'#ffc43a','#0c2b30',116)+man(74)+hull(),'bob')+at(250,400,.7,man(0,'#e02f4a')+hull('#3f7f5f','#2b5b43','#a7d6b4'),'bob'),{bg:side,s1:'#9fdcf0',s2:'#e5f7f4',a:'ฟรีแลนซ์นั่งทำงานกับแล็ปท็อปบนเรือ มีป้ายรับงาน'}),
-teach:()=>S(at(680,416,1.5,RC(-148,-128,130,92,'#6b3a1c',5)+RC(-141,-121,116,78,'#1f5a45')+T(-84,-84,30,'ก ข ค','#fff')+T(-84,-54,20,'A B C','#ffc43a')+RC(-138,-40,7,40,'#6b3a1c')+RC(-34,-40,7,40,'#6b3a1c')+man(48,'#e02f4a')+hull(),'bob')+at(310,440,1,man(-44,'#ffc43a',0,0)+man(34,'#2f6fb5',0,0)+hull('#2f6fb5','#1f4e85','#a9ccee'),'bob'),{bg:side,s1:'#ffc9b0',s2:'#fff0dc',a:'ครูสอนหนังสือบนเรือ มีนักเรียนสองคนในเรืออีกลำ'}),
-aff:()=>S(at(860,398,1.15,para(0,-130,'#ffc43a')+box(-90,-50,60,54)+box(-24,-42,52,46)+box(-70,-88,46,38)+man(70,'#8a5bb0',0)+hull('#3f7f5f','#2b5b43','#a7d6b4'),'bob')+at(420,436,1.5,P('M-60,-84L16,-124V-28L-60,-62Z','#ffc43a')+P('M-60,-73V-62L16,-28V-60Z','#d99a13')+RC(-82,-86,24,26,'#e02f4a',5)+`<path d="M34,-100L62,-116M38,-76H72M34,-52L62,-36" stroke="#e02f4a" stroke-width="7" stroke-linecap="round"/>`+man(-104,'#2b5fa8',0)+hull(),'bob')+`<path d="M560,300Q690,180 800,262" stroke="#e02f4a" stroke-width="7" stroke-dasharray="4 16" stroke-linecap="round" fill="none"/>`+P('M812,274L786,264L806,246Z','#e02f4a'),{bg:side,a:'นายหน้าถือโทรโข่งชี้ทางไปยังเรือขายของอีกลำ'}),
-shop:()=>S(at(600,424,1.65,para(-50,-134)+box(-136,-52,62,56)+box(-70,-58,66,62)+box(-120,-92,54,42)+box(-60,-98,50,42)+box(0,-40,40,44)+man(84,'#ff8a3c')+hull(),'bob')+at(1000,380,.7,box(-60,-44,52,48)+man(40,'#2b5fa8')+hull('#2f6fb5','#1f4e85','#a9ccee'),'bob'),{bg:side,s1:'#9fdcf0',s2:'#e5f7f4',a:'เรือขายของเต็มไปด้วยกล่องพัสดุใต้ร่ม'}),
-digi:()=>S([[250,372,.5],[430,384,.7],[660,410,1],[950,452,1.4]].map(([x,y,s],i)=>at(x,y,s,book(-100,-70,'#e02f4a','ก')+book(-38,-70,'#ffc43a','ก')+(i==3?man(70,'#8a5bb0'):book(24,-70,'#2f6fb5','ก'))+hull('#8a5bb0','#643e85','#d2b4ea'),'bob')).join(''),{bg:palm(130,345,1.1)+house(780,308,.9),s1:'#d9c6f0',s2:'#fff0e2',sx:470,a:'เรือขายหนังสือเล่มเดียวกันเรียงต่อกันหลายลำ สื่อว่าทำครั้งเดียวขายซ้ำได้'}),
-cam:()=>S(at(740,424,1.5,`<circle cx="-20" cy="-96" r="40" fill="none" stroke="#fff" stroke-width="11"/>`+RC(-23,-56,6,60,'#1f2a30')+RC(-34,-118,28,46,'#1f2a30',5)+RC(-31,-113,22,36,'#7fdcd3')+man(76,'#e02f4a',0)+box(-120,-40,48,44)+hull(),'bob')+at(330,410,1,at(-20,-46,1.2,cam)+RC(-23,-34,6,40,'#1f2a30')+man(60,'#2b5fa8')+hull('#2f6fb5','#1f4e85','#a9ccee'),'bob')+[[560,170],[600,120],[640,190]].map(([x,y],i)=>at(x,y,1+i*.2,P('M0,14C-30,-8-14,-26 0,-10C14,-26 30,-8 0,14Z','#e02f4a'))).join(''),{bg:side,s1:'#ffb59a',s2:'#ffe9c9',a:'ครีเอเตอร์ถ่ายคลิปบนเรือ มีไฟวงแหวนและกล้อง'}),
-ai:()=>S(at(600,424,1.7,at(-58,0,1,robot)+man(66,'#e02f4a')+RC(-14,-34,38,38,'#ffc43a',4)+T(5,-8,18,'งาน')+hull(),'bob'),{bg:side,s1:'#8fd9d2',s2:'#e8f8ef',a:'หุ่นยนต์ช่วยพายเรือ โดยมีคนเป็นผู้คัดท้าย'}),
-croc:()=>S(P('M210,452C270,404 350,392 430,396C436,348 506,340 520,390C640,384 790,394 926,416C962,404 986,420 982,446C980,470 940,474 900,472H240Z','#4f8a55')+P('M210,452L240,472H900C940,474 980,470 982,446C880,456 700,446 540,446C420,446 300,440 210,452Z','#35663d')+CI(476,382,20,'#ffe27a')+P('M476,364C484,374 484,390 476,400C468,390 468,374 476,364Z','#16241a')+CI(946,420,6,'#24472b')+Array.from({length:11},(_,i)=>P(`M${590+i*32},446L${606+i*32},474L${620+i*32},446Z`,'#fff')).join('')+[270,316,362].map(x=>P(`M${x},412L${x+18},380L${x+36},402Z`,'#35663d')).join('')+RC(690,220,12,180,'#6b3a1c')+RC(520,120,352,116,'#e02f4a',12)+T(696,170,34,'งานง่าย รายได้ดี','#fff')+T(696,214,26,'แค่โอนมัดจำก่อน','#ffe27a')+RC(0,476,1200,90,'#0a747b')+`<path d="M180,482H980M260,502H420M700,510H900" stroke="#d9f6ef" stroke-width="5" stroke-linecap="round" opacity=".7"/>`+at(300,520,.55,man(0)+hull()),{bg:palm(90,345,1.2)+palm(1110,345,1.2),s1:'#5b7f9c',s2:'#f2c79a',sun:'#ffe9b8',sx:300,a:'จระเข้ซ่อนในน้ำ ชูป้ายงานง่าย รายได้ดี แค่โอนมัดจำก่อน'}),
-tax:()=>S(RC(560,404,640,170,'#8d5128')+RC(560,404,640,14,'#c98a4f')+RC(600,416,20,140,'#5a3018')+at(860,410,1.35,man(0,'#e9eef0',0,0)+RC(-90,-28,180,62,'#6b3a1c',4)+RC(-90,-28,180,10,'#8f5630',4)+RC(-74,-40,56,14,'#fff')+RC(20,-52,40,26,'#e02f4a',4)+RC(34,-66,12,16,'#a31c33',4))+board(1040,150,250,58,'ท่ายื่นภาษี',30,'#ffc43a','#0c2b30',210)+at(330,440,1.35,RC(-100,-60,66,64,'#fff',4)+`<path d="M-90,-46H-46M-90,-32H-46M-90,-18H-60" stroke="#0a747b" stroke-width="5"/>`+man(50)+hull(),'bob'),{bg:palm(130,345,1.1)+house(330,310,.9),s1:'#9fdcf0',s2:'#e5f7f4',sx:560,a:'เรือเข้าเทียบท่ายื่นภาษี มีเจ้าหน้าที่นั่งที่โต๊ะ'}),
-plan:()=>S(P('M420,560C470,470 300,400 140,360H330C470,384 560,420 600,450C660,410 760,380 900,356H1100C900,396 740,470 780,560Z','#9be0d8','opacity=".5"')+RC(592,190,16,200,'#6b3a1c')+P('M600,196H770L800,222L770,248H600Z','#ffc43a')+T(690,232,26,'น้ำตื้นก่อน')+P('M600,262H430L400,288L430,314H600Z','#e02f4a')+T(510,298,26,'น้ำลึกทีหลัง','#fff')+at(600,474,1.35,P('M-120,-70L-50,-84V-12L-120,2Z','#fff')+`<path d="M-110,-20Q-90,-60-62,-66" stroke="#e02f4a" stroke-width="5" stroke-dasharray="7 6" fill="none"/>`+man(40)+hull(),'bob'),{bg:side,a:'คนพายเรือถึงทางแยก มีป้ายบอกน้ำตื้นก่อน น้ำลึกทีหลัง'})};
-/* ทะเล */
-const swell=(y,a,f,l=150,o=0)=>{let d=`M${-l+o},${y}`;for(let x=-l+o;x<1350;x+=l)d+=`q${l/4},${-a} ${l/2},0t${l/2},0`;return P(d+`V560H${-l+o}Z`,f)};
-const Z=(c,o={})=>{const i='z'+n++,a=o.w??6;return `<svg viewBox="0 0 1200 560" preserveAspectRatio="xMidYMid slice" role="img" aria-label="${o.a||''}"><defs><linearGradient id="${i}" x2="0" y2="1"><stop stop-color="${o.s1||'#8fd3ee'}"/><stop offset="1" stop-color="${o.s2||'#fdf0d2'}"/></linearGradient></defs>${RC(0,0,1200,560,`url(#${i})`)}${o.nosun?'':CI(o.sx||880,150,60,o.sun||'#fff4d6')}${o.bg||''}${swell(320,a,'#5fb3d1')}${swell(368,a*1.3,'#3b8fb5',190,60)}${o.mid||''}${swell(432,a*1.6,'#246d95',240,20)}${c}${swell(512,a*1.6,'#17587c',300,90)}</svg>`};
-const cloud=(x,y,s,f='#fff')=>at(x,y,s,CI(-40,0,28,f)+CI(0,-16,38,f)+CI(42,-2,30,f)+RC(-66,0,136,28,f,14));
-const isle=(x,s=1)=>at(x,330,s,P('M-150,10C-100,-60 -30,-70 20,-52C80,-60 130,-20 160,10Z','#5fa87c')+P('M-170,14C-90,-8 90,-8 180,14Z','#f0d48c'))+palm(x-20,300,.7*s);
-const tower=(x,y,s)=>at(x,y,s,P('M-90,10C-60,-24 60,-24 96,10Z','#6b6f73')+P('M-30,0L-20,-190H20L30,0Z','#fff')+P('M-27,-50L-24,-98H24L27,-50Z','#e02f4a')+P('M-22,-146L-20,-190H20L22,-146Z','#e02f4a')+P('M6,-190H20L30,0H12Z','#0002')+RC(-28,-200,56,12,'#26343a',2)+RC(-16,-230,32,32,'#ffe27a')+P('M-24,-230L0,-256L24,-230Z','#26343a'));
-const coins=(x,k,r=22)=>Array.from({length:k},(_,i)=>`<ellipse cx="${x}" cy="${2-i*11}" rx="${r}" ry="8" fill="#d99a13"/><ellipse cx="${x}" cy="${-3-i*11}" rx="${r}" ry="8" fill="#ffc43a"/>`).join('');
-const bar=(x,y)=>P(`M${x},${y}L${x+10},${y-24}H${x+56}L${x+66},${y}Z`,'#ffc43a')+P(`M${x+56},${y-24}L${x+66},${y}H${x+50}L${x+44},${y-24}Z`,'#d99a13');
-const sbox=RC(-44,-84,88,88,'#4d6a75',6)+RC(-36,-76,72,72,'#7f9aa4',4)+CI(0,-40,20,'#26343a')+CI(0,-40,12,'#c9d6da')+`<path d="M0,-58V-22M-18,-40H18" stroke="#26343a" stroke-width="5"/>`;
-Object.assign(ART,{
-fix:()=>Z(RC(0,440,1200,120,'#f0d48c')+P('M0,440C200,420 500,456 1200,436V470H0Z','#e3c274')+RC(470,430,18,90,'#6b3a1c')+RC(700,430,18,90,'#6b3a1c')+at(594,396,1.6,RC(-66,14,40,22,'#ffc43a',2,'transform="rotate(-8 -46 25)"')+hull().replace(/<ellipse[^>]*>|<path d="M-190[^>]*>/g,'')+RC(-70,8,46,26,'#ffc43a',2)+CI(-64,14,2.5,'#7c3819')+CI(-30,14,2.5,'#7c3819')+CI(-64,28,2.5,'#7c3819')+CI(-30,28,2.5,'#7c3819'))+at(330,478,1.35,man(0,'#e02f4a',0)+`<path d="M24,-40Q48,-50 62,-70" stroke="#e02f4a" stroke-width="15" stroke-linecap="round" fill="none"/><path d="M56,-52L78,-104" stroke="#6b3a1c" stroke-width="7" stroke-linecap="round"/>`+RC(60,-122,42,20,'#4d6a75',3,'transform="rotate(22 80 -112)"'))+at(880,500,1,box(-40,-50,60,54)+RC(34,-34,46,38,'#2f6fb5',4)),{bg:isle(980,1),a:'คนซ่อมรูรั่วของเรือบนชายหาดก่อนออกทะเล'}),
-grow:()=>Z([[290,404,.62,2],[500,428,.95,5],[840,470,1.45,10]].map(([x,y,s,k],i)=>at(x,y,s,coins(-60,k)+coins(-10,Math.max(1,k-2))+man(70,['#e02f4a','#2b5fa8','#8a5bb0'][i])+hull(),'bob')).join(''),{bg:cloud(260,150,.9)+cloud(560,110,.7),a:'เรือสามลำที่มีกองเหรียญสูงขึ้นเรื่อย ๆ สื่อถึงดอกเบี้ยทบต้น'}),
-safe:()=>Z(at(560,454,1.6,at(-50,0,1,sbox)+man(60)+hull(),'bob'),{w:2,bg:isle(300,1.1)+tower(960,336,1),sx:640,a:'ทะเลเรียบ เรือขนตู้เซฟแล่นหน้าประภาคาร'}),
-sail:()=>Z(at(610,452,1.6,RC(-4,-210,8,210,'#6b3a1c')+P('M10,-204C90,-170 112,-90 104,-24H10Z','#fff')+P('M-10,-190C-60,-140-86,-80-92,-24H-10Z','#ffecc2')+`<path d="M22,-50L42,-72L56,-60L88,-104" fill="none" stroke="#0a747b" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>`+[[-70,-52,20,'#e02f4a'],[-52,-74,30,'#2e8a5c'],[-34,-96,36,'#2e8a5c']].map(([x,y,h,c])=>RC(x+3,y-8,3,h+16,c)+RC(x,y,9,h,c)).join('')+man(-120,'#e02f4a',0).replace('translate(-120 0)','translate(-112 6) scale(.62)')+hull('#2f6fb5','#1f4e85','#a9ccee'),'bob'),{w:11,bg:cloud(270,140,1)+cloud(1010,220,.7),a:'เรือใบที่มีกราฟหุ้นบนใบเรือ'}),
-real:()=>Z(at(600,454,1.65,bar(-140,2)+bar(-74,2)+bar(-108,-22)+at(6,-2,.62,RC(-46,-56,92,60,'#e39a5b')+RC(-10,-34,24,38,'#4b2412')+P('M-62,-54L0,-108L62,-54Z','#8e2f27'))+P('M46,4C28,-16 34,-40 46,-46V-58H62V-46C74,-40 80,-16 62,4Z','#2f6fb5')+`<path d="M38,-22H70" stroke="#fff" stroke-width="5"/>`+man(108,'#8a5bb0')+hull(),'bob'),{bg:isle(250,1)+cloud(620,120,.8),a:'เรือบรรทุกทองแท่ง บ้าน และแจกันโบราณ'}),
-storm:()=>Z(`<g transform="rotate(-11 600 440)">`+at(600,440,1.5,CI(-54,-40,44,'#d99a13')+CI(-58,-42,40,'#ffc43a')+T(-58,-22,54,'₿','#7c3819')+man(66,'#e02f4a')+hull())+`</g>`,{w:30,nosun:1,s1:'#1b2a44',s2:'#6f7f9c',bg:cloud(260,130,1.7,'#3a4a66')+cloud(700,96,2,'#2d3b55')+cloud(1060,150,1.6,'#3a4a66')+P('M330,170L290,250H326L300,330L384,226H342L372,170Z','#ffe27a')+P('M930,190L900,250H926L908,306L966,232H938L960,190Z','#ffe27a'),a:'เรือกลางพายุฟ้าผ่า บรรทุกเหรียญคริปโต'}),
-sub:()=>Z(RC(0,330,1200,230,'#17587c')+[[200,470],[960,420],[1010,370],[260,400]].map(([x,y])=>CI(x,y,9,'#5fb3d1')).join('')+at(600,450,1.5,P('M-170,0C-170,-52 -90,-62 0,-62C100,-62 170,-46 176,0C170,46 100,60 0,60C-90,60 -170,50 -170,0Z','#ffc43a')+P('M-168,10C-150,50 -90,60 0,60C100,60 170,46 176,0C150,26 90,36 0,36C-80,36-140,30-168,10Z','#d99a13')+RC(-46,-100,84,46,'#ffc43a',10)+`<path d="M10,-98V-160H44" stroke="#26343a" stroke-width="10" fill="none"/>`+RC(40,-172,14,24,'#7fdcd3',3)+[-90,-20,50].map(x=>CI(x,-8,25,'#26343a')+CI(x,-8,18,'#9be0f2')).join('')+`<clipPath id="sc"><circle cx="-20" cy="-8" r="18"/></clipPath><g clip-path="url(#sc)">${at(-20,34,.42,man(0,'#e02f4a',0,0))}</g>`+P('M-168,-10L-206,-38V38L-168,10Z','#e02f4a'),'bob')+at(1010,520,1,box(-30,-46,64,50)+CI(2,-60,14,'#ffc43a')),{bg:cloud(280,140,.9),w:5,a:'เรือดำน้ำส่องกล้องหาสมบัติใต้ทะเล'}),
-port:()=>Z(at(600,454,1.65,RC(-138,-44,48,48,'#5fb3d1',4)+RC(-86,-62,48,66,'#ffc43a',4)+RC(-34,-34,48,38,'#e02f4a',4)+RC(18,-24,40,28,'#2e8a5c',4)+T(-114,-14,13,'เงินสด')+T(-62,-24,17,'หุ้น')+T(-10,-10,12,'หนี้','#fff')+T(38,-5,12,'ทอง','#fff')+man(94)+hull(),'bob'),{w:9,bg:isle(980,.9)+at(300,190,1,CI(0,0,74,'#fff')+CI(0,0,64,'#ffecc2')+P('M0,-54L12,0H-12Z','#e02f4a')+P('M0,54L12,0H-12Z','#26343a')+CI(0,0,6,'#fff')),sx:640,a:'เรือแบ่งช่องใส่สินทรัพย์หลายแบบ มีเข็มทิศอยู่บนฟ้า'}),
-light:()=>Z(at(430,454,1.4,RC(-120,-50,70,54,'#fff',4)+`<path d="M-108,-36l6,6 12,-14M-108,-14l6,6 12,-14M-80,-36H-60M-80,-14H-60" stroke="#0a747b" stroke-width="5" fill="none"/>`+man(40,'#e02f4a')+hull(),'bob'),{w:5,s1:'#ffb59a',s2:'#ffecc2',sx:620,bg:P('M900,122L300,20V150Z','#fff6','opacity=".6"')+tower(930,340,1.05),a:'เรือแล่นไปหาประภาคารตอนเช้า บนเรือมีรายการตรวจสอบ'})});
-const mini=c=>`<svg viewBox="-180 -130 360 200" aria-hidden="true">${man(0,c,0)}${hull()}</svg>`;
-const gauge=d=>{const y=[0,171,158,136,104,68][d],i='q'+n++;return `<svg viewBox="0 0 92 190" preserveAspectRatio="xMidYMax slice" role="img" aria-label="ความลึกระดับ ${d} จาก 5"><rect width="92" height="190" fill="#ffe3a6"/><g transform="translate(46 128) scale(.98)">${RC(-17,18,13,36,'#24466f')}${RC(4,18,13,36,'#24466f')}${man(0,'#e02f4a',0,0)}</g><rect y="${y}" width="92" height="190" fill="#0a747b" opacity=".72"/><path d="M0,${y}q11.5,-9 23,0t23,0t23,0t23,0" fill="none" stroke="#fff" stroke-width="4"/></svg>`};
-
-A('[data-art]').forEach(e=>e.innerHTML=ART[e.dataset.art]());
-$('fleet').innerHTML=Array.from({length:100},(_,i)=>`<svg viewBox="-20 -16 40 26" width="100%" aria-hidden="true">${P('M-18,-2C-14,8 14,8 18,-3C10,1-10,1-18,-2Z',i<67?'#e02f4a':'#2a9d9a')}${CI(0,-7,5,i<67?'#e02f4a':'#2a9d9a')}</svg>`).join('');
-const card=(k,why='')=>{const m=M[k];return `<div class="card">${gauge(m[3])}<div><h3>${m[0]}</h3><dl><dt>ประเภท</dt><dd>${CAT[m[1]][0]}</dd><dt>เริ่ม</dt><dd>${'●'.repeat(m[2])}${'○'.repeat(5-m[2])}</dd><dt>ได้เงินจริง</dt><dd>${'●'.repeat(m[3])}${'○'.repeat(5-m[3])} ${LV[m[3]][0]}</dd><dt>เงินเริ่มต้น</dt><dd>${m[4]}</dd><dt>เงินก้อนแรก</dt><dd>${m[5]}</dd></dl>${why}</div></div>`};
+const P=(d,f)=>`<path d="${d}" fill="${f}"/>`,CI=(x,y,r,f)=>`<circle cx="${x}" cy="${y}" r="${r}" fill="${f}"/>`,mt=n=>`<span class="mt" role="img" aria-label="${n} จาก 5">${[1,2,3,4,5].map(i=>`<i class="${i<=n?'o':''}"></i>`).join('')}</span>`;
+$('fleet').innerHTML=Array.from({length:100},(_,i)=>`<svg viewBox="-20 -16 40 26" width="100%" aria-hidden="true">${P('M-18,-2C-14,8 14,8 18,-3C10,1-10,1-18,-2Z',i<67?'#ff6159':'#14a97d')}${CI(0,-7,5,i<67?'#ff6159':'#14a97d')}</svg>`).join('');
+const card=(k,why='')=>{const m=M[k];return `<div class="card"><img src="img/b${m[6]}.webp" alt=""><div><h3>${m[0]}</h3><dl><dt>ประเภท</dt><dd>${CAT[m[1]][0]}</dd><dt>เริ่ม</dt><dd>${mt(m[2])}</dd><dt>ได้เงินจริง</dt><dd>${mt(m[3])}${LV[m[3]][0]}</dd><dt>เงินเริ่มต้น</dt><dd>${m[4]}</dd><dt>เงินก้อนแรก</dt><dd>${m[5]}</dd></dl>${why}</div></div>`};
 A('[data-m]').forEach(e=>e.innerHTML=e.dataset.m.split(',').map(k=>card(k)).join(''));
 A('[data-bars]').forEach(e=>{const r=JSON.parse(e.dataset.bars),mx=Math.max(...r.map(x=>x[2]));e.innerHTML=r.map(x=>`<div><span>${x[0]}</span><b>${x[1]}</b><i class="${x[3]||''}" style="width:${x[2]/mx*100}%"></i></div>`).join('')});
 
 /* แผนที่ */
 let cat='all';
 const map=()=>{$('flt').innerHTML=[['all','ทั้งหมด'],...Object.entries(CAT).map(([k,v])=>[k,v[0]])].map(([k,t])=>`<button data-c="${k}" aria-pressed="${k==cat}">${t}</button>`).join('');
-$('map').innerHTML=[1,2,3,4,5].map(l=>{const r=Object.values(M).filter(m=>m[3]==l&&(cat=='all'||m[1]==cat));return `<div class="lv L${l}"><h3>${LV[l][0]}</h3><p>${LV[l][1]}</p><ul>${r.map(m=>`<li><a href="#ch-${m[6]}">${mini(CAT[m[1]][1])}<span><b>${m[0]}</b><small>${CAT[m[1]][0]} · ${m[5]}</small></span></a></li>`).join('')||'<li>ไม่มีวิธีในหมวดนี้</li>'}</ul></div>`}).join('')};
+$('map').innerHTML=[1,2,3,4,5].map(l=>{const r=Object.values(M).filter(m=>m[3]==l&&(cat=='all'||m[1]==cat));return `<div class="lv L${l}"><h3>${LV[l][0]}</h3><p>${LV[l][1]}</p><ul>${r.map(m=>`<li><a href="#ch-${m[6]}"><img src="img/b${m[6]}.webp" alt=""><span><b>${m[0]}</b><small>${CAT[m[1]][0]} ${m[5]}</small></span></a></li>`).join('')||'<li>ไม่มีวิธีในหมวดนี้</li>'}</ul></div>`}).join('')};
 map();$('flt').onclick=e=>{const b=e.target.closest('button');if(b){cat=b.dataset.c;map();A('#flt button').find(x=>x.dataset.c==cat).focus()}};
 
 A('h1').forEach(h=>h.innerHTML=h.textContent.split(' ').map(w=>`<span>${w}</span>`).join(' '));
@@ -724,7 +649,7 @@ let ag='all';const WC=['','#c3e7f3','#86c9e2','#4b9fc4','#1b5f87','#0d2c47'],WA=
 const amap=()=>{$('aflt').innerHTML=[['all','ทั้งหมด'],...Object.entries(AG)].map(([k,t])=>`<button data-c="${k}" aria-pressed="${k==ag}">${t}</button>`).join('');
 $('amap').innerHTML=[1,2,3,4,5].map(l=>{const q=AS.filter(a=>a[2]==l&&(ag=='all'||a[1]==ag)),a=WA[l];let d='M0,28';for(let x=0;x<1200;x+=100)d+=`q25,${-a*2} 50,${-a}t50,${a}`;
 let w='M0,27';for(let x=0;x<1200;x+=120)w+=`Q${x+30},${27-a} ${x+60},${27-a/2}T${x+120},27`;
-return `<div class="lv W${l}"><svg viewBox="0 0 1200 28" preserveAspectRatio="none" aria-hidden="true"><path d="${w}V28H0Z" fill="${WC[l]}"/></svg><h3>${WV[l][0]}</h3><p>${WV[l][1]}</p><ul>${q.map(a=>`<li><details><summary>${a[0]}<small>${AG[a[1]]}</small></summary><dl><dt>ได้เงินจาก</dt><dd>${a[3]}</dd><dt>เสียเงินเพราะ</dt><dd>${a[4]}</dd><dt>เข้าถึงจากไทย</dt><dd>${a[5]}</dd><dd><a href="#ch-${a[6]}">อ่านบทที่ ${a[6]}</a></dd></dl></details></li>`).join('')||'<li>ไม่มีในกลุ่มนี้</li>'}</ul></div>`}).join('')};
+return `<div class="lv W${l}"><h3>${WV[l][0]}</h3><p>${WV[l][1]}</p><ul>${q.map(a=>`<li><details><summary>${a[0]}<small>${AG[a[1]]}</small></summary><dl><dt>ได้เงินจาก</dt><dd>${a[3]}</dd><dt>เสียเงินเพราะ</dt><dd>${a[4]}</dd><dt>เข้าถึงจากไทย</dt><dd>${a[5]}</dd><dd><a href="#ch-${a[6]}">อ่านบทที่ ${a[6]}</a></dd></dl></details></li>`).join('')||'<li>ไม่มีในกลุ่มนี้</li>'}</ul></div>`}).join('')};
 amap();$('aflt').onclick=e=>{const b=e.target.closest('button');if(b){ag=b.dataset.c;amap();A('#aflt button').find(x=>x.dataset.c==ag).focus()}};
 $('hist').innerHTML=[['หุ้นใหญ่สหรัฐฯ',10,43.84,2474],['หุ้นกู้ระดับ Baa',6.6,15.68,2474],['ทองคำ',5.6,32.6,2524],['พันธบัตร 10 ปี',4.5,17.83,2565],['บ้าน เฉพาะราคา',4.2,12,2551],['ตั๋วเงินคลัง 3 เดือน',3.4,0,0]].map(([t,a,w,y])=>`<div class="hr"><span>${t}</span><b>${a.toFixed(1)}%</b><b>${w?`-${w}%`:'ไม่ติดลบ'}</b><div><i style="width:${a/43.84*100}%"></i>${w?`<i style="width:${w/43.84*100}%" title="ปี ${y}"></i>`:''}</div></div>`).join('');
 /* คลังศัพท์ */
@@ -734,12 +659,12 @@ $('gs').oninput=e=>{const q=e.target.value.trim().toLowerCase();A('#gl div').for
 
 /* อ้างอิง */
 const li=i=>`<li data-n="${i}"><b>${i}</b><a href="${REF[i][2]}" target="_blank" rel="noopener">${REF[i][1]}</a><small>${REF[i][0]}</small></li>`;
-CH.forEach(([id],i)=>{const pg=$(id),txt=pg.querySelector('.txt'),set=new Set;
+CH.forEach(([id],i)=>{if(!i)return;const pg=$(id),txt=pg.querySelector('.txt'),set=new Set;
 A('sup',pg).forEach(s=>{const k=+s.textContent;set.add(k);s.innerHTML=`<a href="${REF[k][2]}" data-k="${k}" aria-label="ที่มาหมายเลข ${k}">[${k}]</a>`});
 if(set.size)txt.insertAdjacentHTML('beforeend',`<div class="src"><h2>ที่มาของบทนี้</h2><ol>${[...set].sort((a,b)=>a-b).map(li).join('')}</ol></div>`);
-if(i)txt.insertAdjacentHTML('beforeend',`<div class="nav"><a class="btn alt" href="#${CH[i-1][0]}">ก่อนหน้า</a>${CH[i+1]?`<a class="btn" href="#${CH[i+1][0]}">บทถัดไป</a>`:''}</div>`)});
+if(i&&id!='refs')txt.insertAdjacentHTML('beforeend',`<div class="nav"><a class="btn alt" href="#library">คลังความรู้</a>${CH[i+1]?`<a class="btn" href="#l-${i}-0">เรียนบทนี้</a>`:''}</div>`)});
 $('all').innerHTML=`<ol>${REF.slice(1).map((_,i)=>li(i+1)).join('')}</ol>`;
-document.addEventListener('click',e=>{const a=e.target.closest('sup a');if(!a)return;e.preventDefault();const t=a.closest('.pg').querySelector(`.src [data-n="${a.dataset.k}"]`);A('.hit').forEach(x=>x.classList.remove('hit'));t.classList.add('hit');t.scrollIntoView({block:'center'});t.querySelector('a').focus({preventScroll:true})});
+document.addEventListener('click',e=>{const a=e.target.closest('sup a');if(!a)return;e.preventDefault();const k=+a.dataset.k,x=REF[k];sheet(`<h2>ที่มาหมายเลข ${k}</h2><p style="margin:0;overflow-wrap:anywhere">${x[1]}</p><p style="margin:0;color:var(--mut)">แหล่งข้อมูล${x[0]}</p><a class="btn blue" href="${x[2]}" target="_blank" rel="noopener">เปิดต้นฉบับ</a>`)});
 
 /* คำสั่ง AI */
 A('.pr').forEach(e=>{const t=e.textContent.trim();e.innerHTML='<h3 style="margin:0">คำสั่งสำหรับ AI</h3><p></p><button>คัดลอก</button>';e.querySelector('p').textContent=t;const b=e.querySelector('button');b.onclick=async()=>{try{await navigator.clipboard.writeText(t);b.textContent='คัดลอกแล้ว'}catch{const r=document.createRange();r.selectNodeContents(e.querySelector('p'));getSelection().removeAllRanges();getSelection().addRange(r);b.textContent='เลือกข้อความไว้ให้แล้ว กดคัดลอกได้เลย'}setTimeout(()=>b.textContent='คัดลอก',3000)}});
@@ -763,17 +688,263 @@ const PL=[['สัปดาห์ที่ 1 สำรวจน้ำ',['เล�
 $('plan').innerHTML=PL.map(([h,t],i)=>`<h3>${h}</h3><ul class="chk">${t.map((x,j)=>`<li><label><input type="checkbox" id="p${i}${j}"><span>${x}</span></label></li>`).join('')}</ul>`).join('');
 const ck=store.get('check',{});A('.chk input').forEach(e=>{e.checked=!!ck[e.id];e.onchange=()=>{ck[e.id]=e.checked;store.set('check',ck)}});
 
-/* เปิดหน้า */
-A('[data-toc]').forEach(e=>e.innerHTML=CH.map(([id,t,s],i)=>i||e.closest('dialog')?`${i==1?'<li class="part">ภาค 1 หาเงินออนไลน์</li>':i==13?'<li class="part">ภาค 2 การเงินและการลงทุน</li>':id=='refs'?'<li class="part">ท้ายเล่ม</li>':''}<li><a href="#${id}"><i>${i&&id!='refs'?i:''}</i><span>${t}<small>${s}</small></span></a></li>`:'').join(''));
-let cur=0,fs=store.get('fs',17);
-const prog=()=>{const h=document.documentElement,m=h.scrollHeight-innerHeight;$('prog').style.width=(cur?((cur-1+Math.min(1,m>0?h.scrollTop/m:1))/(CH.length-1))*100:0)+'%'};
-const last=()=>{const l=store.get('last',0);if(l>0&&CH[l]){$('go').href='#'+CH[l][0];$('go').textContent=`อ่านต่อ${l<CH.length-1?` บทที่ ${l}`:''}`}};
-const show=()=>{const i=Math.max(0,CH.findIndex(c=>'#'+c[0]==location.hash));cur=i;CH.forEach(([id],j)=>$(id).hidden=j!=i);$('now').textContent=i?(i<CH.length-1?`บทที่ ${i} `:'')+CH[i][1]:'พายเรือหาเงินออนไลน์';if($('dlg').open)$('dlg').close();if(i)store.set('last',i);last();scrollTo(0,0);prog()};
-addEventListener('hashchange',show);addEventListener('scroll',prog,{passive:true});
-$('menu').onclick=$('now').onclick=()=>$('dlg').showModal();$('x').onclick=()=>$('dlg').close();$('dlg').onclick=e=>{if(e.target==$('dlg'))$('dlg').close()};
-A('.toc a').forEach(a=>a.addEventListener('click',()=>{if($('dlg').open)$('dlg').close()}));
-const size=d=>{fs=Math.min(23,Math.max(15,fs+d));document.documentElement.style.setProperty('--fs',fs+'px');store.set('fs',fs)};size(0);$('fm').onclick=()=>size(-1);$('fp').onclick=()=>size(1);
-addEventListener('keydown',e=>{if($('dlg').open||e.altKey||e.ctrlKey||e.metaKey||/INPUT|SELECT|TEXTAREA/.test(e.target.tagName))return;const d=e.key=='ArrowRight'?1:e.key=='ArrowLeft'?-1:0;if(d&&CH[cur+d])location.hash=CH[cur+d][0]});
-show();
+
+// บทเรียน: [ชื่อ, [กลุ่มเนื้อหา 0=ก่อนหัวข้อแรก], [คำถาม]]
+// m เลือกตอบ (ข้อแรกถูก) · t จริงไหม · p จับคู่ · o เรียงลำดับ · s แยกกลุ่ม · n เลื่อนทาย
+const LS=[0,
+[['รายได้จริงของครีเอเตอร์',[0],[
+['n','จากครีเอเตอร์ 100 คน คิดว่ากี่คนมีรายได้ไม่ถึง 10,000 ดอลลาร์ต่อปี',0,100,1,67,8,' คน','ผลสำรวจครีเอเตอร์ 5,095 คนพบว่า 67% ได้ไม่ถึง 10,000 ดอลลาร์ต่อปี'],
+['m','จากตัวเลขนี้ ควรเริ่มอย่างไร',['เริ่มเป็นรายได้เสริม','ลาออกมาทำเต็มเวลา','กู้เงินมาซื้ออุปกรณ์'],'เริ่มแบบรายได้เสริมก่อน ถ้าไม่ได้ผลก็ยังไม่เจ็บหนัก']]],
+['เงินมาจากไหน',[1],[
+['p','จับคู่วิธีกับที่มาของเงิน',[['ฟรีแลนซ์','ขายฝีมือ'],['Affiliate','เป็นนายหน้า'],['ช่องวิดีโอ','ขายความสนใจ'],['ร้านออนไลน์','ขายของ']]],
+['m','คำถามไหนกรองเรื่องขายฝันได้ดีที่สุด',['ใครเป็นคนจ่ายเงิน และเขาได้อะไร','มีคนทำสำเร็จกี่คน','เริ่มได้เร็วแค่ไหน'],'ถ้าเงินมาจากคนที่สมัครต่อจากเรา ให้พายหนีทันที']]],
+['AI กับป้ายความลึก',[2,3],[
+['m','งานวิจัยพนักงานบริการลูกค้าพบว่า ใครได้ประโยชน์จาก AI มากที่สุด',['มือใหม่','คนที่เก่งที่สุด','หัวหน้างาน'],'มือใหม่ทำงานได้มากขึ้น 34% ขณะที่ค่าเฉลี่ยคือ 14%'],
+['t','วิธีที่เริ่มง่าย มักได้เงินง่ายด้วย',false,'สองอย่างนี้ต่างกันมาก เปิดช่องวิดีโอใช้ห้านาที แต่กว่าจะมีรายได้อาจใช้เป็นปี']]]],
+[['สำรวจแผนที่ 14 วิธี',[0],[
+['s','แยกวิธีตามความลึกของน้ำ',['น้ำตื้น ได้เงินไวกว่า','น้ำลึก ใช้เวลานาน'],[['ขายของที่มีอยู่แล้ว',0],['ช่องวิดีโอ',1],['รับจ้างฟรีแลนซ์',0],['บล็อก',1]]]]],
+['เลือกความลึกให้ตรงเป้า',[1],[
+['m','อยากได้เงินเร็วที่สุด ควรเริ่มที่ไหน',['ขายของที่มีอยู่แล้วหรือรับจ้าง','ทำช่อง YouTube','ขายภาพสต็อก'],'ลูกค้าคนเดียวก็ทำให้มีรายได้แล้ว'],
+['t','ใช้เงินจากน้ำตื้นเลี้ยงงานน้ำลึกได้',true,'เช่น รับจ้างตัดต่อไปด้วย ทำช่องของตัวเองไปด้วย']]]],
+[['ขายอะไร หางานที่ไหน',[0,1,2],[
+['p','จับคู่ช่องทางกับจุดที่ต้องรู้',[['คนรู้จัก','เก็บมัดจำเอง'],['Fastwork','กำลังย้ายเว็บ'],['Upwork','หัก 0–15%']]],
+['t','งานที่คนจ้างออนไลน์มักเป็นงานที่เขาไม่มีเวลาทำหรือทำไม่เป็น',true,'นี่คือสองเหตุผลหลักที่คนยอมจ่าย']]],
+['ห้าขั้นสู่ลูกค้าคนแรก',[3],[
+['o','เรียงขั้นตอนหาลูกค้าคนแรก',['เลือกงานเดียว ลูกค้ากลุ่มเดียว','ทำตัวอย่าง 3 ชิ้น','ตั้งแพ็กเกจราคาเดียว','ทักลูกค้า 20 ราย','เก็บมัดจำแล้วเริ่มงาน']],
+['m','รับงาน 1,500 บาท ทำ 5 ชั่วโมง คุยและแก้ 2 ชั่วโมง ถูกหัก 15% ได้ชั่วโมงละเท่าไร',['ราว 182 บาท','ราว 255 บาท','300 บาท'],'เหลือ 1,275 บาท หารด้วยเวลาจริง 7 ชั่วโมง ต้องนับเวลาคุยงานด้วย']]],
+['บริการที่ใช้ AI ช่วย',[4],[
+['t','ส่งงานที่ AI ทำให้ลูกค้าได้เลย โดยไม่ต้องตรวจ',false,'ลูกค้าจ้างเพราะต้องการคนรับผิดชอบผลงาน'],
+['m','ตัวเลขว่างาน AI โตเร็วมาก หมายถึงอะไร',['ความต้องการงานเพิ่มขึ้น','รายได้ของทุกคนเพิ่มขึ้น','งานแบบเดิมหมดแล้ว'],'เป็นอัตราเติบโตของความต้องการ และงานที่เริ่มจากฐานเล็กจะดูโตเร็วเสมอ']]]],
+[['สอนสดก่อน',[0,1],[
+['n','ครูใหม่บน Preply ถูกหักค่าบริการกี่เปอร์เซ็นต์',0,60,1,33,4,'%','เริ่มที่ 33% แล้วลดลงจนเหลือ 18% ตามชั่วโมงสอนสะสม'],
+['t','คาบทดลองกับนักเรียนใหม่ แพลตฟอร์มเก็บรายได้ทั้งหมด',true,'จึงต้องคิดคาบทดลองเข้าไปในรายได้ต่อชั่วโมงด้วย']]],
+['ทำคอร์สเมื่อพร้อม',[2],[
+['o','เรียงลำดับการทำคอร์สแบบไม่เสี่ยง',['สอนสด 5 คน','จดคำถามที่ถูกถามซ้ำ','เปลี่ยนคำถามเป็นหัวข้อ','เปิดขายกลุ่มเล็ก','อัดเมื่อมีคนจ่ายแล้ว']],
+['m','บน Udemy ใครได้ส่วนแบ่งต่อยอดขายมากกว่า',['คนที่พาผู้เรียนมาเอง','คนที่รอให้ Udemy หาผู้เรียนให้','เท่ากันทุกกรณี'],'คนที่มีผู้ติดตามของตัวเองได้มากกว่าหลายเท่า']]]],
+[['Affiliate ทำงานอย่างไร',[0,1,2],[
+['p','จับคู่ตลาดกับเงื่อนไข',[['Shopee','สูงสุด 225 บาทต่อออเดอร์'],['TikTok Shop','ผู้ติดตาม 1,000 คน'],['Lazada','นับลิงก์สุดท้ายใน 30 วัน']]],
+['m','โฆษณาว่าค่าคอม “สูงสุด 12%” แปลว่าอะไร',['12% คือเพดาน บางชิ้นได้น้อยกว่า','ทุกชิ้นได้ 12%','ค่าเฉลี่ยคือ 12%'],'ให้ดูอัตราของสินค้าชิ้นนั้นก่อนลงแรงทำคลิป'],
+['t','ซื้อของผ่านลิงก์ตัวเองเพื่อเอาค่าคอมได้',false,'Shopee ห้ามซื้อผ่านลิงก์ของตัวเอง']]],
+['ให้คนซื้อผ่านลิงก์เรา',[3],[
+['m','ประโยคไหนช่วยให้คนตัดสินใจได้ดีกว่า',['หม้อใบนี้พอสำหรับสองคนไหม มาดูกัน','ของมันต้องมี','ลดแรงที่สุดแห่งปี'],'ตอบคำถามก่อนซื้อ แทนการเร่งให้ซื้อ'],
+['s','รีวิวแบบไหนควรทำ แบบไหนห้าม',['ควรทำ','ห้ามทำ'],[['พูดข้อเสียหนึ่งข้อ',0],['บอกว่าอาหารเสริมรักษาโรค',1],['บอกว่าเป็นลิงก์ได้ค่าคอม',0],['แต่งรีวิวปลอม',1]]],
+['m','ขาย 300 บาท ค่าคอม 10% อยากได้ 3,000 บาท ต้องขายกี่ออเดอร์',['100','30','300'],'ได้ชิ้นละ 30 บาท จึงต้องขาย 100 ออเดอร์']]]],
+[['เริ่มจากของในบ้าน',[0,1],[
+['m','ทำไมควรเริ่มจากขายของที่มีอยู่แล้ว',['ได้ฝึกทั้งระบบโดยไม่เสี่ยงเงิน','กำไรสูงที่สุด','ไม่ต้องตอบแชต'],'ได้ฝึกถ่ายรูป เขียนรายละเอียด ตอบแชต และแพ็กของ']]],
+['คิดค่าธรรมเนียมก่อนตั้งราคา',[2],[
+['n','เสื้อ 500 บาทบน Shopee แบบร่วมส่งฟรี ค่าธรรมเนียมรวมราวกี่เปอร์เซ็นต์',0,60,1,29,4,'%','ตัวอย่างของ FlowAccount คิดได้ 29.3%'],
+['m','กำไรเหลือไม่ถึง 20% ของราคาขาย ควรทำอย่างไร',['เปลี่ยนสินค้าหรือปรับราคา','สั่งของเพิ่มให้ถูกลง','ยิงโฆษณาเพิ่ม'],'กำไรบางเกินไปจะหายหมดเมื่อต้องลดราคาหรือซื้อโฆษณา'],
+['t','ดรอปชิปแปลว่ากำไรแน่นอนเพราะไม่ต้องสต็อก',false,'เราคุมคุณภาพและเวลาส่งไม่ได้ แต่ลูกค้าร้องเรียนกับเรา']]]],
+[['ขาย 100 ถึงมือเท่าไร',[0,1,2],[
+['o','เรียงจากส่วนแบ่งถึงมือมากไปน้อย',['อีบุ๊กไทย','สติกเกอร์ LINE','ภาพสต็อกบน Adobe Stock']],
+['t','ขายหนังสือบน Amazon KDP ต้องแจ้งถ้าเนื้อหาสร้างด้วย AI',true,'รวมถึงภาพและคำแปลที่สร้างด้วย AI']]],
+['สติกเกอร์และเทมเพลต',[3,4],[
+['m','สติกเกอร์แบบไหนมีโอกาสกว่าสำหรับมือใหม่',['คำพูดของครูอนุบาล','การ์ตูนแมวทั่วไป','คำทักทายพื้นฐาน'],'เจาะกลุ่มเฉพาะ จึงไม่ต้องแข่งกับการ์ตูนดัง'],
+['t','ขายบน Etsy มีค่าธรรมเนียมตั้งแต่ลงรายการ',true,'ค่าลงรายการ 0.20 ดอลลาร์ต่อ 4 เดือน และหัก 6.5% เมื่อขายได้']]],
+['พิมพ์ตามสั่งและภาพสต็อก',[5,6],[
+['m','ถ้าได้ขั้นต่ำครั้งละ 0.33 ดอลลาร์ ต้องมีคนโหลดกี่ครั้งถึงได้ 100 ดอลลาร์',['ราว 304 ครั้ง','ราว 33 ครั้ง','ราว 100 ครั้ง'],'100 หารด้วย 0.33 จึงต้องมีภาพจำนวนมาก'],
+['o','เรียงวิธีเริ่มทำสินค้าดิจิทัล',['หาหลักฐานว่ามีคนซื้อ','ทำเวอร์ชันเล็กใน 7 วัน','ให้คน 5 คนลองใช้','วางขายที่เดียวก่อน']]]]],
+[['บันไดรายได้ YouTube',[0,1],[
+['n','ตั้งแต่ 1 ก.พ. 2570 ผู้สมัครใหม่ต้องมีชั่วโมงรับชมเท่าไร',0,12000,500,8000,500,' ชั่วโมง','เพิ่มจาก 4,000 เป็น 8,000 ชั่วโมงใน 365 วัน'],
+['t','ช่องที่อยู่ในโปรแกรมแล้วต้องสมัครใหม่ตามเกณฑ์ใหม่',false,'เกณฑ์ใหม่นี้ใช้กับผู้สมัครใหม่']]],
+['ช่องอื่นและรายได้จริง',[2,3],[
+['m','ช่องเล็กที่คนดูตรงกลุ่ม ควรถามตัวเองว่าอะไรตั้งแต่วันแรก',['คนดูจะซื้ออะไรจากเรา','เมื่อไรจะถึงล้านวิว','ควรซื้อกล้องรุ่นไหน'],'งานแบรนด์และสินค้าของตัวเองมักมาก่อนค่าโฆษณา'],
+['t','ครีเอเตอร์ไทยส่วนใหญ่ได้เงินจากยอดวิว TikTok โดยตรง',false,'บทความที่สำรวจไม่พบไทยในรายชื่อประเทศที่ร่วม รายได้จึงมาจากของขวัญ แบรนด์ และค่าคอมเป็นหลัก']]],
+['บล็อกและคลิป AI',[4],[
+['n','หน้าเว็บกี่เปอร์เซ็นต์ไม่มีคนเข้าจาก Google เลย',0,100,1,97,5,'%','Ahrefs วิเคราะห์หน้าเว็บราว 14,000 ล้านหน้า พบว่า 96.55%'],
+['s','YouTube ให้สร้างรายได้จากแบบไหน',['มีโอกาสได้','เสี่ยงไม่ได้'],[['ใช้ AI ช่วยร่างบท',0],['ร้อยคลิปจากแม่แบบเดียว',1],['ใช้ตัวละคร AI ของตัวเอง',0],['ไม่มีมุมมองของผู้สร้าง',1]]]]]],
+[['สี่ระดับของการใช้ AI',[0,1],[
+['o','เรียงจากน้ำตื้นไปน้ำลึก',['ใช้ช่วยงานที่ทำอยู่','ขายบริการที่ทำเร็วขึ้น','วางระบบให้ร้านเล็ก','สร้างเครื่องมือของตัวเอง']],
+['t','มี AI ที่กดปุ่มแล้วได้เงินเลย',false,'เงินมาจากการเอาเวลาที่ได้คืนไปทำของที่คนยอมจ่าย']]],
+['งานที่ยังต้องเป็นคุณ',[2,3],[
+['s','งานไหนให้ AI ช่วย งานไหนต้องเป็นคุณ',['ให้ AI ช่วยร่าง','ต้องเป็นคุณ'],[['ร่างคำบรรยายเมนู',0],['เช็กวัตถุดิบที่คนแพ้',1],['สรุปรีวิวลูกค้า',0],['รับผิดชอบเมื่องานผิด',1]]],
+['m','ข้อมูลไหนไม่ควรใส่ลงใน AI โดยไม่ได้รับอนุญาต',['เบอร์โทรและเลขบัตรของลูกค้า','หัวข้อโพสต์ที่จะเขียน','รายชื่อเมนูบนป้ายร้าน'],'ความลับของลูกค้าเป็นหน้าที่ของคุณ']]]],
+[['จระเข้ล่าเหยื่อ 4 จังหวะ',[0,1],[
+['o','เรียงจังหวะของมิจฉาชีพ',['อ่อยเหยื่อด้วยงานง่าย','ให้โอนเงินก่อน','อ้างว่าทำผิด ต้องโอนเพิ่ม','ใช้บัญชีม้ารับเงิน']],
+['m','โอนไปแล้ว ต้องทำอะไรก่อน',['โทร 1441 ทันที','โอนเพิ่มเพื่อกู้คืน','รอดูอีกสองสามวัน'],'1441 รับแจ้งตลอด 24 ชั่วโมง เก็บสลิป แชต และเลขบัญชีไว้'],
+['t','งานจริงอาจขอให้เราโอนเงินสำรองก่อน แล้วคืนพร้อมค่าคอม',false,'งานจริงจ่ายเงินให้เรา ไม่ใช่ให้เราจ่ายก่อน']]],
+['โอกาสต่ำที่ควรรู้',[2,3],[
+['m','งานวิจัยบราซิล คนเทรดรายวันที่ได้มากกว่าเงินเดือนพนักงานธนาคารมีกี่เปอร์เซ็นต์',['0.4%','14%','40%'],'ติดตามคนที่เทรดอย่างน้อย 300 วัน เกือบทั้งหมดขาดทุน'],
+['s','คอร์สหาเงินแบบไหนน่าไว้ใจกว่า',['น่าไว้ใจกว่า','ควรระวัง'],[['บอกจำนวนคนเรียนทั้งหมด',0],['เหลือ 2 ที่สุดท้าย',1],['คืนเงินเป็นลายลักษณ์อักษร',0],['โชว์แต่คนที่สำเร็จ',1]]]]]],
+[['รายได้อยู่กลุ่มไหน',[0,1],[
+['p','จับคู่งานกับประเภทเงินได้',[['Affiliate','ปกติ 40(2)'],['ขายสินค้าของตัวเอง','40(8)'],['ส่วนแบ่งโฆษณา','ควรถามสรรพากร']]],
+['m','เงินได้ 40(2) หักค่าใช้จ่ายแบบเหมา 50% แต่ไม่เกินเท่าไร',['100,000 บาท','60,000 บาท','1.8 ล้านบาท'],'เพดานนี้รวมกับเงินเดือนแล้ว']]],
+['เส้นที่ต้องจำ',[2],[
+['p','จับคู่ตัวเลขกับความหมาย',[['60,000 บาท','คนโสดต้องยื่นแบบ'],['1.8 ล้านบาท','ต้องจด VAT'],['มกราคม–มีนาคม','ยื่น ภ.ง.ด.90']]],
+['t','เส้น VAT 1.8 ล้านบาทดูจากกำไร',false,'ดูจากยอดขาย ไม่ใช่กำไร'],
+['t','คำนวณแล้วไม่ต้องเสียภาษี จึงไม่ต้องยื่นแบบ',false,'ถ้ารายได้ถึงเกณฑ์ยังต้องยื่น และอาจได้เงินที่ถูกหักไว้คืน']]],
+['เอกสารและสมุดบัญชี',[3,4],[
+['m','คนขายของออนไลน์ต้องจดทะเบียนพาณิชย์ภายในกี่วันหลังเริ่มทำ',['30 วัน','90 วัน','1 ปี'],'ค่าธรรมเนียม 50 บาท'],
+['m','ควรกันเงินไว้เผื่อภาษีเท่าไรจนกว่าจะรู้ยอดจริง',['10% ของรายได้','ไม่ต้องกัน','50% ของรายได้'],'แยกบัญชีไว้ แล้วกันส่วนนี้ทุกครั้งที่เงินเข้า']]]],
+[['เลือกเรือของคุณ',[0,1],[
+['t','ควรเลือกหลายวิธีพร้อมกันเพื่อเพิ่มโอกาส',false,'เลือกหนึ่งวิธีแล้วลองจริง 30 วันก่อน']]],
+['แผน 30 วัน',[2,3],[
+['o','เรียงแผนสี่สัปดาห์',['ศึกษาคนที่ทำอยู่แล้ว','ทำชิ้นแรกให้เสร็จ','ลงขายหรือเผยแพร่','นับตัวเลขแล้วตัดสินใจ']],
+['p','ครบ 30 วันแล้วเป็นแบบนี้ ควรทำอะไร',[['มีคนจ่ายแล้ว','ทำแบบเดิมให้มากขึ้น'],['สนใจแต่ไม่จ่าย','เปลี่ยนข้อเสนอหรือราคา'],['เงียบสนิท','เปลี่ยนกลุ่มลูกค้า']]]]]],
+[['ลำดับก่อนลงทุน',[0,1],[
+['o','เรียงสิ่งที่ควรทำก่อนหลัง',['รู้ว่าเงินไปไหน','มีเงินกันชนหนึ่งเดือน','ปิดหนี้ดอกเบี้ยแพง','เติมเงินสำรองให้เต็ม','เริ่มลงทุน']],
+['m','ฟรีแลนซ์ควรมีเงินสำรองกี่เดือนของรายจ่าย',['6–12 เดือน','1–2 เดือน','ไม่จำเป็น'],'พนักงานประจำใช้ 3–6 เดือน ฟรีแลนซ์รายได้ไม่แน่นอนจึงต้องมากกว่า']]],
+['หนี้คือลงทุนติดลบ',[2],[
+['m','มีหนี้บัตร 16% กับเงินเหลือ 10,000 บาท ควรทำอะไรก่อน',['โปะหนี้บัตร','ซื้อหุ้น','ฝากประจำ'],'ปิดหนี้ 16% เหมือนได้ผลตอบแทน 16% แบบแน่นอน'],
+['n','หนี้ 30,000 บาท จ่ายขั้นต่ำ 8% ไปเรื่อย ๆ ใช้เวลากี่เดือน',0,60,1,37,5,' เดือน','ราว 37 เดือน และเสียดอกเบี้ยราว 5,400 บาท']]],
+['เงินฝากคุ้มครองแค่ไหน',[3],[
+['s','สถาบันคุ้มครองเงินฝากดูแลอะไรบ้าง',['คุ้มครอง','ไม่คุ้มครอง'],[['บัญชีออมทรัพย์',0],['กองทุนรวม',1],['ฝากประจำ',0],['e-Wallet',1]]],
+['m','คุ้มครองสูงสุดเท่าไร',['1 ล้านบาทต่อคนต่อธนาคาร','5 ล้านบาทต่อคน','ไม่จำกัด'],'รวมทั้งเงินต้นและดอกเบี้ย']]]],
+[['เงินเฟ้อและดอกเบี้ยทบต้น',[1,2],[
+['t','ดอกเบี้ย 0.25% ขณะที่เงินเฟ้อ 2% แปลว่าเงินฝากซื้อของได้น้อยลงทุกปี',true,'ตัวเลขในบัญชีเพิ่ม แต่กำลังซื้อลดลง'],
+['n','เก็บเดือนละ 2,000 บาท 30 ปี โต 5% ต่อปี จะมีราวเท่าไร',0,3000000,50000,1650000,250000,' บาท','ได้ราว 1.66 ล้านบาท จากเงินที่ใส่ 720,000 บาท']]],
+['ความเสี่ยงและการปีนกลับ',[3,4],[
+['m','เงินลดลง 50% ต้องกำไรเท่าไรถึงจะกลับมาเท่าเดิม',['100%','50%','75%'],'เหลือ 50 ต้องโตอีก 50 ซึ่งคือ 100% ของที่เหลือ'],
+['t','หุ้นใหญ่สหรัฐฯ เคยลดลงมากกว่า 40% ในปีเดียว',true,'ปีที่แย่ที่สุดในข้อมูลชุดนี้คือ -43.84%']]],
+['ค่าธรรมเนียมกินทุกปี',[5],[
+['m','กองทุน 100,000 ดอลลาร์ 20 ปี ค่าธรรมเนียม 1% เทียบกับ 0.25% ต่างกันราวเท่าไร',['29,000 ดอลลาร์','750 ดอลลาร์','5,000 ดอลลาร์'],'ตัวอย่างนี้คิดที่ผลตอบแทน 4% ต่อปี']]]],
+[['สำรวจแผนที่สินทรัพย์',[0],[
+['s','แยกสินทรัพย์ตามคลื่น',['น้ำนิ่ง','พายุ'],[['เงินฝาก',0],['Bitcoin',1],['พันธบัตรรัฐบาล',0],['ฟิวเจอร์ส',1]]],
+['m','REIT ได้เงินจากอะไรเป็นหลัก',['ค่าเช่า','ดอกเบี้ยเงินฝาก','ค่าคอม'],'กองถืออสังหาฯ แล้วแบ่งค่าเช่าให้ผู้ถือหน่วย']]],
+['ระดับความเสี่ยงกองทุน',[1],[
+['p','จับคู่ระดับความเสี่ยงกองทุนไทย',[['ระดับ 1','ตลาดเงินในประเทศ'],['ระดับ 4','ตราสารหนี้'],['ระดับ 6','หุ้น'],['ระดับ 8','ทองและน้ำมัน']]],
+['t','เลขความเสี่ยงบอกว่ากองไหนดีกว่า',false,'บอกแค่ว่าลงทุนในอะไร']]]],
+[['เงินฝากและพันธบัตร',[1,2],[
+['m','กองทุนตลาดเงินต่างจากเงินฝากอย่างไร',['ไม่ได้รับการคุ้มครองเงินฝาก','ลงทุนในหุ้น','ถอนไม่ได้ 5 ปี'],'ความเสี่ยงต่ำ แต่ไม่ใช่เงินฝาก'],
+['t','ซื้อพันธบัตรคือการให้รัฐบาลกู้',true,'เราได้ดอกเบี้ยเป็นการตอบแทน']]],
+['หุ้นกู้และดอกเบี้ย',[3,4],[
+['m','อันดับเครดิตเท่าไรขึ้นไปคือกลุ่มลงทุนได้',['BBB-','B','CCC'],'ต่ำกว่านั้นหรือไม่มีอันดับคือกลุ่มเสี่ยงสูง'],
+['m','ดอกเบี้ยตลาดขึ้น ราคาพันธบัตรเก่าจะเป็นอย่างไร',['ลดลง','เพิ่มขึ้น','เท่าเดิม'],'รุ่นใหม่ให้ดอกเบี้ยดีกว่า จึงไม่มีใครอยากซื้อรุ่นเก่าในราคาเต็ม'],
+['t','ใส่เงินทั้งหมดในหุ้นกู้ดอกเบี้ย 7% ของบริษัทเดียวถือว่าปลอดภัย',false,'ดอกเบี้ยชดเชยเงินต้นที่หายไม่ได้ ควรกระจาย']]]],
+[['หุ้นคืออะไร',[0,1],[
+['p','จับคู่หุ้นกับนิสัย',[['หุ้นปันผล','มั่นคง แต่ปันผลลดได้'],['หุ้นเติบโต','จ่ายแพงเพื่ออนาคต'],['หุ้นเล็ก','ซื้อขายยาก ถูกปั่นง่าย']]],
+['m','เงินที่ต้องใช้ปีหน้าควรอยู่ในหุ้นไหม',['ไม่ควร','ควร เพราะโตเร็ว','ควร ถ้าเป็นหุ้นใหญ่'],'ปี 2551 หุ้นใหญ่สหรัฐฯ ลดลง 36.55% ในปีเดียว']]],
+['กองทุนดัชนีหรือเลือกเอง',[2],[
+['n','ปี 2568 กองทุนหุ้นใหญ่สหรัฐฯ ที่เลือกหุ้นเอง แพ้ดัชนีกี่เปอร์เซ็นต์',0,100,1,79,7,'%','79% แพ้ดัชนี S&P 500'],
+['t','กองทุนดัชนีป้องกันเราจากตลาดตก',false,'ได้เท่าตลาด รวมถึงตอนตลาดตก']]],
+['ต่างประเทศและการทยอยซื้อ',[3,4],[
+['m','DR คืออะไร',['ซื้อหุ้นต่างประเทศเป็นเงินบาทผ่านบัญชีหุ้นไทย','กองทุนตลาดเงิน','สัญญาซื้อขายล่วงหน้า'],'ยังมีความเสี่ยงค่าเงินและราคาอาจไม่ตรงกับหุ้นแม่'],
+['m','ข้อมูลของ Vanguard ลงเงินก้อนทันทีชนะการแบ่งซื้อราวกี่เปอร์เซ็นต์ของช่วงเวลา',['68%','50%','32%'],'แต่การทยอยซื้อช่วยให้คนกลัวเริ่มได้']]]],
+[['ทองคำ',[1],[
+['t','ทองขึ้นทุกปีที่เงินเฟ้อสูง',false,'ใน 28 ปีที่เงินเฟ้อเกิน 3% ทองขาดทุนถึง 13 ปี'],
+['m','ทองคำให้เงินเราทางไหน',['ราคาที่เพิ่มอย่างเดียว','ปันผล','ดอกเบี้ย'],'ทองไม่จ่ายดอกเบี้ยหรือปันผล']]],
+['อสังหาฯ และ REIT',[2,3],[
+['m','คอนโด 2 ล้าน ค่าเช่าเหลือสุทธิ 71,000 บาทต่อปี ผลตอบแทนเท่าไร',['3.55%','5.4%','7.1%'],'71,000 หารด้วย 2,000,000 ต้องหักช่วงห้องว่างและค่าใช้จ่ายก่อน'],
+['m','REIT แบบไหนมูลค่าลดลงจนเป็นศูนย์เมื่อหมดสัญญา',['ถือสิทธิการเช่า','ถือกรรมสิทธิ์','ทั้งสองแบบ'],'เงินที่จ่ายมารวมเงินต้นของเราด้วย']]],
+['โภคภัณฑ์และของสะสม',[4,5],[
+['t','กองทุนน้ำมันมักให้ผลเท่ากับราคาน้ำมันในข่าว',false,'กองมักถือสัญญาล่วงหน้า และมีต้นทุนเมื่อต่อสัญญา'],
+['m','ความเสี่ยงเฉพาะของของสะสมคืออะไร',['ของปลอมและหาคนซื้อยาก','ดอกเบี้ยขึ้น','ถูกบังคับขาย'],'ซื้อเพราะรักก่อน กำไรถือเป็นของแถม']]]],
+[['คริปโต',[1],[
+['n','รอบขาลงปี 2556 ถึง 2558 Bitcoin ลดลงกี่เปอร์เซ็นต์',0,100,1,84,7,'%','ลดลง 84% จากจุดสูงสุด'],
+['m','มีคนขอรหัสกู้กระเป๋า (seed phrase) เพื่อช่วยแก้ปัญหา ควรทำอย่างไร',['ไม่ให้ เพราะเป็นโจรเสมอ','ให้ ถ้าเขามีบัตรพนักงาน','ให้แค่ครึ่งเดียว'],'ใครได้รหัสไปคือได้เงินไป'],
+['t','Stablecoin ราคาคงที่เสมอ',false,'TerraUSD เคยร่วงเหลือ 0.22 ดอลลาร์']]],
+['อนุพันธ์',[2],[
+['p','จับคู่ตราสารกับจุดที่ต้องระวัง',[['ฟิวเจอร์ส','เสียเกินเงินที่วางได้'],['DW','มูลค่าลดทุกวัน'],['ETF ทวีคูณ','ถือยาวแล้วเพี้ยน'],['ซื้อออปชัน','เสียได้เท่าค่าพรีเมียม']]],
+['m','ผู้เทรดรายย่อยอนุพันธ์หุ้นอินเดียขาดทุนกี่เปอร์เซ็นต์',['87.7%','50%','12.3%'],'บัญชี CFD รายย่อยในยุโรปก็ขาดทุน 74–89%'],
+['t','มีโบรกเกอร์ Forex เก็งกำไรที่ได้ใบอนุญาตไทย',false,'ธนาคารแห่งประเทศไทยไม่มีนโยบายให้ใบอนุญาต ถ้ามีคนอ้างให้โทรถาม 1213']]],
+['ถ้ายังอยากลอง',[3],[
+['s','กฎไหนควรมี',['ควรทำ','ห้ามทำ'],[['ใช้เงินที่หายได้',0],['กู้มาลงทุน',1],['ตั้งเพดานก่อนซื้อ',0],['ใช้เงินสำรอง',1]]]]]],
+[['กองทุนใหญ่และสตาร์ทอัพ',[1,2],[
+['m','เฮดจ์ฟันด์มักเก็บค่าธรรมเนียมอย่างไร',['1–2% ของเงิน บวก 15–20% ของกำไร','0.1% ของเงิน','ไม่เก็บ'],'และถอนได้ปีละไม่กี่ครั้ง'],
+['t','นักลงทุนสตาร์ทอัพมืออาชีพมักลงเงินในบริษัทเดียว',false,'ถือหลายสิบบริษัท เพราะเกือบครึ่งของดีลขาดทุน']]],
+['คราวด์ฟันดิงและโน้ต',[3,4],[
+['n','รายย่อยลงคราวด์ฟันดิงได้สูงสุดกี่บาทต่อบริษัท',0,500000,10000,100000,10000,' บาท','100,000 บาทต่อบริษัท และรวม 1 ล้านบาทต่อปี'],
+['t','ดอกเบี้ยสูงของหุ้นกู้อนุพันธ์แฝงแลกกับเงื่อนไขที่อาจทำให้ขาดทุน',true,'เช่น ได้หุ้นที่ราคาตกแล้วแทนเงิน']]],
+['ยูนิตลิงก์และคำเตือน',[5],[
+['s','ประโยคไหนควรทำให้หยุดฟัง',['ถามได้ ปกติ','หยุดฟัง'],[['ค่าธรรมเนียมปีละ 1.2%',0],['การันตีผลตอบแทน',1],['เงินต้นลดลงได้',0],['ปิดรับพรุ่งนี้',1]]]]]],
+[['ส่วนผสมของพอร์ต',[1,2],[
+['m','สองคำถามที่กำหนดพอร์ตคืออะไร',['อีกกี่ปีจะใช้เงิน และทนเห็นลดได้แค่ไหน','หุ้นไหนมาแรง และใครแนะนำ','ราคาทอง และค่าเงิน'],'ส่วนผสมสำคัญกว่าหาตัวเด็ด'],
+['t','พันธบัตรช่วยพยุงพอร์ตได้ทุกวิกฤต',false,'ช่วยในปี 2551 แต่ไม่ช่วยในปี 2565']]],
+['สามนิสัยที่ช่วยได้',[3],[
+['m','ข้อไหนคือการกระจายความเสี่ยงจริง',['หุ้นหลายประเทศ พันธบัตร และเงินสด','กองทุนหุ้นไทย 5 กองที่ถือหุ้นเดียวกัน','หุ้นธนาคาร 5 ตัว'],'ต้องข้ามประเภท ข้ามประเทศ และข้ามบริษัท'],
+['m','เงื่อนไข Thai ESG ลดหย่อนสูงสุด 300,000 บาทสิ้นสุดเมื่อไร',['31 ธ.ค. 2569','30 มิ.ย. 2570','31 ธ.ค. 2572'],'ตั้งแต่ 1 ม.ค. 2570 เหลือไม่เกิน 100,000 บาท ถือ 8 ปี']]],
+['ออมที่รัฐช่วยและภาษี',[4,5],[
+['s','ขายแล้วกำไรส่วนต่างราคา ปกติเป็นอย่างไร',['ยกเว้นภาษี','เสียเมื่อนำเข้าไทย'],[['หุ้นใน SET',0],['หุ้นต่างประเทศซื้อตรง',1],['กองทุนหุ้นไทย',0]]],
+['m','กอช. เหมาะกับใคร',['คนอาชีพอิสระอายุ 15–60 ปี','ข้าราชการ','บริษัทจำกัด'],'เริ่ม 50 บาท รัฐสมทบสูงสุดปีละ 1,800 บาท']]]],
+[['เจ็ดข้อก่อนกดซื้อ',[1],[
+['m','ก่อนซื้อควรอธิบายได้ว่าอะไร',['สินทรัพย์นี้ทำเงินจากอะไร','ใครแนะนำมา','ราคาจะขึ้นถึงเท่าไร'],'ถ้าอธิบายในสองประโยคไม่ได้ อย่าเพิ่งซื้อ']]],
+['แผนเรียน 6 สัปดาห์',[2],[
+['t','ทำพอร์ตบนกระดาษก่อนใช้เงินจริงได้',true,'จดทั้งราคาและความรู้สึก จะได้รู้จักตัวเองก่อนเสี่ยงเงิน']]],
+['ใจเราและคลังศัพท์',[3,4],[
+['p','จับคู่กับดักของใจ',[['กลัวตกรถ','ซื้อตอนแพง'],['กลัวขาดทุน','ขายตอนตลาดพัง'],['มั่นใจเกิน','เพิ่มเงินสิบเท่า']]],
+['p','จับคู่ศัพท์',[['DCA','ลงทุนเท่ากันเป็นงวด'],['Rebalance','ปรับสัดส่วนกลับตามแผน'],['สภาพคล่อง','ขายเป็นเงินได้เร็ว'],['Drawdown','ลดลงจากจุดสูงสุด']]]]]]];
+
+/* ---------- เมือง ---------- */
+const BN=[0,'ท่าเรือแรก','หอวัดน้ำ','สตูดิโอฟรีแลนซ์','โรงเรียนริมคลอง','สถานีบอกต่อ','ร้านค้าพัสดุ','หอหนังสือ','สตูดิโอวิดีโอ','แล็บหุ่นยนต์','บ่อจระเข้','สำนักงานภาษี','อู่เรือ','ศูนย์ซ่อมเรือ','สวนต้นเงิน','พิพิธภัณฑ์โลก','ธนาคารหมูออมสิน','ย่านตลาดหุ้น','ร้านทองโบราณ','หอสายล่อฟ้า','ท่าเรือดำน้ำ','คลังสินค้าสมดุล','ประภาคาร'];
+const DC={park:['สวนสาธารณะ',40],food:['รถเข็นอาหาร',60],tuk:['คิวตุ๊กตุ๊ก',80],fountain:['น้ำพุ',100],sala:['ศาลากลางน้ำ',120],balloon:['บอลลูน',150]};
+const PLOT={};[[1,0,0],[2,1,0],[3,2,0],[4,3,0],[5,5,0],[6,6,0],[7,0,2],[8,1,2],[9,3,2],[10,4,2],[11,5,2],[12,6,2],[13,0,4],[14,1,4],[15,2,4],[16,4,4],[17,5,4],[18,0,6],[19,1,6],[20,3,6],[21,4,6],[22,6,6]].forEach(([c,a,b])=>PLOT[a+','+b]=c);
+const G0=store.get('game',{}),g={done:{},coins:0,days:{},miss:[],decor:{},...G0},save=()=>store.set('game',g);
+const day=(d=0)=>{const t=new Date;t.setDate(t.getDate()+d);return`${t.getFullYear()}-${t.getMonth()+1}-${t.getDate()}`};
+const streak=()=>{let n=0,d=g.days[day()]?0:-1;while(g.days[day(d)]){n++;d--}return n};
+const cnt=c=>LS[c].filter((_,i)=>g.done[c+'-'+i]).length,full=c=>cnt(c)==LS[c].length,ALL=LS.flatMap((c,i)=>c?c.map((_,j)=>[i,j]):[]);
+const nxt=()=>ALL.find(([c,i])=>!g.done[c+'-'+i]);
+const im=(n,k='',a='')=>`<img src="img/${n}.webp" class="${k}" alt="${a}" draggable="false">`;
+const ic={x:'<path d="M5 5l14 14M19 5L5 19" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>',star:'<path d="M12 2.5l2.9 6.1 6.6.9-4.8 4.6 1.2 6.6L12 17.5l-5.9 3.2 1.2-6.6L2.5 9.5l6.6-.9z" fill="currentColor"/>',check:'<path d="M4.5 12.5l5 5L20 7" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>',fit:'<path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" fill="none"/>',me:'<circle cx="12" cy="12" r="4" fill="currentColor"/><path d="M12 2v4M12 18v4M2 12h4M18 12h4" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/>'},svI=k=>`<svg viewBox="0 0 24 24" fill="none" aria-hidden="true">${ic[k]}</svg>`;
+const flame='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12.5 1.5c.8 4 5 5.8 6.3 10.2C20.3 17.2 16.700 22.5 12 22.5S3.8 18 4.9 12.8c.4-2 1.5-3.3 2.6-4.5.2 1.5.8 2.3 1.8 2.9C9.2 7.5 10 4 12.5 1.5z" fill="#ff8b3d"/><path d="M12.2 11.5c.5 2.2 3 3.3 3 6 0 2-1.5 3.4-3.2 3.4s-3.3-1.3-3.3-3.3c0-2.5 2.6-3.3 3.5-6.100z" fill="#ffd65a"/></svg>';
+let justBuilt=0,preview=false;
+const tile=(a,b)=>{const k=a+','+b,c=PLOT[k];let h='';
+if(b==3)h=im(a==3?'t_bridge':a==1||a==5?'t_boat':a==2?'t_lotus':'t_water');else if(b%2)h=im('t_road');
+else if(c){const n=cnt(c),f=full(c)||preview;h=f?im('b'+c,c==justBuilt?'pop':''):n?im('t_build'):im('b'+c,'gh');
+const q=nxt();if(!preview&&q&&q[0]==c)h+=`<span class="pin">${n?'สร้างต่อ':'เริ่มหลังนี้'}</span>`;h+=`<button data-c="${c}" aria-label="${BN[c]} บทที่ ${c} ${f?'สร้างเสร็จแล้ว':`เรียนแล้ว ${n} จาก ${LS[c].length}`}"></button>`}
+else{const d=preview?Object.keys(DC)[(a+b)%6]:g.decor[k];h=im(d?'d_'+d:'t_grass')+`<button data-d="${k}" aria-label="${d?DC[d][0]:'ที่ว่างสำหรับตกแต่ง'}"></button>`}
+return`<div class="tl" style="--a:${a};--b:${b}">${h}</div>`};
+const drawCity=()=>{let h='<div id="shore"><i></i><i></i></div>';for(let s=0;s<13;s++)for(let a=0;a<7;a++){const b=s-a;if(b>=0&&b<7)h+=tile(a,b)}$('iso').innerHTML=h;
+const q=nxt(),n=ALL.filter(([c,i])=>g.done[c+'-'+i]).length,b=LS.filter((_,c)=>c&&full(c)).length;
+$('next').innerHTML=q?`${im(n?'o_wave':'o_happy')}<small>${b?`สร้างแล้ว ${b} จาก 22 หลัง`:'ตึกแรกของคุณ'}</small><b>${LS[q[0]][q[1]][0]}</b><a class="btn" href="#l-${q[0]}-${q[1]}">${n?'เรียนต่อ':'เริ่มเรียน'}</a>`:`${im('o_happy')}<small>สร้างครบทั้ง 22 หลังแล้ว</small><b>เมืองของคุณเสร็จสมบูรณ์</b><a class="btn" href="#review">ทบทวนให้จำแม่น</a>`};
+const stats=()=>{const s=streak();$('coins').innerHTML=im('i_coin')+g.coins.toLocaleString('th-TH');$('coins').setAttribute('aria-label',`เหรียญ ${g.coins}`);$('fire').innerHTML=flame+s;$('fire').classList.toggle('off',!g.days[day()]);$('fire').setAttribute('aria-label',`เรียนต่อเนื่อง ${s} วัน`)};
+let zoom=0;const pan=$('pan'),world=$('world');
+const center=(smooth)=>{const q=nxt()||[22],e=Object.entries(PLOT).find(x=>x[1]==(justBuilt||q[0])),[a,b]=e[0].split(',').map(Number),w=zoom?0:parseFloat(getComputedStyle(world).getPropertyValue('--w'));
+const x=world.offsetWidth/2+(a-b)*w/2-pan.clientWidth/2,y=zoom?0:$('iso').offsetTop+(a+b+1)*w/4-pan.clientHeight*.44;pan.scrollTo({left:x,top:y,behavior:smooth?'smooth':'auto'})};
+const setZoom=z=>{zoom=z;const W=pan.clientWidth,H=pan.clientHeight;world.style.setProperty('--w',(z?Math.min(W/(preview&&W<700?5.2:7.5),(H-(preview?290:250))/4.2):Math.max(136,Math.min(190,W/6.5)))+'px');$('iso').style.top=z?`calc(${(H-(preview?270:60))/2}px - var(--w)*1.4)`:'';world.style.width=z?'100%':'';world.style.height=z?'100%':'';$('zoom').setAttribute('aria-pressed',!!z);center()};
+$('zoom').innerHTML=svI('fit');$('home').innerHTML=svI('me');$('zoom').onclick=()=>setZoom(zoom?0:1);$('home').onclick=()=>{justBuilt=0;if(zoom)setZoom(0);center(1)};
+let dg=null,moved=0;pan.addEventListener('pointerdown',e=>{if(e.pointerType=='mouse'){dg=[e.clientX,e.clientY,pan.scrollLeft,pan.scrollTop];moved=0}});addEventListener('pointermove',e=>{if(!dg)return;moved=Math.max(moved,Math.hypot(e.clientX-dg[0],e.clientY-dg[1]));pan.scrollLeft=dg[2]-e.clientX+dg[0];pan.scrollTop=dg[3]-e.clientY+dg[1];pan.classList.add('drag')});addEventListener('pointerup',()=>{dg=null;pan.classList.remove('drag')});
+const sheet=h=>{$('sheet').innerHTML=`<div class="sh"><button class="x" aria-label="ปิด">${svI('x')}</button>${h}</div>`;$('sheet').querySelector('h2').setAttribute('autofocus','');$('sheet').querySelector('h2').tabIndex=-1;$('sheet').querySelector('.x').onclick=()=>$('sheet').close();if(!$('sheet').open)$('sheet').showModal()};
+$('sheet').onclick=e=>{if(e.target==$('sheet')||e.target.closest('a[href^="#"]'))$('sheet').close()};
+$('iso').onclick=e=>{const b=e.target.closest('button');if(!b||moved>6||preview)return;
+if(b.dataset.c){const c=+b.dataset.c,n=cnt(c),i=LS[c].findIndex((_,i)=>!g.done[c+'-'+i]);sheet(`<h2>${BN[c]}</h2><p style="margin:0;color:var(--mut)">บทที่ ${c} ${CH[c][1]}</p>${im('b'+c,'bd')}<div class="bar"><i style="width:${n/LS[c].length*100}%"></i></div><p>${full(c)?'สร้างเสร็จแล้ว กลับมาอ่านหรือเรียนซ้ำได้เสมอ':`เรียนอีก ${LS[c].length-n} บทเรียนเพื่อสร้างให้เสร็จ`}</p><a class="btn" href="#l-${c}-${Math.max(0,i)}">${full(c)?'เรียนซ้ำ':LS[c][i][0]}</a><a class="btn alt" href="#ch-${c}">อ่านเต็มบท</a>`)}
+else{const k=b.dataset.d;const shop=()=>{sheet(`<h2>ตกแต่งที่ว่างนี้</h2><p style="margin:0;color:var(--mut)">มี ${g.coins} เหรียญ เรียนจบหนึ่งบทเรียนได้อย่างน้อย 10 เหรียญ</p><div class="shop">${Object.entries(DC).map(([d,[t,p]])=>`<button data-b="${d}" ${g.coins<p||g.decor[k]==d?'disabled':''}>${im('d_'+d)}${t}<span>${g.decor[k]==d?'วางอยู่แล้ว':im('i_coin')+p}</span></button>`).join('')}</div>`);
+A('[data-b]',$('sheet')).forEach(x=>x.onclick=()=>{const p=DC[x.dataset.b][1];if(g.coins<p)return;g.coins-=p;g.decor[k]=x.dataset.b;save();stats();drawCity();$('sheet').close()})};shop()}};
+/* ---------- เส้นทาง ---------- */
+const CO=[['#2a61b8','#1b4486'],['#0b7d5b','#075740'],['#7450d8','#5334a8'],['#b8456a','#8a2c4b'],['#0f7485','#0a525e'],['#b35209','#833a03']];
+const drawLearn=()=>{const q=nxt();$('learn').innerHTML=LS.map((L,c)=>{if(!c)return'';const [k,d]=CO[(c-1)%6];return`${c==1?'<h1 class="part">ภาค 1 หาเงินออนไลน์<small>สร้างย่านริมคลอง 12 หลัง</small></h1>':c==13?'<h1 class="part">ภาค 2 การเงินและการลงทุน<small>สร้างย่านท่าเรือ 10 หลัง</small></h1>':''}<section class="unit" id="u-${c}" style="--c:${k};--d:${d}"><div class="ban"><h2>${CH[c][1]}</h2><p>${CH[c][2]}</p>${im('b'+c,full(c)?'':'gh')}</div><div class="trail">${L.map((l,i)=>{const dn=g.done[c+'-'+i],cu=q&&q[0]==c&&q[1]==i,x=[0,56,28,-40][(i+c)%4]*(c%2?1:-1);return`<a class="nd ${dn?'done':cu?'cur':''}" href="#l-${c}-${i}" style="--x:${x}px;text-decoration:none"><i>${svI(dn?'check':'star')}</i><span>${l[0]}</span></a>`}).join('')}${c%3==1?im(['o_wave','o_think','o_happy'][(c/3|0)%3],'pal').replace('class=',`style="${c%2?'left':'right'}:0" class=`):''}</div></section>`}).join('')};
+/* ---------- ทบทวน ---------- */
+const drawReview=()=>{const n=g.miss.length,d=Object.keys(g.done).length;$('review').innerHTML=`<div class="rv">${im(n?'o_think':d?'o_happy':'o_wave')}<h1>${n?`มี ${n} ข้อที่ยังไม่แม่น`:d?'จำได้ครบทุกข้อ':'ยังไม่มีอะไรให้ทบทวน'}</h1><p>${n?'ข้อที่เคยตอบผิดจะกลับมาให้ลองใหม่ ตอบถูกแล้วจะหายไปจากรายการ':d?'สุ่มคำถามจากบทที่เรียนแล้วมาเช็กความจำได้':'เรียนจบบทเรียนแรกแล้ว คำถามจะมาอยู่ที่นี่'}</p><a class="btn" href="${d?'#l-review':'#learn'}">${n?'ทบทวนเลย':d?'สุ่มคำถาม 6 ข้อ':'ไปเส้นทางเรียน'}</a></div>`};
+/* ---------- คลัง ---------- */
+let seg='read';const TOOLS=[['เลือกวิธีที่เหมาะกับคุณ','ตอบสี่ข้อ ได้สามวิธี','ch-12','q1',12],['คำนวณ Affiliate','ต้องขายกี่ชิ้นถึงจะได้ตามเป้า','ch-5','calc',5],['คำนวณเงินออม','ดอกเบี้ยทบต้นและเงินเฟ้อ','ch-14','g-m',14],['แผนที่ 14 วิธีหาเงิน','เรียงตามความลึก','ch-2','flt',2],['แผนที่สินทรัพย์ 42 แบบ','เรียงตามความเสี่ยง','ch-15','aflt',15],['คลังศัพท์การเงิน','ค้นคำศัพท์ 30 คำ','ch-22','gs',22]];
+const drawLib=()=>{$('library').innerHTML=`<h1>คลังความรู้</h1><div class="seg">${[['read','อ่านเต็มบท'],['tool','เครื่องมือ']].map(([k,t])=>`<button data-s="${k}" aria-pressed="${k==seg}">${t}</button>`).join('')}</div><ul class="list" style="padding-top:18px">${seg=='read'?CH.slice(1).map(([id,t,s],i)=>`<li><a href="#${id}">${im(id=='refs'?'b7':'b'+(i+1))}<span>${t}<small>${s}</small></span></a></li>`).join(''):TOOLS.map(([t,s,p,to,b])=>`<li><a href="#${p}" data-to="${to}">${im('b'+b)}<span>${t}<small>${s}</small></span></a></li>`).join('')}</ul><div class="set"><span>ขนาดตัวอักษร</span><button class="btn alt" data-f="-1" aria-label="ลดขนาดตัวอักษร">ก−</button><button class="btn alt" data-f="1" aria-label="เพิ่มขนาดตัวอักษร">ก+</button></div><p style="color:var(--mut);font-size:15px">ข้อมูลตรวจเมื่อ 26 ธันวาคม 2569 เป็นความรู้เพื่อศึกษา ไม่ใช่คำแนะนำให้ซื้อหรือขายสินทรัพย์ใด ความก้าวหน้าเก็บไว้ในเครื่องนี้เท่านั้น</p>`};
+let to=null;$('library').onclick=e=>{const s=e.target.closest('[data-s]'),f=e.target.closest('[data-f]'),t=e.target.closest('[data-to]');if(s){seg=s.dataset.s;drawLib()}if(f){fs=Math.min(23,Math.max(15,fs+ +f.dataset.f));size()}to=t?t.dataset.to:null};
+let fs=store.get('fs',17);const size=()=>{document.documentElement.style.setProperty('--fs',fs+'px');store.set('fs',fs)};size();
+/* ---------- บทเรียน ---------- */
+const GR={};for(let c=1;c<=22;c++){const r=[[]];[...$('ch-'+c).querySelector('.txt').children].forEach(e=>{if(e.matches('.src,.nav'))return;if(e.tagName=='H2')r.push([]);r.at(-1).push(e)});GR[c]=r}
+const shuf=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a};
+let S=null,back=[];const stage=$('stage'),foot=$('foot');
+const putBack=()=>{back.forEach(([e,m])=>m.replaceWith(e));back=[]};
+const foota=(t,fn,o={})=>{foot.className=o.k||'';foot.innerHTML=`<div>${o.say||''}<button class="btn ${o.c||''}" ${o.off?'disabled':''}>${t}</button></div>`;foot.querySelector('button').onclick=fn};
+const openLesson=(c,i)=>{const [t,gs,qs]=LS[c][i],read=gs.filter(k=>GR[c][k]?.length).map(k=>({read:[c,k]})),Q=qs.map((q,j)=>({q,id:`${c}-${i}-${j}`})),st=[];const per=Math.ceil(Q.length/Math.max(1,read.length));read.forEach((r,k)=>{st.push(r);if(k==read.length-1)st.push(...Q.splice(0));else st.push(...Q.splice(0,Math.max(0,Math.min(1,Q.length-1))))});S={c,i,st,n:0,tot:st.length,bad:0,ans:0,title:t};go()};
+const byId=id=>{const [c,i,j]=id.split('-').map(Number);return LS[c]?.[i]?.[2][j]};
+const openReview=()=>{const m=shuf(g.miss.filter(byId)).slice(0,8),done=shuf(Object.keys(g.done).flatMap(k=>{const [c,i]=k.split('-');return(LS[c]?.[i]?.[2]||[]).map((_,j)=>`${k}-${j}`)})).filter(x=>!m.includes(x)),ids=m.length?m:done.slice(0,6);if(!ids.length){location.hash='learn';return}S={rev:1,st:ids.map(id=>({q:byId(id),id})),n:0,tot:ids.length,bad:0,ans:0};go()};
+const go=()=>{putBack();const s=S.st[S.n];$('lbar').style.width=S.n/S.st.length*100+'%';stage.scrollTop=0;if(!s)return finish();
+if(s.read){const [c,k]=s.read,d=document.createElement('div');d.className='in txt';if(k<=1&&S.n==0){const h=document.createElement('p');h.className='ui';h.style.cssText='color:var(--mut);margin:0';h.textContent=`บทที่ ${c} ${CH[c][1]}`;d.append(h)}
+GR[c][k].forEach(e=>{const m=document.createComment('');e.replaceWith(m);back.push([e,m]);d.append(e)});stage.replaceChildren(d);foota('ไปต่อ',()=>{S.n++;go()})}else ask(s)};
+const ask=s=>{const q=s.q,[ty,tx]=q,d=document.createElement('div');d.className='in';const hint={m:'',t:'จริงหรือไม่จริง',p:'แตะทีละคู่',o:'แตะตามลำดับ',s:'เลือกกลุ่มให้แต่ละข้อ',n:'เลื่อนเพื่อทาย'}[ty];
+d.innerHTML=`<div class="ask">${im('o_think')}<p>${tx}${hint?`<br><small style="font:400 15px/1.5 'IBM Plex Sans Thai Looped';color:var(--mut)">${hint}</small>`:''}</p></div><div class="ops"></div>`;stage.replaceChildren(d);const o=d.querySelector('.ops');
+const done=(ok,why)=>{S.ans++;if(ok){g.miss=g.miss.filter(x=>x!=s.id)}else{S.bad++;if(!g.miss.includes(s.id))g.miss.push(s.id);if(!s.again)S.st.push({...s,again:1})}save();$('lbar').style.width=(S.n+1)/S.st.length*100+'%';A('button,input',d).forEach(b=>b.disabled=true);
+foota('ไปต่อ',()=>{S.n++;go()},{k:ok?'ok':'no',c:ok?'jade':'red',say:`<div class="say" role="status"><b>${ok?['ถูกต้อง','เยี่ยมเลย','ใช่เลย'][S.ans%3]:'ยังไม่ใช่'}</b>${why||''}${im(ok?'o_happy':'o_sad')}</div>`});foot.querySelector('button').focus({preventScroll:true})};
+if(ty=='m'||ty=='t'){const list=ty=='m'?shuf(q[2].map((t,i)=>[t,!i])):[['จริง',q[2]],['ไม่จริง',!q[2]]];let pick=null;o.innerHTML=list.map((x,i)=>`<button class="op" data-i="${i}" aria-pressed="false">${x[0]}</button>`).join('');
+const check=()=>{const ok=list[pick][1];A('.op',o).forEach((b,i)=>{if(list[i][1])b.classList.add('g');else if(i==pick)b.classList.add('r');else b.classList.add('f')});done(ok,q[3])};
+o.onclick=e=>{const b=e.target.closest('.op');if(!b||b.disabled)return;pick=+b.dataset.i;A('.op',o).forEach(x=>x.setAttribute('aria-pressed',x==b));foota('ตรวจคำตอบ',check)};foota('ตรวจคำตอบ',check,{off:1})}
+if(ty=='n'){const [,,mn,mx,st,an,tol,un,why]=q,f=v=>v.toLocaleString('th-TH')+un;const mid=Math.round((mn+mx)/2/st)*st;o.innerHTML=`<div class="num"><output>${f(mid)}</output><input type="range" min="${mn}" max="${mx}" step="${st}" value="${mid}" aria-label="${tx}"><div><span>${f(mn)}</span><span>${f(mx)}</span></div></div>`;const r=o.querySelector('input');r.oninput=()=>o.querySelector('output').textContent=f(+r.value);foota('ตรวจคำตอบ',()=>{const ok=Math.abs(r.value-an)<=tol;done(ok,`คำตอบคือ ${f(an)} ${why}`)})}
+if(ty=='o'){const right=q[2],pool=shuf(right),sel=[];const dr=()=>{o.innerHTML=`<div class="slot">${sel.map((t,i)=>`<button class="op" data-i="${i+1}" data-r="${i}"><span>${t}</span></button>`).join('')||'<span style="color:var(--mut);padding:10px">ลำดับของคุณจะอยู่ตรงนี้</span>'}</div>${pool.filter(t=>!sel.includes(t)).map(t=>`<button class="op" data-t="${pool.indexOf(t)}">${t}</button>`).join('')}`;foota('ตรวจคำตอบ',()=>{const ok=sel.every((t,i)=>t==right[i]);A('.slot .op',o).forEach((b,i)=>b.classList.add(sel[i]==right[i]?'g':'r'));done(ok,ok?q[3]:`ลำดับที่ถูกคือ ${right.map((t,i)=>`${i+1}. ${t}`).join(' ')}`)},{off:sel.length<right.length})};o.onclick=e=>{const b=e.target.closest('.op');if(!b||b.disabled)return;b.dataset.t!=null?sel.push(pool[b.dataset.t]):sel.splice(b.dataset.r,1);dr()};dr()}
+if(ty=='p'){const L=shuf(q[2]),R=shuf(q[2]);let a=null,err=0,ok=0;o.innerHTML=`<div class="two">${L.map((x,i)=>`<button class="op" data-l="${i}" aria-pressed="false">${x[0]}</button><button class="op" data-r="${i}" aria-pressed="false">${R[i][1]}</button>`).join('')}</div>`;foota('จับคู่ให้ครบก่อน',()=>{},{off:1});
+o.onclick=e=>{const b=e.target.closest('.op');if(!b||b.disabled)return;if(!a||(a.dataset.l!=null)==(b.dataset.l!=null)){a?.setAttribute('aria-pressed',false);a=b;b.setAttribute('aria-pressed',true);return}
+const l=a.dataset.l!=null?a:b,r=l==a?b:a,x=a;a=null;x.setAttribute('aria-pressed',false);if(L[l.dataset.l]==R[r.dataset.r]){[l,r].forEach(z=>{z.classList.add('g');z.disabled=true});if(++ok==L.length)done(err<2,err?`จับพลาดไป ${err} ครั้ง ลองทวนอีกรอบได้`:'จับคู่ครบโดยไม่พลาดเลย')}else{err++;[l,r].forEach(z=>{z.classList.add('r');setTimeout(()=>z.classList.remove('r'),600)})}}}
+if(ty=='s'){const it=shuf(q[3]),res=[];const dr=()=>{const i=res.length;o.innerHTML=i<it.length?`<div class="dots">${it.map((_,j)=>`<i class="${j<i?(res[j]?'g':'r'):j==i?'c':''}"></i>`).join('')}</div><div class="big1">${it[i][0]}</div><div class="two">${q[2].map((t,j)=>`<button class="op" data-j="${j}">${t}</button>`).join('')}</div>`:it.map((x,j)=>`<div class="op ${res[j]?'g':'r'}">${x[0]}<small style="display:block;font-weight:400">${q[2][x[1]]}</small></div>`).join('');if(i==it.length)done(res.every(Boolean),res.every(Boolean)?'แยกถูกทุกข้อ':'ดูกลุ่มที่ถูกของแต่ละข้อด้านบน')};o.onclick=e=>{const b=e.target.closest('[data-j]');if(!b||b.disabled)return;const x=it[res.length],ok=x[1]==b.dataset.j;b.classList.add(ok?'g':'r');A('button',o).forEach(z=>z.disabled=true);res.push(ok);setTimeout(()=>{if(S&&S.st[S.n]===s)dr()},420)};foota('ตอบให้ครบก่อน',()=>{},{off:1});dr()}};
+const party=()=>{const c=$('conf');c.innerHTML=Array.from({length:70},()=>`<i style="left:${Math.random()*100}%;background:${['#ffb51f','#ff6159','#14a97d','#3f86f0','#9a7cf2'][Math.random()*5|0]};--dx:${Math.random()*160-80}px;--r:${Math.random()*900}deg;animation-delay:${Math.random()*.7}s"></i>`).join('');setTimeout(()=>c.innerHTML='',3600)};
+const finish=()=>{const {c,i,rev,bad,ans}=S,k=c+'-'+i,firstTime=!rev&&!g.done[k],was=c&&full(c);let n=rev?5:firstTime?10:3;if(!bad&&firstTime)n+=5;g.coins+=n;g.days[day()]=1;if(!rev)g.done[k]=1;save();stats();const built=!rev&&!was&&full(c);if(built)justBuilt=c;$('lbar').style.width='100%';
+stage.innerHTML=`<div class="in fin">${built?im('b'+c,'bd pop')+`<h1>${BN[c]}สร้างเสร็จแล้ว</h1><p>จบบทที่ ${c} ${CH[c][1]}</p>`:im('o_happy')+`<h1>${rev?'ทบทวนเสร็จแล้ว':'จบบทเรียนแล้ว'}</h1><p>${rev?'ข้อที่ตอบถูกออกจากรายการแล้ว':`เหลืออีก ${LS[c].length-cnt(c)} บทเรียน ${BN[c]}ก็จะเสร็จ`}</p>`.replace('เหลืออีก 0 บทเรียน '+BN[c]+'ก็จะเสร็จ','ทวนอีกรอบ จำได้แม่นขึ้น')}<div class="st"><div>+${n}<small>เหรียญ</small></div><div>${ans?Math.round((ans-bad)/ans*100):100}%<small>ตอบถูก</small></div><div>${streak()}<small>วันต่อเนื่อง</small></div></div></div>`;
+if(built||!bad)party();foota(built?'ไปดูในเมือง':rev?'เสร็จสิ้น':'ไปต่อ',()=>{location.hash=built?'city':rev?'review':'learn'})};
+$('lx').innerHTML=svI('x');$('lx').onclick=()=>{location.hash=S?.rev?'review':'learn'};
+/* ---------- เปลี่ยนหน้า ---------- */
+const V=['city','learn','review','library'],DR={city:()=>{drawCity();setZoom(zoom);if(justBuilt)setTimeout(()=>{justBuilt=0},900)},learn:()=>{drawLearn();const q=nxt();if(q)setTimeout(()=>{const e=document.querySelector('.nd.cur');e&&scrollTo(0,e.getBoundingClientRect().top+scrollY-innerHeight*.45)},80)},review:drawReview,library:drawLib};
+const show=()=>{let h=location.hash.slice(1)||'city';if(h=='home')h='city';const L=h.match(/^l-(\d+)-(\d+)$/),les=(L&&LS[L[1]]?.[L[2]])||h=='l-review';putBack();$('les').hidden=!les;document.body.style.overflow=les?'hidden':'';$('conf').innerHTML='';if($('sheet').open)$('sheet').close();
+if(les){L?openLesson(+L[1],+L[2]):openReview();return}S=null;stage.innerHTML='';if(!V.includes(h)&&!CH.some(c=>c[0]==h))h='city';const pg=!V.includes(h);document.body.dataset.v=pg?'page':h;V.forEach(v=>$(v).hidden=v!=h);CH.slice(1).forEach(([id])=>$(id).hidden=id!=h);A('#tabs a').forEach(a=>{const on=a.hash=='#'+(pg?'library':h);on?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current')});stats();DR[h]?.();if(h!='learn')scrollTo(0,0);if(pg&&to){const e=$(to);to=null;scrollTo(0,(e.closest('.ex')||e).getBoundingClientRect().top+scrollY-80)}};
+addEventListener('hashchange',show);addEventListener('load',()=>{if(location.hash=='#learn')setTimeout(show,60)});addEventListener('resize',()=>{if(!$('city').hidden)setZoom(zoom)});
+$('coins').onclick=()=>location.hash='city';$('fire').onclick=()=>sheet(`<h2>เรียนต่อเนื่อง ${streak()} วัน</h2><p>${g.days[day()]?'วันนี้เรียนแล้ว กลับมาพรุ่งนี้เพื่อต่อไฟ':'เรียนหนึ่งบทเรียนวันนี้เพื่อต่อไฟ'}</p><div class="two" style="grid-template-columns:repeat(7,1fr);gap:4px;text-align:center">${[-6,-5,-4,-3,-2,-1,0].map(d=>{const t=new Date;t.setDate(t.getDate()+d);return`<div><span class="ui">${['อา','จ','อ','พ','พฤ','ศ','ส'][t.getDay()]}</span><div style="opacity:${g.days[day(d)]?1:.2}">${flame}</div></div>`}).join('')}</div>`);
+if(!G0.done&&!location.hash){preview=true;document.body.classList.add('first');document.body.dataset.v='city';drawCity();zoom=1;setZoom(1);$('hello').hidden=false;$('begin').onclick=()=>{preview=false;document.body.classList.remove('first');$('hello').hidden=true;save();zoom=0;show()}}else show();
 }
 </script></body></html>
